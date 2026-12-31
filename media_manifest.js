@@ -432,9 +432,99 @@ window.PAGE_MEDIA_MANIFEST = {
       "subtitle": "COMICS / AUDIOBOOK",
       "caption": "Illustration / Publishing",
       "className": ""
+    },
+    {
+      "name": "dragon_squishy_sample.jpg",
+      "isNew": true,
+      "src": "MEDIA/P06/dragon_squishy_sample.jpg",
+      "type": "image",
+      "title": "捏捏樂 · 初版打樣",
+      "subtitle": "SQUISHY / FIRST PROTOTYPE",
+      "caption": "捏捏樂 · 初版打樣",
+      "className": ""
+    },
+    {
+      "name": "dragon_squishy_sample.mp4",
+      "isNew": true,
+      "src": "MEDIA/P06/dragon_squishy_sample.mp4",
+      "type": "video",
+      "title": "捏捏樂 · 打樣實拍",
+      "subtitle": "SQUISHY / PROTOTYPE FILM",
+      "caption": "捏捏樂 · 打樣實拍",
+      "className": "video-card"
     }
   ],
   "P07": [
+    {
+      "name": "axi_ppt_data.jpg",
+      "src": "MEDIA/P07/axi_ppt_data.jpg",
+      "type": "image",
+      "isNew": true,
+      "title": "已達成數據",
+      "subtitle": "1,000+ USERS / 370 ON-SITE",
+      "caption": "2027 杭州聯名提案 / 合作現狀",
+      "className": "axi-deck"
+    },
+    {
+      "name": "axi_ppt_roadmap.jpg",
+      "src": "MEDIA/P07/axi_ppt_roadmap.jpg",
+      "type": "image",
+      "isNew": true,
+      "title": "2027 產品路線",
+      "subtitle": "MERCH · KEYCHAIN · FIGURE",
+      "caption": "三階段產品路線",
+      "className": "axi-deck"
+    },
+    {
+      "name": "axi_ppt_figure.jpg",
+      "src": "MEDIA/P07/axi_ppt_figure.jpg",
+      "type": "image",
+      "isNew": true,
+      "title": "3D 換裝手辦",
+      "subtitle": "9月主力 / 白娘子·小青·法海",
+      "caption": "9 月主力概念圖",
+      "className": "axi-deck"
+    },
+    {
+      "name": "axi_ppt_teapet.jpg",
+      "src": "MEDIA/P07/axi_ppt_teapet.jpg",
+      "type": "image",
+      "isNew": true,
+      "title": "阿蜥茶寵",
+      "subtitle": "NEW PRODUCT / HANGZHOU",
+      "caption": "創意周邊新品",
+      "className": "axi-deck"
+    },
+    {
+      "name": "axi_onsite_crowd.jpg",
+      "src": "MEDIA/P07/axi_onsite_crowd.jpg",
+      "type": "image",
+      "isNew": true,
+      "title": "現場圍觀",
+      "subtitle": "ON-SITE / CROWD",
+      "caption": "門店大屏現場",
+      "className": "axi-wide"
+    },
+    {
+      "name": "axi_onsite_kids.jpg",
+      "src": "MEDIA/P07/axi_onsite_kids.jpg",
+      "type": "image",
+      "isNew": true,
+      "title": "親子同玩",
+      "subtitle": "ON-SITE / FAMILY",
+      "caption": "門店大屏親子互動",
+      "className": "axi-phone"
+    },
+    {
+      "name": "axi_onsite_players.jpg",
+      "src": "MEDIA/P07/axi_onsite_players.jpg",
+      "type": "image",
+      "isNew": true,
+      "title": "大屏互動",
+      "subtitle": "ON-SITE / PLAYERS",
+      "caption": "門店大屏玩家實拍",
+      "className": "axi-wide"
+    },
     {
       "name": "superaxi_game_start.jpg",
       "src": "MEDIA/P07/superaxi_game_start.jpg",

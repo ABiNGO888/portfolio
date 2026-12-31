@@ -122,6 +122,15 @@ a{color:inherit;text-decoration:none} img,video{display:block;max-width:100%}
 .axi-onepage .media{min-height:auto}.axi-onepage .gallery{padding:1vh 0 0;scroll-padding-left:0;scroll-padding-right:0}
 .axi-phone{flex:0 0 min(24vw,390px);height:var(--gallery-h);min-height:430px;border-radius:42px;scroll-snap-align:center;background:transparent;overflow:hidden;border:1px solid rgba(255,255,255,.12);position:relative;align-self:center}.axi-phone img{width:100%;height:100%;object-fit:contain;object-position:center;background:transparent}
 .axi-poster{flex:0 0 min(30vw,470px);height:var(--gallery-h);min-height:430px;border-radius:30px;overflow:hidden;scroll-snap-align:center;position:relative;align-self:center}.axi-poster img{width:100%;height:100%;object-fit:contain;object-position:center;background:transparent}
+/* 新更新：PPT 提案畫面 / 寬幅現場實拍 */
+.axi-deck,.axi-wide{flex:0 0 auto;height:var(--gallery-h);min-height:430px;border-radius:24px;overflow:hidden;scroll-snap-align:center;position:relative;align-self:center}.axi-deck{width:min(52vw,720px);background:#fff;border:1px solid rgba(15,70,30,.18);box-shadow:0 18px 48px rgba(3,60,100,.18)}.axi-wide{width:min(60vw,860px);background:#0d2540;border:1px solid rgba(255,255,255,.16)}
+.axi-deck img,.axi-wide img{width:100%;height:100%;object-fit:contain;object-position:center;display:block;background:transparent}
+.axi-progress{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:900px;margin:18px 0 14px}
+.axi-progress div{border:1px solid rgba(15,70,30,.22);border-radius:16px;padding:14px 18px;background:rgba(255,255,255,.34)}
+.axi-progress b{display:block;font-size:clamp(24px,2.6vw,36px);line-height:1.1;letter-spacing:-.03em;color:#123d26}
+.axi-progress span{display:block;font-size:12px;line-height:1.5;color:#18435a;margin-top:6px}
+.axi-roadmap{font-size:13px;line-height:1.7;color:#163f27;max-width:900px;margin:0 0 22px}
+.axi-roadmap b{color:#0e3020}
 
 /* GARAGE MILITIA */
 .gm-takeover{min-height:100svh;position:relative;background:#07101c;overflow:hidden;display:grid;grid-template-columns:42% 58%;align-items:center;padding:10vh 5vw 8vh}
@@ -154,7 +163,7 @@ a{color:inherit;text-decoration:none} img,video{display:block;max-width:100%}
 .tj-profile-photo{position:relative;min-height:100svh;border-right:1px solid var(--line);overflow:hidden;background:#0d0d0f}.tj-profile-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.58),transparent 34%),linear-gradient(90deg,rgba(5,5,5,.10),transparent 24%,transparent 82%,rgba(5,5,5,.12));pointer-events:none}.tj-profile-photo .mark{position:absolute;z-index:3;left:2.2vw;bottom:4vh}.tj-profile-photo .mark b{display:block;font-size:clamp(52px,5.5vw,90px);line-height:.82;letter-spacing:-.065em}.tj-profile-photo .mark span{display:block;margin-top:12px;font-size:12px;letter-spacing:.2em;color:#d1bab6}
 .tj-slideshow{position:absolute;inset:0;overflow:hidden}.tj-slide-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;opacity:0;transition:opacity .9s ease-in-out;will-change:opacity}.tj-slide-image.active{opacity:1}
 .tj-profile-info{padding:8.5vh 3vw 7vh;display:flex;flex-direction:column;justify-content:flex-start;min-width:0}.tj-profile-info .kicker{color:#c65f58;font-size:clamp(13px,1.05vw,16px);letter-spacing:.16em}.tj-profile-info h2{margin:12px 0 0;font-size:clamp(68px,6.2vw,108px);line-height:.88;letter-spacing:-.055em}.tj-profile-info h2 span{display:block;margin-top:14px;font-size:.25em;line-height:1;letter-spacing:.14em;color:#d0645d}.tj-profile-bio{font-size:clamp(24px,2vw,34px);line-height:1.5;color:#eee0de;margin:32px 0 28px;max-width:28ch}.tj-facts{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);margin-top:6px}.tj-fact{padding:17px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:96px 1fr;gap:14px;font-size:16px;line-height:1.5}.tj-fact b{color:#c65f58;font-weight:700;font-size:15px;letter-spacing:.02em}.tj-fact span{color:#d8d0cf;font-size:16px}.tj-profile-position{margin-top:24px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px 20px}.tj-position-row{font-size:15px;line-height:1.55;color:#b0a4a1}.tj-position-row b{display:inline-block;min-width:62px;color:#e2ceca;font-size:12px;letter-spacing:.13em}.tj-keywords{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.tj-keywords span{font-size:12px;letter-spacing:.12em;color:#d2b6b2;border:1px solid rgba(198,95,88,.25);border-radius:99px;padding:9px 13px;background:rgba(198,95,88,.05)}.tj-look-strip{display:none!important}
-.tj-album{position:relative;padding:8.5vh 3vw 7vh;border-left:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-start;overflow:hidden}.tj-album::before{content:"01";position:absolute;right:-.02em;top:.02em;font-size:clamp(180px,20vw,360px);line-height:.8;font-weight:950;letter-spacing:-.09em;color:rgba(184,81,75,.045);pointer-events:none}.tj-album-head{position:relative;z-index:2;margin-bottom:30px}.tj-album-head small{font-size:13px;letter-spacing:.16em;color:#c2665f}.tj-album-head h3{margin:12px 0 0;font-size:clamp(58px,5vw,88px);line-height:.9;letter-spacing:-.05em}.tj-album-head p{margin:15px 0 0;font-size:16px;color:#9d8d8a;letter-spacing:.07em}.tj-tracklist{position:relative;z-index:2;counter-reset:track;display:grid;grid-template-columns:1fr 1fr;column-gap:28px;border-top:1px solid var(--line)}.tj-track{counter-increment:track;display:grid;grid-template-columns:40px 1fr;align-items:center;gap:11px;min-height:66px;border-bottom:1px solid var(--line);font-size:clamp(20px,1.7vw,27px);line-height:1.28;color:#f0e8e6}.tj-track::before{content:counter(track,decimal-leading-zero);font-size:12px;letter-spacing:.11em;color:#90716d}.tj-album-foot{position:relative;z-index:2;margin-top:24px;font-size:14px;line-height:1.65;color:#8f7f7c;letter-spacing:.08em}.tj-album-foot b{color:#ce6d66}
+.tj-album{position:relative;padding:8.5vh 3vw 7vh;border-left:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-start;overflow:hidden}.tj-album::before{content:"01";position:absolute;right:-.02em;top:.02em;font-size:clamp(180px,20vw,360px);line-height:.8;font-weight:950;letter-spacing:-.09em;color:rgba(184,81,75,.045);pointer-events:none}.tj-album-head{position:relative;z-index:2;margin-bottom:30px}.tj-album-head small{font-size:13px;letter-spacing:.16em;color:#c2665f}.tj-album-head h3{margin:12px 0 0;font-size:clamp(58px,5vw,88px);line-height:.9;letter-spacing:-.05em}.tj-album-head p{margin:15px 0 0;font-size:16px;color:#9d8d8a;letter-spacing:.07em}.tj-tracklist{position:relative;z-index:2;counter-reset:track;display:grid;grid-template-columns:1fr;border-top:1px solid var(--line)}.tj-track{counter-increment:track;display:grid;grid-template-columns:40px 1fr auto;align-items:center;gap:11px;min-height:52px;border-bottom:1px solid var(--line);font-size:clamp(18px,1.45vw,23px);line-height:1.28;color:#f0e8e6}.tj-track::before{content:counter(track,decimal-leading-zero);font-size:12px;letter-spacing:.11em;color:#90716d}.tj-track em{font-style:normal;font:600 10px/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em;color:#e08a80;border:1px solid rgba(224,138,128,.35);border-radius:99px;padding:6px 10px;white-space:nowrap}.tj-track.upcoming{color:#a3918e}.tj-track.upcoming::before{color:#6d5653}.tj-track.upcoming em{color:#7f6c69;border-color:rgba(255,255,255,.1)}.tj-track-group{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding:12px 0 6px;font:600 11px/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.15em;color:#ce6d66}.tj-track-group::after{content:"";flex:1;height:1px;background:rgba(255,255,255,.08)}.tj-track-group.upcoming{color:#7f6c69;padding-top:22px}.tj-album-foot{position:relative;z-index:2;margin-top:24px;font-size:14px;line-height:1.65;color:#8f7f7c;letter-spacing:.08em}.tj-album-foot b{color:#ce6d66}
 
 /* TJ / LIN TONGJIE — MUSIC SLIDESHOW */
 .tj-show{
@@ -174,8 +183,9 @@ a{color:inherit;text-decoration:none} img,video{display:block;max-width:100%}
 .tj-copy h2 span{color:#dc6f96}
 .tj-lead{
   max-width:560px;font-size:clamp(18px,1.8vw,27px);
-  line-height:1.48;color:#d7cdd0;margin:26px 0;
+  line-height:1.48;color:#d7cdd0;margin:26px 0 12px;
 }
+.tj-release-note{max-width:560px;font-size:14px;line-height:1.9;color:#9a8a90;margin:0 0 26px}
 .tj-meta{font-size:12px;letter-spacing:.15em;color:#806d74;line-height:1.8}
 .tj-meta #tjNowPlaying{color:#ffd0e0;font-weight:700}
 .tj-track-no{color:#9a8a90;font-size:11px;margin-left:8px;letter-spacing:.1em}
@@ -236,27 +246,49 @@ a{color:inherit;text-decoration:none} img,video{display:block;max-width:100%}
 .contact{min-height:100svh;padding:12vh 6vw;display:flex;flex-direction:column;justify-content:space-between;align-items:center;border-top:1px solid var(--line);background:radial-gradient(circle at 80% 30%,rgba(124,255,66,.08),transparent 24%),#030303;text-align:center}.contact .reveal{width:100%;display:flex;flex-direction:column;align-items:center}.contact .kicker{text-align:center}.mega{font-size:clamp(70px,13vw,210px);line-height:.8;letter-spacing:-.075em;font-weight:950;text-align:center}.mega span{color:var(--acid)}.contact footer{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;color:#777;font-size:11px;line-height:1.7}
 .home-btn{display:inline-flex;align-items:center;gap:10px;align-self:center;margin-top:42px;padding:15px 30px;border:1px solid rgba(124,255,66,.34);border-radius:99px;background:rgba(124,255,66,.08);color:#d8ffca;font-size:13px;font-weight:700;letter-spacing:.10em;text-decoration:none;cursor:pointer;transition:.2s}.home-btn:hover{background:rgba(124,255,66,.16);border-color:rgba(124,255,66,.6);color:#fff;transform:translateY(-2px)}
 
-/* ===== 易經王 LIVE CASE — same chapter layout as other pages ===== */
-.iching-case{background:#0b0614}
+/* ===== 易經王 LIVE CASE — 2026 改版：星圖玄金 ===== */
+.iching-case{background:radial-gradient(circle at 78% 18%,rgba(217,184,120,.07),transparent 28%),#0a0910}
 .iching-case .copy{z-index:2}
-.iching-case .kicker{color:#b78bff}
+.iching-case .kicker{color:#d9b878}
 .iching-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px 28px;flex-wrap:wrap;margin:0 0 22px}
 .iching-head h2{font-size:clamp(46px,6.2vw,104px);line-height:.96;letter-spacing:-.04em;margin:0;flex:1 1 auto;min-width:0}
-.iching-head h2 span{color:#d8b6ff}
+.iching-head h2 span{color:#e6cfa5}
 .iching-head .iching-link{flex:0 0 auto;align-self:flex-start;margin-top:clamp(6px,1.2vh,14px)}
-.iching-case .value{font-size:clamp(18px,2vw,29px);line-height:1.55;max-width:560px;color:#efe7fb;margin:0 0 22px}
-.iching-case .desc{font-size:15px;line-height:2;color:#9a8fb0;max-width:560px;margin:0 0 34px}
-.iching-case .pill{border-color:rgba(183,139,255,.24);color:#c6a9f2}
+.iching-case .value{font-size:clamp(18px,2vw,29px);line-height:1.55;max-width:560px;color:#f3ede1;margin:0 0 22px}
+.iching-case .desc{font-size:15px;line-height:2;color:#a49cae;max-width:560px;margin:0 0 34px}
+.iching-case .pill{border-color:rgba(217,184,120,.24);color:#e2cca5}
 .iching-facts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 0 32px;max-width:560px}
-.iching-fact{border:1px solid rgba(183,139,255,.18);border-radius:16px;padding:19px 21px;background:rgba(183,139,255,.05)}
-.iching-fact b{display:block;font-size:11px;letter-spacing:.14em;color:#b78bff;margin-bottom:9px}
-.iching-fact span{font-size:15px;color:#e8e0f5;line-height:1.55}
-.iching-link{display:inline-flex;align-items:center;gap:12px;padding:15px 26px;border:1px solid rgba(183,139,255,.5);border-radius:99px;background:rgba(183,139,255,.12);color:#efd9ff;font-size:14px;font-weight:700;letter-spacing:.05em;text-decoration:none;transition:.2s}
-.iching-link:hover{background:rgba(183,139,255,.22);transform:translateY(-2px);color:#fff}
+.iching-fact{border:1px solid rgba(217,184,120,.18);border-radius:16px;padding:19px 21px;background:rgba(217,184,120,.05)}
+.iching-fact b{display:block;font-size:11px;letter-spacing:.14em;color:#d9b878;margin-bottom:9px}
+.iching-fact span{font-size:15px;color:#eee6d8;line-height:1.55}
+.iching-link{display:inline-flex;align-items:center;gap:12px;padding:15px 26px;border:1px solid rgba(217,184,120,.48);border-radius:99px;background:rgba(217,184,120,.13);color:#f6e8cf;font-size:14px;font-weight:700;letter-spacing:.05em;text-decoration:none;transition:.2s}
+.iching-link:hover{background:rgba(217,184,120,.24);transform:translateY(-2px);color:#fff}
 .iching-link .url{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;opacity:.85}
 /* gallery cards: equal height, natural width (no crop), wheel/drag scroll like other pages */
-.iching-case .gallery .card{flex:0 0 auto;width:auto;height:var(--gallery-h);min-height:430px;background:#0b0614;border-radius:28px;overflow:hidden;scroll-snap-align:center;align-self:center;border:1px solid rgba(255,255,255,.1)}
-.iching-case .gallery .card img{display:block;width:auto;height:100%;object-fit:contain;object-position:center;background:#0b0614}
+.iching-case .gallery .card{flex:0 0 auto;width:auto;height:var(--gallery-h);min-height:430px;background:#0a0910;border-radius:28px;overflow:hidden;scroll-snap-align:center;align-self:center;border:1px solid rgba(255,255,255,.1)}
+.iching-case .gallery .card img{display:block;width:auto;height:100%;object-fit:contain;object-position:center;background:#0a0910}
+
+/* ===== 小花老師 — 小紅書端小工具：女性向貓咪 × 星藍暖金 ===== */
+.xiaohua-case{background:radial-gradient(circle at 82% 18%,rgba(255,223,107,.09),transparent 30%),radial-gradient(circle at 12% 86%,rgba(232,167,160,.07),transparent 28%),#0d172e}
+.xiaohua-case .copy{z-index:2}
+.xiaohua-case .kicker{color:#ffdf6b}
+.xiaohua-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px 28px;flex-wrap:wrap;margin:0 0 22px}
+.xiaohua-head h2{font-size:clamp(46px,6.2vw,104px);line-height:.96;letter-spacing:-.04em;margin:0;flex:1 1 auto;min-width:0;color:#fff8e7}
+.xiaohua-head h2 span{color:#ffdf6b}
+.xiaohua-badge{flex:0 0 auto;align-self:flex-start;margin-top:clamp(6px,1.2vh,14px);display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border:1px solid rgba(255,223,107,.42);border-radius:99px;background:rgba(255,223,107,.10);color:#fff2c8;font-size:13px;font-weight:700;letter-spacing:.05em}
+.xiaohua-badge::before{content:"✦";color:#ffdf6b}
+.xiaohua-case .value{font-size:clamp(18px,2vw,29px);line-height:1.55;max-width:560px;color:#fdf6e7;margin:0 0 22px}
+.xiaohua-case .value em{font-style:normal;color:#ffdf6b}
+.xiaohua-case .desc{font-size:15px;line-height:2;color:#a6b4d0;max-width:560px;margin:0 0 34px}
+.xiaohua-case .pill{border-color:rgba(255,223,107,.24);color:#f3dca0}
+.xiaohua-case .pill.live{background:rgba(255,223,107,.12);border-color:rgba(255,223,107,.5);color:#ffe9b3}
+.xiaohua-case .pill.live::before{background:#ffdf6b;box-shadow:0 0 8px #ffdf6b}
+.xiaohua-facts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 0 32px;max-width:560px}
+.xiaohua-fact{border:1px solid rgba(255,223,107,.18);border-radius:16px;padding:19px 21px;background:rgba(255,223,107,.05)}
+.xiaohua-fact b{display:block;font-size:11px;letter-spacing:.14em;color:#ffdf6b;margin-bottom:9px}
+.xiaohua-fact span{font-size:15px;color:#eee3d8;line-height:1.55}
+.xiaohua-case .gallery .card{flex:0 0 auto;width:calc(var(--gallery-h)*.75);height:var(--gallery-h);min-height:430px;background:#0d172e;border-radius:24px;overflow:hidden;scroll-snap-align:center;align-self:center;border:1px solid rgba(255,223,107,.16)}
+.xiaohua-case .gallery .card img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
 
 /* ===== CONTACT: IP pitch ===== */
 .ip-pitch{margin:40px auto 0;max-width:1080px;text-align:center}
@@ -352,6 +384,9 @@ body.video-open{overflow:hidden}
   .story{grid-template-columns:1fr;padding:76px 22px 52px}.chapter{display:block;min-height:auto}.copy{position:relative;top:auto;height:auto;min-height:48svh;padding:76px 22px 28px;justify-content:center}.media{min-height:auto}.gallery{padding:2vh 22px 44px;gap:14px;min-height:0}.card,.card.small{flex-basis:82vw;height:var(--gallery-h-mobile);min-height:350px;border-radius:21px}.gallery>article.auto-media-card{--gallery-media-h:var(--gallery-h-mobile);min-height:350px!important;border-radius:21px}.archive-work .card,.archive-work .card.portrait-card,.naruto-work .card.device,.sandbox-work .card.portrait-card{flex-basis:82vw}.collabs{display:block;padding:76px 22px 52px}.collab-board{grid-template-columns:1fr;margin-top:42px}.collab-item{min-height:82px}.collab-type{display:none}
   .axi-onepage,.gm-takeover,.gm-game-intro{display:block;padding:84px 22px 48px;min-height:auto}.axi-head{display:block}.axi-copy h2,.gm-copy h2,.gm-game-copy h2{font-size:20vw}.axi-cover{width:82vw;aspect-ratio:941/1672;margin:28px auto 0;transform:none;max-height:96svh}.gm-cover,.gm-game-cover{width:82vw;height:56svh;margin:28px auto 0;transform:none}.axi-gallery-wrap{margin-top:24px;padding-top:20px}
   .axi-phone{flex-basis:76vw;height:var(--gallery-h-mobile);min-height:350px;border-radius:32px}.axi-poster{flex-basis:78vw;height:var(--gallery-h-mobile);min-height:350px}
+  .axi-deck{width:88vw;height:var(--gallery-h-mobile);min-height:350px;border-radius:18px}.axi-wide{width:90vw;height:var(--gallery-h-mobile);min-height:350px;border-radius:18px}
+  .axi-progress{grid-template-columns:1fr 1fr 1fr;gap:8px;margin:14px 0 12px}.axi-progress div{padding:10px 10px;border-radius:12px}.axi-progress b{font-size:20px}.axi-progress span{font-size:11px}
+  .axi-roadmap{font-size:12px;line-height:1.65;margin-bottom:18px}
   .gm-world .copy{padding-bottom:34px}.gm-character-grid{grid-template-columns:1fr;gap:8px}.dragon-placeholder{flex-basis:82vw;height:var(--gallery-h-mobile);min-height:350px;border-radius:21px}.gm-card,.gm-card.poster-card,.gm-card.op-card{flex-basis:auto;height:var(--gallery-h-mobile);min-height:350px}.gm-skill-card{flex-basis:auto;height:var(--gallery-h-mobile);min-height:350px}.gallery-counter{right:22px;bottom:22px}.edit-entry{right:20px;top:14px}.dev-toolbar{right:10px;top:66px;max-width:calc(100vw - 20px);flex-wrap:wrap;gap:6px}.dev-toolbar .dev-label{display:none}
   .gm-game-wait{grid-template-columns:1fr;padding:84px 22px}.tj-profile{display:block;min-height:auto}.tj-profile-photo{min-height:86svh;border-right:0;border-bottom:1px solid var(--line)}.tj-profile-photo .mark{left:22px;bottom:30px}.tj-profile-info{padding:76px 22px 54px}.tj-facts{grid-template-columns:1fr}.tj-profile-position{grid-template-columns:1fr}.tj-album{padding:72px 22px 62px;border-left:0;border-top:1px solid var(--line)}.tj-tracklist{grid-template-columns:1fr}.tj-track{min-height:52px}.tj-show{display:block;min-height:auto}.tj-copy{padding:84px 22px 36px;background:#090808}.tj-copy h2{font-size:22vw}.tj-stage{height:68svh}.tj-slide{padding:12px}.tj-caption{left:22px;bottom:22px}.tj-count{right:22px;top:22px}.tj-volume{width:82px}.next{padding:84px 22px}.contact{padding:84px 22px 36px}.contact footer{display:block;text-align:center}  .video-modal{padding:0}.video-modal video{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;object-fit:contain}.video-close{right:12px;top:12px}
 }
@@ -364,11 +399,62 @@ body.video-open{overflow:hidden}
   .iching-fact{padding:15px 17px}
   .iching-fact span{font-size:14px;line-height:1.45}
   .iching-case .desc{margin-bottom:26px;line-height:1.9}
+  .xiaohua-case .copy{padding-top:76px;padding-bottom:32px;min-height:48svh;justify-content:center}
+  .xiaohua-case .gallery{padding:2vh 22px 44px;gap:14px}
+  .xiaohua-case .gallery .card{flex-basis:auto;width:calc(var(--gallery-h-mobile)*.75);height:var(--gallery-h-mobile);min-height:350px;border-radius:20px}
+  .xiaohua-head{gap:14px 18px;margin-bottom:22px}
+  .xiaohua-head .xiaohua-badge{margin-top:0;padding:10px 16px;font-size:12px}
+  .xiaohua-facts{grid-template-columns:1fr 1fr;gap:10px;margin-bottom:24px}
+  .xiaohua-fact{padding:12px 13px}.xiaohua-fact span{font-size:13px;line-height:1.45}
+  .xiaohua-case .desc{margin-bottom:26px;line-height:1.9}
   .ip-pitch-grid{justify-content:center}
   .ip-contact{gap:12px 16px}
   .ip-contact-item{font-size:13px;padding:9px 16px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* ===== 全息倉 HUB — 左大右小自動輪播，點擊進案例次頁 ===== */
+.holo-hub{background:radial-gradient(circle at 22% 18%,rgba(92,160,255,.10),transparent 32%),radial-gradient(circle at 84% 78%,rgba(255,206,122,.07),transparent 28%),#05070c;min-height:100svh;display:flex;flex-direction:column;align-items:stretch;justify-content:center;padding:96px 5vw 42px;gap:clamp(16px,2.4vh,28px)}
+.holo-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px 40px;flex-wrap:wrap}
+.holo-head .kicker{color:#8fc4ff;text-transform:none}
+.holo-head h2{font-size:clamp(54px,7.2vw,120px);line-height:.88;letter-spacing:-.05em;margin:12px 0 0;color:#f3f7ff}
+.holo-wordmark{margin:10px 0 0;line-height:1}
+.holo-head-copy{max-width:540px;padding-bottom:6px}
+.holo-head-copy .value{font-size:clamp(17px,1.7vw,25px);line-height:1.5;color:#e8eef8;margin:0 0 10px}
+.holo-head-copy .desc{font-size:14px;line-height:1.85;color:#95a4bd;margin:0}
+.holo-stage{width:100%;display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:clamp(12px,1.5vw,22px);align-items:stretch;height:min(56vh,520px);min-height:340px}
+.holo-cell{position:relative;display:block;overflow:hidden;border-radius:26px;border:1px solid rgba(255,255,255,.12);background:#0b101a;text-decoration:none;color:#fff;isolation:isolate;transition:transform .35s,border-color .35s,box-shadow .35s}
+.holo-cell:hover{transform:translateY(-4px);border-color:rgba(143,196,255,.55);box-shadow:0 24px 70px rgba(0,0,0,.45)}
+.holo-cell.is-active{border-color:rgba(143,196,255,.45);box-shadow:0 0 0 1px rgba(143,196,255,.14),0 22px 60px rgba(20,60,120,.22)}
+.holo-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .9s ease,transform 5s ease}
+.holo-slide.on{opacity:1;transform:scale(1)}
+.holo-cell::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,8,16,.05) 30%,rgba(4,8,16,.86) 100%);pointer-events:none}
+.holo-cell-meta{position:absolute;left:clamp(18px,2.2vw,34px);right:clamp(18px,2.2vw,34px);bottom:clamp(20px,2.4vw,34px);z-index:2;display:flex;flex-direction:column;gap:5px}
+.holo-tag{font:600 11px/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.16em;color:#8fc4ff}
+.holo-cell-small .holo-tag{color:#ffd28a}
+.holo-cell-meta b{font-size:clamp(24px,2.6vw,42px);line-height:1.1;letter-spacing:-.02em}
+.holo-cell-meta small{font-size:13px;color:#c5d2e6;letter-spacing:.04em}
+.holo-enter{position:absolute;top:clamp(16px,1.8vw,26px);right:clamp(16px,1.8vw,26px);z-index:2;padding:9px 16px;border-radius:99px;border:1px solid rgba(255,255,255,.28);background:rgba(8,14,26,.55);backdrop-filter:blur(8px);font-size:12px;font-weight:700;letter-spacing:.04em;transition:.25s}
+.holo-cell:hover .holo-enter{background:#8fc4ff;color:#06101f;border-color:#8fc4ff}
+.holo-bars{position:absolute;left:clamp(18px,2.2vw,34px);right:clamp(18px,2.2vw,34px);bottom:9px;z-index:3;display:flex;gap:6px}
+.holo-bars i{height:2px;flex:1;border-radius:2px;background:rgba(255,255,255,.22);overflow:hidden}
+.holo-bars i::after{content:"";display:block;height:100%;width:0;background:#8fc4ff}
+.holo-cell.is-active .holo-bars i.done::after{width:100%}
+.holo-cell.is-active .holo-bars i.now::after{width:100%;animation:holoBar 3.6s linear forwards}
+@keyframes holoBar{from{width:0}to{width:100%}}
+.holo-foot{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);padding-top:18px}
+.holo-foot-text{font-size:13px;line-height:1.9;color:#9aa9c2;max-width:900px}
+.holo-foot-text b{color:#e9f1ff;font-weight:700}
+.holo-foot-link{flex:0 0 auto;font-size:13px;font-weight:700;color:#8fc4ff;text-decoration:none;letter-spacing:.04em}
+.holo-foot-link:hover{color:#fff}
+@media(max-width:760px){
+ .holo-hub{padding:84px 22px 42px;gap:20px}
+ .holo-head h2{font-size:clamp(46px,12vw,72px)}
+ .holo-stage{grid-template-columns:1fr;height:auto;min-height:0;gap:14px}
+ .holo-cell-big{height:min(44vh,340px);min-height:250px}
+ .holo-cell-small{height:min(34vh,260px);min-height:200px}
+ .holo-cell-meta b{font-size:26px}
+ .holo-cell-meta small{font-size:12px}
+}
 </style>
 </head>
 <body>
@@ -400,12 +486,12 @@ body.video-open{overflow:hidden}
 <nav class="topnav" id="topnav">
   <a class="brand" href="#top">ABiNGO <small>王盛業</small></a>
   <div class="links">
-    <a href="#past">PAST WORK</a><a href="#collabs">IP / BRAND</a><a href="#story">STORY</a><a href="#product">PRODUCT</a><a href="#dragon">DRAGON</a><a href="#axi">NEW IP</a><a href="#tj-profile">TJ</a><a href="#iching">易經王</a><a href="#contact">CONTACT</a>
+    <a href="#holo">全息倉</a><a href="#xolo-ip">筱7</a><a href="#dragon">DRAGON</a><a href="#axi">NEW IP</a><a href="#tj-profile">TJ</a><a href="#iching">易經王</a><a href="#xiaohua">小花老師</a><a href="#contact">CONTACT</a>
   </div>
 </nav>
 
 <div class="yearrail">
-  <a href="#top" data-id="top" class="active">NOW</a><a href="#past" data-id="past">PAST</a><a href="#naruto" data-id="naruto">NARUTO</a><a href="#sandbox" data-id="sandbox">SANDBOX</a><a href="#collabs" data-id="collabs">IP/BRAND</a><a href="#story" data-id="story">STORY</a><a href="#product" data-id="product">PRODUCT</a><a href="#xolo-ip" data-id="xolo-ip">筱7</a><a href="#dragon" data-id="dragon">DRAGON</a><a href="#axi" data-id="axi">AXI</a><a href="#gm" data-id="gm">GM</a><a href="#tj-profile" data-id="tj-profile">TJ</a><a href="#iching" data-id="iching">易經王</a><a href="#contact" data-id="contact">NEXT</a>
+  <a href="#top" data-id="top" class="active">NOW</a><a href="#holo" data-id="holo">全息倉</a><a href="#xolo-ip" data-id="xolo-ip">筱7</a><a href="#dragon" data-id="dragon">DRAGON</a><a href="#axi" data-id="axi">AXI</a><a href="#gm" data-id="gm">GM</a><a href="#tj-profile" data-id="tj-profile">TJ</a><a href="#iching" data-id="iching">易經王</a><a href="#xiaohua" data-id="xiaohua">小花老師</a><a href="#contact" data-id="contact">NEXT</a>
 </div>
 
 <section class="hero hero-abstract" id="top">
@@ -427,148 +513,43 @@ body.video-open{overflow:hidden}
 
 
 
-<section class="chapter archive-work" id="past">
-  <div class="copy reveal">
-    <div class="kicker">02 / PAST WORK — SELECTED HOLOGRAM PROJECTS</div><h2>BEFORE<br>NOW.</h2>
-    <div class="value">全息艙在B端的各種應用案例</div>
-    <div class="pills"><span class="pill">2022 WINTER OLYMPICS</span><span class="pill">AUDI</span><span class="pill">McDONALD'S</span><span class="pill">DYSON × AYAYI</span></div>
-    <div class="legacy-note">SCROLL / DRAG → 查看更多過往項目</div>
-  </div>
-  <div class="media"><div class="gallery">
-    <article class="card"><img src="MEDIA/P01/archive_olympics.jpg" alt="2022冬奧會六面全息艙項目"><div class="shade"></div><div class="label"><b>2022 Winter Olympics</b><span>6-PANEL HOLOGRAPHIC CHAMBER</span></div></article>
-    <article class="card"><img src="MEDIA/P01/archive_metro.jpg" alt="地鐵四面全息廣告"><div class="shade"></div><div class="label"><b>Metro Advertisement</b><span>4-PANEL HOLOGRAPHIC CHAMBER</span></div></article>
-    <article class="card portrait-card"><img src="MEDIA/P01/archive_audi.jpg" alt="AUDI品牌發佈活動"><div class="shade"></div><div class="label"><b>AUDI</b><span>BRAND LAUNCH EVENT</span></div></article>
-    <article class="card portrait-card"><img src="MEDIA/P01/archive_mcdonalds.jpg" alt="麥當勞全息遊戲區"><div class="shade"></div><div class="label"><b>McDonald's</b><span>HOLOGRAPHIC GAME ZONE</span></div></article>
-    <article class="card portrait-card"><img src="MEDIA/P01/archive_dyson_ayayi.jpg" alt="Dyson與AYAYI新品發佈活動"><div class="shade"></div><div class="label"><b>Dyson × AYAYI</b><span>NEW PRODUCT LAUNCH</span></div></article>
-    <article class="card"><img src="MEDIA/P01/archive_mj.jpg" alt="Michael Jackson全息演唱會"><div class="shade"></div><div class="label"><b>Michael Jackson</b><span>HOLOGRAPHIC “RESURRECTION” CONCERT</span></div></article>
-    <article class="card portrait-card"><img src="MEDIA/P01/archive_asian_superstars.jpg" alt="亞洲巨星全息演唱會項目"><div class="shade"></div><div class="label"><b>Asian Superstars</b><span>HOLOGRAPHIC CONCERT</span></div></article>
-  </div></div>
-</section>
-
-<section class="chapter naruto-work" id="naruto">
-  <div class="copy reveal">
-    <div class="kicker">03 / PAST WORK — NARUTO × XOLOme</div><h2>BRING THE<br>COLLECTION<br>TO LIFE.</h2>
-    <div class="value">把收藏中的角色帶進桌面場景：通過 3D 全息顯示與 AI，讓實體手辦與數字角色體驗形成聯動。</div>
-    <div class="desc">項目素材包含桌面場景、設備展示與卡片觸發體驗，重點呈現“IP 收藏 → 數字內容 → 全息展示”的體驗路徑。</div>
-    <div class="pills"><span class="pill">NARUTO</span><span class="pill">3D HOLOGRAM</span><span class="pill">AI</span><span class="pill">COLLECTIBLE EXPERIENCE</span></div>
-  </div>
-  <div class="media"><div class="gallery">
-    <article class="card device"><img src="MEDIA/P02/naruto_device.jpg" alt="Naruto XOLOme設備主視覺"><div class="label"><b>NARUTO × XOLOme</b><span>HERO DEVICE</span></div></article>
-    <article class="card"><img src="MEDIA/P02/naruto_lifestyle.jpg" alt="火影忍者全息桌面生活場景"><div class="shade"></div><div class="label"><b>Bring the collections to life</b><span>LIFESTYLE</span></div></article>
-    <article class="card"><img src="MEDIA/P02/naruto_desk.jpg" alt="火影忍者桌面全息場景"><div class="shade"></div><div class="label"><b>Desktop Collection</b><span>IP DISPLAY</span></div></article>
-    <article class="card"><img src="MEDIA/P02/naruto_card_01.jpg" alt="火影忍者卡片互動體驗一"><div class="shade"></div><div class="label"><b>Card Trigger</b><span>INTERACTIVE / 01</span></div></article>
-    <article class="card"><img src="MEDIA/P02/naruto_card_02.jpg" alt="火影忍者卡片互動體驗二"><div class="shade"></div><div class="label"><b>Character Card</b><span>INTERACTIVE / 02</span></div></article>
-    <article class="card"><img src="MEDIA/P02/naruto_setup.jpg" alt="火影忍者全息設備佈置"><div class="shade"></div><div class="label"><b>Desk Setup</b><span>SCENE / PROCESS</span></div></article>
-  </div></div>
-</section>
-
-<section class="chapter sandbox-work" id="sandbox">
-  <div class="copy reveal">
-    <div class="kicker">04 / PAST WORK — THE SANDBOX × XOLOme</div><h2>PORTAL<br>TO THE<br>VIRTUAL.</h2>
-    <div class="value">在上海浦東線下場景中，把虛擬角色“帶到現實”：全息設備、合影互動與現場展示共同構成入口。</div>
-    <div class="desc">資料中包含浦東官方媒體報道、虛擬角色全息合影、開幕現場，以及 The Sandbox 定製設備展示。</div>
-    <div class="pills"><span class="pill">THE SANDBOX</span><span class="pill">SHANGHAI PUDONG</span><span class="pill">HOLOGRAM BOOTH</span><span class="pill">VIRTUAL CHARACTER</span></div>
-  </div>
-  <div class="media"><div class="gallery">
-    <article class="card device portrait-card"><img src="MEDIA/P03/sandbox_device.jpg" alt="The Sandbox XOLOme定製全息設備"><div class="label"><b>The Sandbox × XOLOme</b><span>CUSTOM HOLOGRAM DEVICE</span></div></article>
-    <article class="card"><img src="MEDIA/P03/sandbox_booth.jpg" alt="與虛擬角色進行全息合影"><div class="shade"></div><div class="label"><b>Hologram Booth Photo</b><span>VIRTUAL CHARACTER</span></div></article>
-    <article class="card"><img src="MEDIA/P03/sandbox_opening.jpg" alt="The Sandbox全息項目開幕現場"><div class="shade"></div><div class="label"><b>Opening Ceremony</b><span>ON-SITE</span></div></article>
-    <article class="card"><img src="MEDIA/P03/sandbox_venue.jpg" alt="The Sandbox項目線下現場"><div class="shade"></div><div class="label"><b>Shanghai Pudong</b><span>EXHIBITION SPACE</span></div></article>
-    <article class="card portrait-card"><img src="MEDIA/P03/sandbox_device_close.jpg" alt="The Sandbox定製設備近景"><div class="shade"></div><div class="label"><b>Portal Device</b><span>DETAIL</span></div></article>
-    <article class="card"><img src="MEDIA/P03/sandbox_media.jpg" alt="上海浦東官方媒體報道畫面"><div class="shade"></div><div class="label"><b>Official Media Coverage</b><span>PUDONG / SHANGHAI</span></div></article>
-  </div></div>
-</section>
-
-<section class="collabs" id="collabs">
-  <div class="reveal">
-    <div class="kicker">05 / IP + BRAND COLLABORATIONS</div>
-    <h2>WORKED<br>WITH.</h2>
-    <div class="lead">不只是客戶，許多時刻更多是交流，資源置換共贏合作。</div>
-    <div class="desc">當前先以文字品牌牆呈現；待確認公開權限後，再替換爲正式 Logo 與項目主視覺。</div>
-    <div class="pills"><span class="pill">BRAND × IP</span><span class="pill">HOLOGRAM CONTENT</span><span class="pill">INTERACTIVE</span><span class="pill">VISUAL APPLICATION</span></div>
-  </div>
-  <div class="collab-board reveal">
-    <div class="collab-item"><span class="collab-no">01</span><div class="collab-name">麥當勞<small>MCDONALD'S</small></div><span class="collab-type">HOLOGRAM</span></div>
-    <div class="collab-item"><span class="collab-no">02</span><div class="collab-name">泰迪熊<small>TEDDY BEAR</small></div><span class="collab-type">BRAND IP</span></div>
-    <div class="collab-item"><span class="collab-no">03</span><div class="collab-name">Dyson<small>DYSON × AYAYI</small></div><span class="collab-type">BRAND IP</span></div>
-    <div class="collab-item"><span class="collab-no">04</span><div class="collab-name">開心宇宙<small>HAPPY UNIVERSE</small></div><span class="collab-type">BRAND IP</span></div>
-    <div class="collab-item"><span class="collab-no">05</span><div class="collab-name">可口可樂<small>COCA-COLA</small></div><span class="collab-type">HOLOGRAM</span></div>
-    <div class="collab-item"><span class="collab-no">06</span><div class="collab-name">長安衛<small>CHANG'AN GUARD</small></div><span class="collab-type">HOLOGRAM</span></div>
-    <div class="collab-item"><span class="collab-no">07</span><div class="collab-name">The Sandbox<small>VIRTUAL WORLD / IP</small></div><span class="collab-type">HOLOGRAM</span></div>
-    <div class="collab-item"><span class="collab-no">08</span><div class="collab-name">豬豬俠<small>GG BOND</small></div><span class="collab-type">HOLOGRAM</span></div>
-    <div class="collab-item"><span class="collab-no">09</span><div class="collab-name">超時空輝夜姬<small>IP COLLABORATION</small></div><span class="collab-type">HOLOGRAM</span></div>
-    <div class="collab-item"><span class="collab-no">10</span><div class="collab-name">民族娃娃<small>IP COLLABORATION</small></div><span class="collab-type">HOLOGRAM</span></div>
-    <div class="collab-item"><span class="collab-no">11</span><div class="collab-name">火影忍者<small>NARUTO</small></div><span class="collab-type">HOLOGRAM</span></div>
-    <div class="collab-item"><span class="collab-no">12</span><div class="collab-name">模壽<small>IP COLLABORATION</small></div><span class="collab-type">HOLOGRAM</span></div>
-    <div class="collab-foot">SELECTED COLLABORATIONS / 具體 Logo、項目素材與公開順序以最終可披露範圍爲準。</div>
-  </div>
-</section>
-
-<section class="story" id="story">
-  <div class="reveal"><div class="kicker">06 / CREATIVE EVOLUTION — 2016 → 2026</div><h2>NOT A<br>RÉSUMÉ.</h2></div>
-  <div class="story-board reveal">
-    <div class="story-flow">
-      <article class="story-node"><small>PHASE 02</small><b>BRAND × IP</b><p>角色從自有創作延伸到品牌內容賦能，讓品牌擁有更生動的敘事入口和可傳播的視覺人格。</p></article>
-      <article class="story-node"><small>PHASE 03</small><b>HOLOGRAM</b><p>把二維內容變成現場體驗：全息、互動和空間裝置，讓角色真正進入現實場景。</p></article>
-      <article class="story-node"><small>PHASE 04</small><b>PRODUCT</b><p>內容結合軟件與硬件，創造成爲新入口的載體。</p></article>
-      <article class="story-node"><div><small>2026 / NEXT</small><b>NEW IPS KEEP EXPANDING</b><p>龍寶星球、超級舌阿蜥、格納庫雜兵團與 TJ 音樂共同構成新的AI時代階段：</p></div><span class="story-tag">角色 → 品牌 → 互動 → 產品 → 內容宇宙</span></article>
+<section class="chapter holo-hub" id="holo">
+  <div class="holo-head reveal">
+    <div><div class="kicker">02 / 全息艙 — H-Box &amp; XOLOme</div><h2 class="holo-wordmark">全息艙</h2></div>
+    <div class="holo-head-copy">
+      <div class="value">從 B 端 H-BOX 大全息艙，到桌上的 XOLOme 小全息艙</div>
+      <div class="desc">同一套全息與 AI 能力，兩種尺度。不點擊時兩格自動輪播；點任一格展開案例次頁。</div>
     </div>
   </div>
-</section>
-
-
-
-
-
-<section class="chapter product" id="product">
-  <div class="copy reveal">
-    <div class="kicker">07 / PRODUCT — HOLOGRAM</div><div class="xolo-logo-lockup" aria-label="XOLOme" hidden><img src="assets/xolome_logo_dark.png" alt="XOLOme"></div>
-    <div class="value">從“製作全息內容”繼續往前，把能力變成真正可以使用的 C 端產品。</div>
-    <div class="pills"><span class="pill live">PREPARING FOR LAUNCH</span><span class="pill">AI × HOLOGRAM</span></div>
+  <div class="holo-stage reveal">
+    <a class="holo-cell holo-cell-big" href="hologram.html#big" aria-label="展開 H-BOX 大全息艙案例">
+      <img class="holo-slide on" src="MEDIA/P11/holo_big_lineup.jpg" alt="H-BOX 全息艙產品矩陣">
+      <img class="holo-slide" src="MEDIA/P11/holo_big_4panel.jpg" alt="四拼接大全息艙">
+      <img class="holo-slide" src="MEDIA/P01/archive_olympics.jpg" alt="2022 冬奧會六拼接全息艙">
+      <img class="holo-slide" src="MEDIA/P01/archive_metro.jpg" alt="深圳地鐵四拼接全息廣告">
+      <span class="holo-enter">展開案例 ↗</span>
+      <div class="holo-cell-meta"><span class="holo-tag">01 / H-BOX</span><b>H-BOX</b><small>大全息艙 · B 端大型空間與商業項目</small></div>
+      <div class="holo-bars"><i></i><i></i><i></i><i></i></div>
+    </a>
+    <a class="holo-cell holo-cell-small" href="hologram.html#small" aria-label="展開 XOLOme 小全息艙案例">
+      <img class="holo-slide on" src="MEDIA/P11/holo_small_collide.jpg" alt="XOLOme 小全息艙主題套殼碰撞">
+      <img class="holo-slide" src="MEDIA/P11/holo_small_box.jpg" alt="XOLOme 小全息艙立體主機">
+      <img class="holo-slide" src="MEDIA/P11/holo_small_shell.jpg" alt="XOLOme 小全息艙 IP 主題套殼">
+      <img class="holo-slide" src="MEDIA/P11/holo_small_poster.jpg" alt="XOLOme 小全息艙全息 AI 夥伴海報">
+      <span class="holo-enter">展開案例 ↗</span>
+      <div class="holo-cell-meta"><span class="holo-tag">02 / XOLOme</span><b>XOLOme</b><small>小全息艙 · 桌面 AI 潮玩 / 換殼 / NFC / 手辦活化</small></div>
+      <div class="holo-bars"><i></i><i></i><i></i><i></i></div>
+    </a>
   </div>
-  <div class="media"><div class="gallery">
-    <article class="card video-card">
-      <video class="video-preview" src="MEDIA/P04/1.mp4" muted loop playsinline preload="metadata" aria-label="點擊放大全屏播放"></video>
-      <div class="shade"></div><div class="label"><b>01</b><span>PRODUCT FILM</span></div>
-    </article>
-    <article class="card">
-      <img src="MEDIA/P04/2.png" alt="XOLOme 02" loading="lazy">
-      <div class="shade"></div><div class="label"><b>02</b><span>XOLOme</span></div>
-    </article>
-    <article class="card">
-      <img src="MEDIA/P04/3.png" alt="XOLOme 03" loading="lazy">
-      <div class="shade"></div><div class="label"><b>03</b><span>XOLOme</span></div>
-    </article>
-    <article class="card">
-      <img src="MEDIA/P04/4.png" alt="XOLOme 04" loading="lazy">
-      <div class="shade"></div><div class="label"><b>04</b><span>XOLOme</span></div>
-    </article>
-    <article class="card">
-      <img src="MEDIA/P04/5.png" alt="XOLOme 05" loading="lazy">
-      <div class="shade"></div><div class="label"><b>05</b><span>XOLOme</span></div>
-    </article>
-    <article class="card">
-      <img src="MEDIA/P04/6.png" alt="XOLOme 06" loading="lazy">
-      <div class="shade"></div><div class="label"><b>06</b><span>XOLOme</span></div>
-    </article>
-    <article class="card">
-      <img src="MEDIA/P04/7.png" alt="XOLOme 07" loading="lazy">
-      <div class="shade"></div><div class="label"><b>07</b><span>XOLOme</span></div>
-    </article>
-    <article class="card">
-      <img src="MEDIA/P04/8.jpg" alt="XOLOme 08" loading="lazy">
-      <div class="shade"></div><div class="label"><b>08</b><span>XOLOme</span></div>
-    </article>
-    <article class="card">
-      <img src="MEDIA/P04/9.gif" alt="XOLOme 09 全息相冊" loading="lazy">
-      <div class="shade"></div><div class="label"><b>09</b><span>HOLOGRAM ALBUM</span></div>
-    </article>
-  </div></div>
+  <div class="holo-foot reveal">
+    <div class="holo-foot-text"><b>16 年全息生態 · 100+ 落地案例</b>：冬奧會六拼接力、深圳地鐵四拼廣告、麥當勞 Magic-Box、飛書數字人、AUDI × 肖戰、Dyson × AYAYI；合作客戶亦含 Solo Me（小泉一唱）。從 B 端 H-BOX 到 C 端 XOLOme，持續把角色與內容帶進現實。</div>
+    <a class="holo-foot-link" href="hologram.html">進入全息倉次頁 →</a>
+  </div>
 </section>
 
 <section class="chapter xolo-ip" id="xolo-ip">
   <div class="copy reveal">
-    <div class="kicker">07B / XOLOme IP — 筱7 / 7VII</div>
+    <div class="kicker">03 / XOLOme IP — 筱7 / 7VII</div>
     <h2>MEET<br>7VII.</h2>
     <div class="value">XOLOme 的 IP 角色「筱7」：從角色設計手稿、世界觀設定，3D 定稿，到繪本的完整視覺延展。</div>
     <div class="desc">這一頁按創作過程編排：先看角色造型與設定，再進入繪本章節。所有豎版繪本頁與橫版設定稿都保持原始比例，不統一裁切。</div>
@@ -593,13 +574,15 @@ body.video-open{overflow:hidden}
 
 <section class="chapter dragon-planet" id="dragon">
   <div class="copy reveal">
-    <div class="kicker">08 / ORIGINAL IP — DRAGON PLANET</div><h2>DRAGON<br>PLANET.</h2>
+    <div class="kicker">04 / ORIGINAL IP — DRAGON PLANET</div><h2>DRAGON<br>PLANET.</h2>
     <div class="value">龍寶 / DRAGON PLANET / 龍寶星球</div>
-    <div class="desc">一個小恐龍來地球探險的故事<br>有故事小說版號，喜馬拉雅有聲書，授權服裝，親子空間等落地經驗。</div>
-    <div class="pills"><span class="pill live">ORIGINAL IP</span><span class="pill">WORLD</span><span class="pill">ILLUSTRATION</span><span class="pill">PUBLISHING</span><span class="pill">MOTION</span></div>
-    <div class="dragon-material-note">已合併原先重複的龍寶頁面；當前這一屏即爲龍寶完整入口。素材順序按已上傳內容整理爲：Motion 01 → Motion 02 → Cover → World → Campus → Illustration &amp; Publishing。</div>
+    <div class="desc">一個小恐龍來地球探險的故事<br>有故事小說版號，喜馬拉雅有聲書，授權服裝，親子空間等落地經驗。<br>新進度：已完成捏捏樂產品打樣提案。</div>
+    <div class="pills"><span class="pill live">ORIGINAL IP</span><span class="pill">WORLD</span><span class="pill">ILLUSTRATION</span><span class="pill">PUBLISHING</span><span class="pill">MOTION</span><span class="pill">捏捏樂 · 打樣提案</span></div>
+    <div class="dragon-material-note">已合併原先重複的龍寶頁面；當前這一屏即爲龍寶完整入口。最新更新置頂：捏捏樂初版打樣（圖 / 視頻）→ Motion 05 → Motion 06 → Cover → World → Campus → Illustration &amp; Publishing。</div>
   </div>
   <div class="media"><div class="gallery">
+    <article class="card"><img src="MEDIA/P06/dragon_squishy_sample.jpg" alt="龍寶捏捏樂初版打樣實物"><div class="shade"></div><div class="label"><b>捏捏樂 · 初版打樣</b><span>SQUISHY / FIRST PROTOTYPE</span></div></article>
+    <article class="card video-card"><video class="video-preview" src="MEDIA/P06/dragon_squishy_sample.mp4" muted loop playsinline preload="metadata" aria-label="點擊放大全屏播放"></video><div class="shade"></div><div class="label"><b>捏捏樂 · 打樣實拍</b><span>SQUISHY / PROTOTYPE FILM</span></div></article>
     <article class="card video-card">
       <video class="video-preview" src="MEDIA/P06/dragon_motion_space.mp4" muted loop playsinline preload="metadata" aria-label="點擊放大全屏播放"></video>
       <div class="shade"></div><div class="label"><b>Motion 05</b><span>SPACE JOURNEY</span></div>
@@ -619,10 +602,10 @@ body.video-open{overflow:hidden}
 <section class="axi-onepage" id="axi">
   <div class="axi-head">
     <div class="axi-copy reveal">
-      <div class="kicker">09 / NEW IP — WECHAT MINI GAME</div>
+      <div class="kicker">05 / NEW IP — WECHAT MINI GAME</div>
       <h2>超級舌<br><span>阿蜥</span></h2>
       <p>一個動作就是玩法：伸舌、黏住、鬆手、飛出去。城市、美食和角色收集都圍繞這個核心循環展開。</p>
-      <div class="pills"><span class="pill live">準備上線</span><span class="pill">微信小遊戲</span><span class="pill">一指操控</span></div>
+      <div class="pills"><span class="pill live">杭州門店聯名中</span><span class="pill">微信小遊戲</span><span class="pill">一指操控</span></div>
     </div>
     <div class="axi-cover reveal" id="axiCover" role="button" tabindex="0" aria-label="點擊打開超級舌阿蜥小程序二維碼">
       <img src="MEDIA/P07/superaxi_game_start.jpg" alt="超級舌阿蜥遊戲主視覺">
@@ -630,11 +613,24 @@ body.video-open{overflow:hidden}
   </div>
   <div class="axi-gallery-wrap reveal">
     <div class="axi-intro">
-      <div class="kicker">PLAY / CITY / CHARACTER</div>
-      <div class="value">已於杭州"開心宇宙"線下門店達成合作</div>
-      <div class="pills"><span class="pill">GAMEPLAY</span><span class="pill">CITY</span><span class="pill">FOOD</span><span class="pill">CHARACTER</span></div>
+      <div class="kicker">PROGRESS / 2027 — 杭州「開心宇宙」限定聯名</div>
+      <div class="value">線上有用戶，門店有場景：阿蜥已經跑起來</div>
+      <div class="axi-progress">
+        <div><b>1,000+</b><span>小遊戲總註冊用戶（已破千）</span></div>
+        <div><b>370</b><span>門店現場用戶（截至 12/25）</span></div>
+        <div><b>2027.03</b><span>首批輕周邊到店 · 門店活動同步上線</span></div>
+      </div>
+      <div class="axi-roadmap"><b>未來開發：</b>春節後輕周邊開產（貼紙 / 吧唧 / 立牌 / 節氣桌曆，4 類 9 款）→ 6 月伸縮舌毛絨鑰匙圈小批量試水 → 9 月主力款（3D 換裝手辦 / 盲盒 / 杭州限定禮盒）或阿蜥茶寵；門店大屏旁計劃立一尊約 1.1 米高等身阿蜥雕塑。</div>
+      <div class="pills"><span class="pill live">2027 提案已出</span><span class="pill">GAMEPLAY</span><span class="pill">CITY</span><span class="pill">FOOD</span><span class="pill">CHARACTER</span></div>
     </div>
     <div class="media"><div class="gallery">
+      <article class="axi-deck"><img src="MEDIA/P07/axi_ppt_data.jpg" alt="2027 杭州聯名提案：已達成數據" loading="lazy"><div class="shade"></div><div class="label"><b>已達成數據</b><span>1,000+ USERS / 370 ON-SITE</span></div></article>
+      <article class="axi-deck"><img src="MEDIA/P07/axi_ppt_roadmap.jpg" alt="三階段產品路線" loading="lazy"><div class="shade"></div><div class="label"><b>2027 產品路線</b><span>MERCH · KEYCHAIN · FIGURE</span></div></article>
+      <article class="axi-deck"><img src="MEDIA/P07/axi_ppt_figure.jpg" alt="3D 阿蜥換裝手辦概念圖" loading="lazy"><div class="shade"></div><div class="label"><b>3D 換裝手辦</b><span>9月主力 / 白娘子·小青·法海</span></div></article>
+      <article class="axi-deck"><img src="MEDIA/P07/axi_ppt_teapet.jpg" alt="阿蜥茶寵概念圖" loading="lazy"><div class="shade"></div><div class="label"><b>阿蜥茶寵</b><span>NEW PRODUCT / HANGZHOU</span></div></article>
+      <article class="axi-wide"><img src="MEDIA/P07/axi_onsite_crowd.jpg" alt="門店大屏前圍觀的玩家" loading="lazy"><div class="shade"></div><div class="label"><b>現場圍觀</b><span>ON-SITE / CROWD</span></div></article>
+      <article class="axi-phone"><img src="MEDIA/P07/axi_onsite_kids.jpg" alt="家長與孩子在門店大屏前玩超級舌阿蜥" loading="lazy"><div class="shade"></div><div class="label"><b>親子同玩</b><span>ON-SITE / FAMILY</span></div></article>
+      <article class="axi-wide"><img src="MEDIA/P07/axi_onsite_players.jpg" alt="門店大屏互動現場實拍" loading="lazy"><div class="shade"></div><div class="label"><b>大屏互動</b><span>ON-SITE / PLAYERS</span></div></article>
       <article class="axi-phone"><img src="MEDIA/P07/superaxi_game_start.jpg" alt="超級舌阿蜥開始界面"><div class="label"><b>首頁</b><span>GAME START</span></div></article>
       <article class="axi-phone"><img src="MEDIA/P07/superaxi_onsite_1475.jpg" alt="現場安裝 阿蜥亮相"><div class="label"><b>現場</b><span>ON-SITE</span></div></article>
       <article class="axi-poster"><img src="MEDIA/P07/superaxi_onsite_1461.jpg" alt="現場安裝實錄"><div class="shade"></div><div class="label"><b>現場</b><span>ON-SITE</span></div></article>
@@ -656,7 +652,7 @@ body.video-open{overflow:hidden}
 
 <section class="chapter gm-world" id="gm">
   <div class="copy reveal">
-    <div class="kicker">10 / GARAGE MILITIA</div>
+    <div class="kicker">06 / GARAGE MILITIA</div>
     <h2>GARAGE<br>MILITIA.</h2>
     <div class="value">格納庫雜兵團</div>
     <div class="desc">大戰之後，時空扭曲不斷產生跨次元裂縫。格納庫裏的維修小隊一邊處理荒誕的戰後維修日常，一邊維護裂縫；看似無厘頭的生活背後，隱藏着大戰真相，以及阿湯真正身份的謎團。</div>
@@ -692,7 +688,7 @@ body.video-open{overflow:hidden}
 
 <section class="chapter gm-game-gallery" id="gmgame">
   <div class="copy reveal">
-    <div class="kicker">10B / GARAGE MILITIA</div>
+    <div class="kicker">06B / GARAGE MILITIA</div>
     <h2>THE<br>GAME.</h2>
     <div class="value">提煉故事精華片段所組成的塔防類小遊戲</div>
     <div class="pills">
@@ -731,7 +727,7 @@ body.video-open{overflow:hidden}
     <div class="mark"><b>TJ</b><span>LIN TONGJIE / 林彤婕 / 頭姐</span></div>
   </div>
   <div class="tj-profile-info reveal">
-    <div class="kicker">11A / ARTIST PROFILE — LIN TONGJIE</div>
+    <div class="kicker">07A / ARTIST PROFILE — LIN TONGJIE</div>
     <h2>林彤婕<span>TJ / 頭姐</span></h2>
     <div class="tj-profile-bio">陽光、率性、獨立。以搖滾爲主要音樂方向，同時能駕馭甜美情歌與抒情作品。</div>
     <div class="tj-facts">
@@ -747,14 +743,16 @@ body.video-open{overflow:hidden}
     <div class="tj-keywords"><span>BRIGHT</span><span>INDEPENDENT</span><span>ATHLETIC</span><span>ROCK</span><span>SOFT CONTRAST</span></div>
   </div>
   <div class="tj-album reveal">
-    <div class="tj-album-head"><small>DEBUT ALBUM / TENTATIVE TRACKLIST</small><h3>首張專輯<br>歌單</h3><p>11 TRACKS · 暫定</p></div>
+    <div class="tj-album-head"><small>DEBUT ALBUM / RELEASE ORDER</small><h3>首張專輯<br>歌單</h3><p>11 TRACKS · 6 已發行 / 5 待發行</p></div>
     <div class="tj-tracklist">
-      <div class="tj-track">萊特來了</div><div class="tj-track">Friends (I'll be here!)</div>
-      <div class="tj-track">我們愛這個錯(MONSTER)</div><div class="tj-track">Life goes on</div>
-      <div class="tj-track">別怕慢慢走</div><div class="tj-track">鬆開手</div>
-      <div class="tj-track">霓虹偵探</div><div class="tj-track">跟我跟我走</div>
-      <div class="tj-track">喜歡就不必藏起</div><div class="tj-track">WANNA LOVE 我想去愛</div>
-      <div class="tj-track">月光留在沙灘上</div>
+      <div class="tj-track-group">已發行 · 6 SINGLES RELEASED</div>
+      <div class="tj-track"><span>萊特來了</span><em>已發行</em></div><div class="tj-track"><span>Friends (I'll be here!)</span><em>已發行</em></div>
+      <div class="tj-track"><span>我們愛這個錯(MONSTER)</span><em>已發行</em></div><div class="tj-track"><span>Life goes on</span><em>已發行</em></div>
+      <div class="tj-track"><span>別怕慢慢走</span><em>已發行</em></div><div class="tj-track"><span>鬆開手</span><em>已發行</em></div>
+      <div class="tj-track-group upcoming">待發行 · UPCOMING</div>
+      <div class="tj-track upcoming"><span>霓虹偵探</span><em>待發行</em></div><div class="tj-track upcoming"><span>跟我跟我走</span><em>待發行</em></div>
+      <div class="tj-track upcoming"><span>喜歡就不必藏起</span><em>待發行</em></div><div class="tj-track upcoming"><span>WANNA LOVE 我想去愛</span><em>待發行</em></div>
+      <div class="tj-track upcoming"><span>月光留在沙灘上</span><em>待發行</em></div>
     </div>
     <div class="tj-album-foot"><b>ARTIST DIRECTION</b><br>Rock / Vocal / Emotional Range / Stage Presence</div>
   </div>
@@ -763,11 +761,12 @@ body.video-open{overflow:hidden}
 <section class="tj-show" id="tj">
   <div class="tj-copy">
     <div class="reveal">
-      <div class="kicker">11B / MUSIC IP — TJ / LIN TONGJIE</div>
+      <div class="kicker">07B / MUSIC IP — TJ / LIN TONGJIE</div>
       <h2>TJ<br><span>林彤婕</span></h2>
-      <div class="tj-lead">年底即將陸續發行單曲</div>
+      <div class="tj-lead">已發行 6 首單曲</div>
+      <div class="tj-release-note">按發行記錄依序已推出〈萊特來了〉〈Friends (I'll be here!)〉〈我們愛這個錯 (Monster)〉〈Life goes on〉〈別怕慢慢走〉〈鬆開手〉六首單曲，已上架 QQ 音樂與 Spotify 等平臺；以搖滾爲底色，跨界流行與 City Pop。其餘五首〈霓虹偵探〉〈跟我跟我走〉〈喜歡就不必藏起〉〈WANNA LOVE 我想去愛〉〈月光留在沙灘上〉排在其後，待陸續發行。</div>
       <div class="pills">
-        <span class="pill live">MUSIC PROJECT</span>
+        <span class="pill live">6 SINGLES RELEASED</span>
         <span class="pill">ROCK / VOCAL</span>
         <span class="pill">NEON DETECTIVE</span>
       </div>
@@ -783,17 +782,7 @@ body.video-open{overflow:hidden}
         <input class="tj-volume" id="tjVolume" type="range" min="0" max="1" step="0.01" value="0.85" aria-label="音量">
         <span class="tj-time" id="tjTime">00:00 / 02:00</span>
       </div>
-      <div class="tj-platform-links" style="display:flex; gap:16px; margin-top:12px; padding-top:12px; border-top:1px solid rgba(255,255,255,.12);">
-        <a href="https://open.spotify.com/artist/3QPEbUGgJpslTON1QAu5Ig?si=SYgGMFlJSN6OZ5I8XOzGww" target="_blank" rel="noopener" aria-label="在 Spotify 開啟林彤婕" style="display:inline-flex; align-items:center; gap:6px; padding:6px 10px; background:#1DB954; color:#fff; border-radius:20px; font-size:11px; font-weight:600; letter-spacing:.08em; text-decoration:none; transition:background .2s, transform .15s;" onmouseover="this.style.background='#1ed760'; this.style.transform='translateY(-1px)'" onmouseout="this.style.background='#1DB954'; this.style.transform='none'">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 6.627 5.373 12 12 12s12-5.373 12-12c0-6.627-5.373-12-12-12zm5.521 17.34c-.837.58-1.832.928-2.897.928-1.33 0-2.438-.507-3.282-1.375-.807-.84-1.293-1.958-1.293-3.275 0-1.69.622-3.077 1.842-4.162-.482-.07-1.134-.134-1.73-.134-2.36 0-4.39 1.58-4.39 4.084 0 1.19.376 2.273 1.01 3.173-.408-.05-.8-.082-1.2-.082-1.383 0-2.707.648-3.506 1.787-.274.39-.47.88-.57 1.5-.13.82-.195 1.82-.195 2.868 0 1.524.232 2.94.63 4.047-2.378 1.113-4.6 3.397-4.6 6.14 0 3.9 3.49 6.455 6.658 5.698l-.035.944c-2.16.487-4.028 2.123-4.028 4.324 0 3.263 3.063 5.525 6.14 4.598.442-.145 1.01-.237 1.43-.237.592 0 1.028.114 1.47.228.396-.06.78-.204 1.12-.488.546-.456.895-1.12 1.074-1.912.33-.1.81-.187 1.11-.212v-.63c-.707.047-1.64.094-2.497.094-2.755 0-5.06-1.83-5.628-4.504z"/></svg>
-          Spotify
-        </a>
-        <a href="https://y.qq.com/n/ryqq_v2/singer/000pQxMf2nrLGz" target="_blank" rel="noopener" aria-label="在 QQ 音樂 開啟林彤婕" style="display:inline-flex; align-items:center; gap:6px; padding:6px 10px; background:#FF6B2C; color:#fff; border-radius:20px; font-size:11px; font-weight:600; letter-spacing:.08em; text-decoration:none; transition:background .2s, transform .15s;" onmouseover="this.style.background='#ff8533'; this.style.transform='translateY(-1px)'" onmouseout="this.style.background='#FF6B2C'; this.style.transform='none'">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.363 18.896c-.452.132-.915.222-1.38.222-.95 0-1.853-.485-2.193-1.145l-.162-.317c-.23-.475-.227-1.07.007-1.49.31-.556.945-.985 1.678-1.16.517-.123 1.03-.18 1.518-.18.598 0 1.206.096 1.747.244.32.086.72.15 1.005.19.284.04.48-.08.52-.363.04-.25-.056-.54-.3-.7-.39-.175-.26-.655-.297-.83-.035-.127.19-.24.49-.3.77l-.187.843c-.04.186-.15.31-.31.35-.15.033-.345.01-.51-.066-.2-.09-.287-.3-.207-.54.07-.2.31-.36.5-.48l.315-.207c.41-.27.604-.77.426-1.2-.18-.43-.65-.71-1.12-.79-.876-.143-1.733-.07-2.51.21l-.365.133c-.457.166-.767.555-.92 1.03-.1.31-.09.73.05 1.08l.316.815c.17.43.727.7 1.145.77.47.07.928.06 1.35-.04.51-.12 1.038-.33 1.557-.63.43-.25.815-.57 1.17-.925.425-.42.76-.97 1.01-1.58.06-.17.047-.36-.035-.51-.078-.136-.223-.25-.395-.315l-.283-.105c-.525-.193-1.09-.253-1.69-.17-.65.09-1.13.41-1.43.95-.176.31-.34.665-.42 1.08-.05.28-.04.57.027.85l.122.502c.09.37.35.66.7.85.35.193.76.273 1.19.238.41-.04.8-.14 1.18-.33.335-.17.655-.38.94-.64.4-.37.62-.84.7-1.35.08-.5-.06-1.02-.42-1.42-.275-.31-.625-.55-1.01-.7-.583-.23-1.268-.275-1.95-.12-.66.148-1.17.57-1.57 1.12-.35.5-.52 1.07-.52 1.7 0 .93.32 1.76.96 2.47.38.43.82.74 1.32.91.35.12.66.195.95.195.42 0 .833-.123 1.19-.315.31-.17.555-.38.72-.65.163-.26.23-.6.183-.97-.047-.39-.215-.72-.5-.97-.384-.343-.922-.55-1.56-.55-.4 0-.813.075-1.193.197-.436.145-.795.337-1.09.584l-.71.595c-.36.298-.54.72-.49 1.13.06.42.3.77.66 1.01.31.2.7.31 1.1.31.43 0 .835-.11 1.206-.28z"/></svg>
-          QQ音樂
-        </a>
-      </div>
-      <div class="tj-progress" id="tjProgress" title="開啟 Spotify · 林彤婕"><span id="tjProgressBar"></span></div>
+      <div class="tj-progress" id="tjProgress" title="打開 QQ 音樂 · 林彤婕"><span id="tjProgressBar"></span></div>
       <audio id="tjAudio" preload="metadata"></audio>
     </div>
   </div>
@@ -841,34 +830,63 @@ body.video-open{overflow:hidden}
   </div>
 </section>
 
-<!-- ICHINGWANG: real live Zhouyi metaphysics product — same chapter layout as other pages -->
+<!-- ICHINGWANG: 2026 全面改版，星圖玄金視覺 + 六十四卦 / 經典文庫 / AI 解卦 -->
 <section class="chapter iching-case" id="iching">
   <div class="copy reveal">
-    <div class="kicker">12 / LIVE CASE — 易經王 ICHINGWANG</div>
+    <div class="kicker">08 / LIVE CASE — 易經王 ICHINGWANG · 2026 改版</div>
     <div class="iching-head">
       <h2>易經王<br><span>ICHINGWANG</span></h2>
       <a class="iching-link" href="https://ichingwang.com" target="_blank" rel="noopener">訪問官網 <span class="url">ichingwang.com ↗</span></a>
     </div>
-    <div class="value">AI 付費解卦 · 全球 5 語言 · 提問不留痕 · 隱私保密</div>
-    <div class="desc">「ichingwang 易經王」是一個已經穩定上線的周易玄學產品，面向全球用戶提供 AI 付費解讀易經卜卦。正所謂「算卦容易解卦難」，易經王直接使用 AI 解決用戶痛點，且提問後完全不留存用戶信息，真正做到隱私保密。網站已實際運營，支持簡體中文、繁體中文、英文、日文、韓文五種語言，覆蓋海外與華語市場，提供按次諮詢與訂閱雙模式收費。</div>
+    <div class="value">六十四卦 · 六部公版古籍 · 金錢卦 / 數字卦 · AI 解卦老師</div>
+    <div class="desc">2026 全面改版後的「易經王」以《周易》六十四卦與歷代易學古籍爲核心：從易經入門、每日一卦，到六部公版古籍逐頁翻閱，再到金錢卦、數字卦與 AI 解卦老師通話。我們把《易經》當作閱讀與思考的工具，不主張預測具體事件結果，只陪你讀懂卦象、卦辭與當下的處境；所問之事與卦象僅在雲端暫存 48 小時供回看，到期自動刪除。</div>
     <div class="iching-facts">
-      <div class="iching-fact"><b>PRODUCT</b><span>已上線運營 / 周易玄學 AI</span></div>
+      <div class="iching-fact"><b>PRODUCT</b><span>2026 改版上線 / 國學文化 × AI</span></div>
+      <div class="iching-fact"><b>CONTENT</b><span>64 卦 · 6 部公版古籍 · 每日運勢</span></div>
+      <div class="iching-fact"><b>CASTING</b><span>金錢卦 / 數字卦 · AI 解卦老師</span></div>
       <div class="iching-fact"><b>LANGUAGES</b><span>簡 / 繁 / EN / 日 / 韓 · 5 種</span></div>
-      <div class="iching-fact"><b>SERVICE</b><span>全球付費諮詢 · 訂閱制</span></div>
-      <div class="iching-fact"><b>WEBSITE</b><span>ichingwang.com</span></div>
     </div>
-    <div class="pills"><span class="pill live">LIVE</span><span class="pill">周易玄學</span><span class="pill">GLOBAL</span><span class="pill">5 LANGUAGES</span><span class="pill">PAID</span></div>
+    <div class="pills"><span class="pill live">LIVE</span><span class="pill">2026 改版</span><span class="pill">文化閱讀</span><span class="pill">5 LANGUAGES</span><span class="pill">48H 自動清除</span></div>
   </div>
   <div class="media"><div class="gallery">
-    <article class="card"><img src="MEDIA/P12/iching_app.png" alt="易經王應用界面"></article>
-    <article class="card"><img src="MEDIA/P12/iching_scene_1.jpg" alt="易經王使用場景 01"></article>
-    <article class="card"><img src="MEDIA/P12/iching_scene_2.jpg" alt="易經王使用場景 02"></article>
+    <article class="card"><img src="MEDIA/P12/iching_v2_home.jpg" alt="易經王 2026 改版首頁：六十四卦與星圖主視覺" loading="lazy"></article>
+    <article class="card"><img src="MEDIA/P12/iching_v2_basics.jpg" alt="易經王易經入門與六十四卦章節" loading="lazy"></article>
+    <article class="card"><img src="MEDIA/P12/iching_v2_classics.jpg" alt="易經王經典文庫與起卦方式" loading="lazy"></article>
+  </div></div>
+</section>
+
+<!-- 小花老師 — 易經王女性向簡版，小紅書端小工具 -->
+<section class="chapter xiaohua-case" id="xiaohua">
+  <div class="copy reveal">
+    <div class="kicker">09 / XIAOHONGSHU MINI TOOL — 小花老師</div>
+    <div class="xiaohua-head">
+      <h2>小花<span>老師</span></h2>
+      <span class="xiaohua-badge">小紅書 · 端內小工具</span>
+    </div>
+    <div class="value">易經王的女性向簡版，<em>讓可愛貓咪陪你算一算今日運勢</em></div>
+    <div class="desc">「小花老師」是易經王的輕量簡版，面向女性用戶重新設計：以一隻來自幸運喵星的三花貓做主角，把易經測算運勢變成柔軟、可愛的日常互動。界面、語言語氣與互動形式都以女性向爲主，底層骨架與計算機制則由易經王提供技術支持。內含「生日小天氣」與「易理測運」兩項技能：用生日比對流年流月流日看今日行動與心情；想問一件事時，寫下心情，選「小銅錢六搖」或「寫三個數字」，搖支小籤慢慢聊。離線可用、不登錄、不收費，生日與寫下的願望只留在這臺手機。</div>
+    <div class="xiaohua-facts">
+      <div class="xiaohua-fact"><b>POSITION</b><span>易經王輕量簡版 · 女性向</span></div>
+      <div class="xiaohua-fact"><b>CHARACTER</b><span>幸運喵星三花貓 · 可愛互動</span></div>
+      <div class="xiaohua-fact"><b>SKILLS</b><span>生日小天氣 · 易理測運</span></div>
+      <div class="xiaohua-fact"><b>TECH / DATA</b><span>易經王骨架與計算機制 · 本機留存</span></div>
+    </div>
+    <div class="pills"><span class="pill live">小紅書端小工具</span><span class="pill">女性向改版</span><span class="pill">貓咪運勢</span><span class="pill">離線 · 不登錄</span><span class="pill">易經王技術支持</span></div>
+  </div>
+  <div class="media"><div class="gallery">
+    <article class="card"><img src="MEDIA/P13/xiaohua_home.jpg" alt="小花老師新版首頁：每日運勢 · 問運勢找小花" loading="lazy"></article>
+    <article class="card"><img src="MEDIA/P13/xiaohua_ask.jpg" alt="易理測運：寫下想問的事與起卦方式選擇" loading="lazy"></article>
+    <article class="card"><img src="MEDIA/P13/xiaohua_coins.jpg" alt="小銅錢六搖起卦：三枚銅錢與六爻卦象" loading="lazy"></article>
+    <article class="card"><img src="MEDIA/P13/xiaohua_cover.jpg" alt="小花老師今日小籤封面：戴眼鏡的三花貓與銅錢" loading="lazy"></article>
+    <article class="card"><img src="MEDIA/P13/xiaohua_daily.jpg" alt="今日小籤：生日小天氣與行動建議" loading="lazy"></article>
+    <article class="card"><img src="MEDIA/P13/xiaohua_cast.jpg" alt="易理測運：履卦解籤頁面" loading="lazy"></article>
+    <article class="card"><img src="MEDIA/P13/xiaohua_birth.jpg" alt="生日小天氣設置：生日滾輪與暱稱" loading="lazy"></article>
   </div></div>
 </section>
 
 <section class="contact" id="contact">
   <div class="reveal">
-    <div class="kicker">13 / CONTACT</div>
+    <div class="kicker">10 / CONTACT</div>
     <div class="mega">BUILD THE<br><span>NEXT IP.</span></div>
     <div class="ip-pitch">
       <div class="ip-pitch-head">讓您的 IP 更有魅力</div>
@@ -891,7 +909,7 @@ body.video-open{overflow:hidden}
       </div>
     </div>
   </div>
-  <footer><div>王盛業 / ABiNGO<br>繽谷王 · 濱谷王</div><div>IP CREATION / BRAND × IP / HOLOGRAM / GAME / ANIMATION / MUSIC</div><div>周易玄學已上線 · ichingwang.com</div></footer>
+  <footer><div>王盛業 / ABiNGO<br>繽谷王 · 濱谷王</div><div>IP CREATION / BRAND × IP / HOLOGRAM / GAME / ANIMATION / MUSIC</div><div>全息倉案例次頁 · <a href="hologram.html" style="color:#8fc4ff">hologram.html</a>　｜　易經王 2026 改版 · ichingwang.com　｜　小紅書端小工具 · 小花老師</div></footer>
   <a class="home-btn" href="#top">↑ 回到首頁</a>
 </section>
 
@@ -948,6 +966,9 @@ body.video-open{overflow:hidden}
     return article;
   }
 
+  // 新更新素材（清單中標記 isNew:true）永遠排在最前，圖片與影片同樣適用；
+  // 同組內保持清單原有順序，避免每次更新都要搬動舊條目。
+  const isNewItem=item=>item&&item.isNew?0:1;
   function rebuildGallery(selector,folder){
     const gallery=document.querySelector(selector);
     let files=pageFiles(folder).filter(i=>i.type==='image'||i.type==='video');
@@ -955,8 +976,10 @@ body.video-open{overflow:hidden}
     if(folder==='P04'){
       files=[...files].sort((a,b)=>{
         const av=a.type==='video'?0:1, bv=b.type==='video'?0:1;
-        return av-bv;
+        return (av-bv)||(isNewItem(a)-isNewItem(b));
       });
+    }else{
+      files=[...files].sort((a,b)=>isNewItem(a)-isNewItem(b));
     }
     if(!gallery||!files.length)return;
     const statics=[...gallery.children].filter(el=>el.matches('[data-static-card]'));
@@ -965,10 +988,6 @@ body.video-open{overflow:hidden}
     statics.forEach(el=>gallery.appendChild(el));
   }
 
-  rebuildGallery('#past .gallery','P01');
-  rebuildGallery('#naruto .gallery','P02');
-  rebuildGallery('#sandbox .gallery','P03');
-  rebuildGallery('#product .gallery','P04');
   rebuildGallery('#xolo-ip .gallery','P05');
   rebuildGallery('#dragon .gallery','P06');
   rebuildGallery('#axi .gallery','P07');
@@ -1580,7 +1599,7 @@ tjVolume.addEventListener('input',()=>{
   tjMute.textContent=tjAudio.muted?'×':'♪';
 });
 tjProgress.addEventListener('click',()=>{
-  window.open('https://open.spotify.com/artist/3QPEbUGgJpslTON1QAu5Ig?si=SYgGMFlJSN6OZ5I8XOzGww','_blank','noopener,noreferrer');
+  window.open('https://y.qq.com/n/ryqq_v2/singer/000pQxMf2nrLGz','_blank','noopener,noreferrer');
 });
 
 document.querySelectorAll('.tj-inline-video').forEach(v=>{
@@ -1638,7 +1657,7 @@ document.querySelectorAll('.tj-inline-video').forEach(v=>{
   let store=safeLoad();
   store.version=30;store.text=store.text||{};store.font=store.font||{};store.letter=store.letter||{};store.line=store.line||{};store.color=store.color||{};store.galleries=store.galleries||{};
 
-  const textSelector='h1,h2,h3,p,.kicker,.value,.desc,.pill,.label b,.label span,.collab-no,.collab-name,.collab-type,.collab-foot,.hero-number,.hero-name,.hero-role,.hero-statement,.hero-signal,.hero-year,.hero-index,.brand,.links a,.yearrail a,.mega,.tj-lead,.tj-meta,.tj-caption,.tj-profile-bio,.tj-fact,.tj-position-row,.tj-keywords span,.tj-profile-photo .mark b,.tj-profile-photo .mark span,.tj-album-head small,.tj-album-head p,.tj-track,.tj-album-foot,.legacy-note,.contact footer div,.nextcard b,.nextcard span,.path div,.gm-copy p,.axi-copy p,.gm-game-copy p,.gm-character,.dragon-material-note,.placeholder b,.placeholder em,.flow b,.flow small,.story-intro,.story-side-note,.story-node b,.story-node p,.story-node small,.story-tag';
+  const textSelector='h1,h2,h3,p,.kicker,.value,.desc,.pill,.label b,.label span,.collab-no,.collab-name,.collab-type,.collab-foot,.hero-number,.hero-name,.hero-role,.hero-statement,.hero-signal,.hero-year,.hero-index,.brand,.links a,.yearrail a,.mega,.tj-lead,.tj-release-note,.tj-meta,.tj-caption,.tj-profile-bio,.tj-fact,.tj-position-row,.tj-keywords span,.tj-profile-photo .mark b,.tj-profile-photo .mark span,.tj-album-head small,.tj-album-head p,.tj-track,.tj-album-foot,.legacy-note,.contact footer div,.nextcard b,.nextcard span,.path div,.gm-copy p,.axi-copy p,.axi-progress b,.axi-progress span,.axi-roadmap,.axi-roadmap b,.gm-game-copy p,.gm-character,.dragon-material-note,.placeholder b,.placeholder em,.flow b,.flow small,.story-intro,.story-side-note,.story-node b,.story-node p,.story-node small,.story-tag';
   const editable=[...document.querySelectorAll(textSelector)].filter(el=>!el.closest('#devToolbar')&&!el.closest('.video-modal')&&!el.closest('button'));
 
   function elementPath(el,scope){
@@ -1734,8 +1753,7 @@ document.querySelectorAll('.tj-inline-video').forEach(v=>{
     let manifest;
     try{manifest=JSON.parse(JSON.stringify(source));}catch(e){manifest={};}
     const bindings=[
-      ['#past .gallery','P01'],['#naruto .gallery','P02'],['#sandbox .gallery','P03'],
-      ['#product .gallery','P04'],['#xolo-ip .gallery','P05'],['#dragon .gallery','P06'],
+      ['#xolo-ip .gallery','P05'],['#dragon .gallery','P06'],
       ['#axi .gallery','P07'],['#gm .gallery','P08'],['#gmgame .gallery','P09']
     ];
     bindings.forEach(([selector,folder])=>{
@@ -2059,5 +2077,30 @@ document.querySelectorAll('.tj-inline-video').forEach(v=>{
 })();
 </script>
 
+<script>
+/* 全息倉雙格自動輪播：不點擊時左大右小持續播放，懸停暫停 */
+(function(){
+  const sec=document.getElementById('holo');if(!sec)return;
+  const cells=[...sec.querySelectorAll('.holo-cell')];
+  const DUR=3600;let idx=0,timer=null;
+  function render(){
+    const active=idx%cells.length;
+    cells.forEach((cell,ci)=>{
+      const slides=[...cell.querySelectorAll('.holo-slide')];
+      const n=Math.floor(idx/cells.length)%slides.length;
+      slides.forEach((s,si)=>s.classList.toggle('on',si===n));
+      const bars=[...cell.querySelectorAll('.holo-bars i')];
+      bars.forEach((b,bi)=>{b.classList.toggle('done',ci===active&&bi<n);b.classList.toggle('now',ci===active&&bi===n)});
+      cell.classList.toggle('is-active',ci===active);
+    });
+  }
+  function tick(){idx++;render();}
+  function start(){stop();timer=setInterval(tick,DUR);}
+  function stop(){if(timer)clearInterval(timer);timer=null;}
+  sec.addEventListener('pointerenter',stop);sec.addEventListener('pointerleave',start);
+  document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
+  render();start();
+})();
+</script>
 </body>
 </html>
