@@ -268,7 +268,7 @@ a{color:inherit;text-decoration:none} img,video{display:block;max-width:100%}
 .iching-case .gallery .card img{display:block;width:auto;height:100%;object-fit:contain;object-position:center;background:#0a0910}
 
 /* ===== 小花老師 — 小紅書端小工具：女性向貓咪 × 星藍暖金 ===== */
-.xiaohua-case{background:radial-gradient(circle at 82% 18%,rgba(255,223,107,.09),transparent 30%),radial-gradient(circle at 12% 86%,rgba(232,167,160,.07),transparent 28%),#0d172e}
+.xiaohua-case{--gallery-h:68vh;--gallery-h-mobile:56svh;background:radial-gradient(circle at 82% 18%,rgba(255,223,107,.09),transparent 30%),radial-gradient(circle at 12% 86%,rgba(232,167,160,.07),transparent 28%),#0d172e}
 .xiaohua-case .copy{z-index:2}
 .xiaohua-case .kicker{color:#ffdf6b}
 .xiaohua-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px 28px;flex-wrap:wrap;margin:0 0 22px}
@@ -286,8 +286,8 @@ a{color:inherit;text-decoration:none} img,video{display:block;max-width:100%}
 .xiaohua-fact{border:1px solid rgba(255,223,107,.18);border-radius:16px;padding:19px 21px;background:rgba(255,223,107,.05)}
 .xiaohua-fact b{display:block;font-size:11px;letter-spacing:.14em;color:#ffdf6b;margin-bottom:9px}
 .xiaohua-fact span{font-size:15px;color:#eee3d8;line-height:1.55}
-.xiaohua-case .gallery .card{flex:0 0 auto;width:calc(var(--gallery-h)*.75);height:var(--gallery-h);min-height:430px;background:#0d172e;border-radius:24px;overflow:hidden;scroll-snap-align:center;align-self:center;border:1px solid rgba(255,223,107,.16)}
-.xiaohua-case .gallery .card img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.xiaohua-case .gallery .card{flex:0 0 auto;width:auto;height:var(--gallery-h);min-height:430px;background:#0d172e;border-radius:24px;overflow:hidden;scroll-snap-align:center;align-self:center;border:1px solid rgba(255,223,107,.16)}
+.xiaohua-case .gallery .card img{display:block;width:auto;height:100%;object-fit:contain;object-position:center;background:#0d172e}
 
 /* ===== CONTACT: IP pitch ===== */
 .ip-pitch{margin:40px auto 0;max-width:1080px;text-align:center}
@@ -399,7 +399,7 @@ body.video-open{overflow:hidden}
   .iching-case .desc{margin-bottom:26px;line-height:1.9}
   .xiaohua-case .copy{padding-top:76px;padding-bottom:32px;min-height:48svh;justify-content:center}
   .xiaohua-case .gallery{padding:2vh 22px 44px;gap:14px}
-  .xiaohua-case .gallery .card{flex-basis:auto;width:calc(var(--gallery-h-mobile)*.75);height:var(--gallery-h-mobile);min-height:350px;border-radius:20px}
+  .xiaohua-case .gallery .card{flex-basis:auto;width:auto;height:var(--gallery-h-mobile);min-height:350px;border-radius:20px}
   .xiaohua-head{gap:14px 18px;margin-bottom:22px}
   .xiaohua-head .xiaohua-badge{margin-top:0;padding:10px 16px;font-size:12px}
   .xiaohua-facts{grid-template-columns:1fr 1fr;gap:10px;margin-bottom:24px}
@@ -623,10 +623,6 @@ body.video-open{overflow:hidden}
     </div>
     <div class="media"><div class="gallery">
       <article class="axi-wide"><img src="MEDIA/P07/axi_onsite_crowd.jpg" alt="門店大屏前圍觀的玩家" loading="lazy"><div class="shade"></div><div class="label"><b>現場圍觀</b><span>ON-SITE / CROWD</span></div></article>
-      <article class="axi-deck"><img src="MEDIA/P07/axi_ppt_data.jpg" alt="2027 杭州聯名提案：已達成數據" loading="lazy"><div class="shade"></div><div class="label"><b>已達成數據</b><span>1,000+ USERS / 370 ON-SITE</span></div></article>
-      <article class="axi-deck"><img src="MEDIA/P07/axi_ppt_roadmap.jpg" alt="三階段產品路線" loading="lazy"><div class="shade"></div><div class="label"><b>2027 產品路線</b><span>MERCH · KEYCHAIN · FIGURE</span></div></article>
-      <article class="axi-deck"><img src="MEDIA/P07/axi_ppt_figure.jpg" alt="3D 阿蜥換裝手辦概念圖" loading="lazy"><div class="shade"></div><div class="label"><b>3D 換裝手辦</b><span>9月主力 / 白娘子·小青·法海</span></div></article>
-      <article class="axi-deck"><img src="MEDIA/P07/axi_ppt_teapet.jpg" alt="阿蜥茶寵概念圖" loading="lazy"><div class="shade"></div><div class="label"><b>阿蜥茶寵</b><span>NEW PRODUCT / HANGZHOU</span></div></article>
       <article class="axi-phone"><img src="MEDIA/P07/axi_onsite_kids.jpg" alt="家長與孩子在門店大屏前玩超級舌阿蜥" loading="lazy"><div class="shade"></div><div class="label"><b>親子同玩</b><span>ON-SITE / FAMILY</span></div></article>
       <article class="axi-wide"><img src="MEDIA/P07/axi_onsite_players.jpg" alt="門店大屏互動現場實拍" loading="lazy"><div class="shade"></div><div class="label"><b>大屏互動</b><span>ON-SITE / PLAYERS</span></div></article>
       <article class="axi-phone"><img src="MEDIA/P07/superaxi_game_start.jpg" alt="超級舌阿蜥開始界面"><div class="label"><b>首頁</b><span>GAME START</span></div></article>
