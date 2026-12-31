@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hant" class="lang-zh-hant">
-<!-- HOME HERO v29: supplied artwork shown in full, never cropped; aligned left within hero art panel -->
+<!-- HOME HERO v30: supplied artwork full-bleed cover; fills edge-to-edge on mobile portrait and top-to-bottom on landscape -->
 <!-- XOLOme P04 FIX v2: VIDEO FIRST / IMAGE FOLLOW / SAME HEIGHT / HORIZONTAL ROW -->
 <head>
 <meta charset="utf-8">
@@ -48,7 +48,7 @@ a{color:inherit;text-decoration:none} img,video{display:block;max-width:100%}
 .hero-art{position:relative;z-index:3;min-height:calc(100svh - 70px);overflow:hidden;border-left:0;background:#000;isolation:isolate;display:flex;align-items:center;justify-content:flex-start}
 /* v27 — homepage right-side artwork: use the supplied image as the complete visual. */
 .hero-art::before,.hero-art::after{content:none!important;display:none!important}
-.hero-art-image{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:contain;object-position:left center;background:#000;z-index:1;user-select:none;-webkit-user-drag:none}
+.hero-art-image{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center center;background:#000;z-index:1;user-select:none;-webkit-user-drag:none}
 .hero-orbit{position:absolute;border:1px solid rgba(255,255,255,.15);border-radius:50%;left:50%;top:48%;transform:translate(-50%,-50%)}
 .orbit-a{width:min(34vw,590px);aspect-ratio:1}.orbit-b{width:min(25vw,430px);aspect-ratio:1;border-color:rgba(57,232,255,.22);transform:translate(-50%,-50%) rotate(23deg)}.orbit-c{width:min(16vw,275px);aspect-ratio:1;border-color:rgba(124,255,66,.28);box-shadow:0 0 80px rgba(124,255,66,.04) inset}
 .hero-crosshair{position:absolute;left:50%;top:48%;width:min(39vw,680px);height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.25),transparent);transform:translate(-50%,-50%)}.hero-crosshair::after{content:"";position:absolute;left:50%;top:-34vh;width:1px;height:68vh;background:linear-gradient(transparent,rgba(255,255,255,.2),transparent)}
@@ -523,19 +523,19 @@ body.video-open{overflow:hidden}
   </div>
   <div class="holo-stage reveal">
     <a class="holo-cell holo-cell-big" href="hologram.html#big" aria-label="展開 H-BOX 大全息艙案例">
-      <img class="holo-slide on" src="MEDIA/P11/holo_big_lineup.jpg" alt="H-BOX 全息艙產品矩陣">
-      <img class="holo-slide" src="MEDIA/P11/holo_big_4panel.jpg" alt="四拼接大全息艙">
-      <img class="holo-slide" src="MEDIA/P01/archive_olympics.jpg" alt="2022 冬奧會六拼接全息艙">
-      <img class="holo-slide" src="MEDIA/P01/archive_metro.jpg" alt="深圳地鐵四拼接全息廣告">
+      <img class="holo-slide on" style="object-position:72% 50%" src="MEDIA/P11/holo_big_lineup.jpg" alt="H-BOX 全息艙產品矩陣">
+      <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_big_4panel.jpg" alt="四拼接大全息艙">
+      <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P01/archive_olympics.jpg" alt="2022 冬奧會六拼接全息艙">
+      <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P01/archive_metro.jpg" alt="深圳地鐵四拼接全息廣告">
       <span class="holo-enter">展開案例 ↗</span>
       <div class="holo-cell-meta"><span class="holo-tag">01 / H-BOX</span><b>H-BOX</b><small>大全息艙 · B 端大型空間與商業項目</small></div>
       <div class="holo-bars"><i></i><i></i><i></i><i></i></div>
     </a>
     <a class="holo-cell holo-cell-small" href="hologram.html#small" aria-label="展開 XOLOme 小全息艙案例">
-      <img class="holo-slide on" src="MEDIA/P11/holo_small_collide.jpg" alt="XOLOme 小全息艙主題套殼碰撞">
-      <img class="holo-slide" src="MEDIA/P11/holo_small_box.jpg" alt="XOLOme 小全息艙立體主機">
-      <img class="holo-slide" src="MEDIA/P11/holo_small_shell.jpg" alt="XOLOme 小全息艙 IP 主題套殼">
-      <img class="holo-slide" src="MEDIA/P11/holo_small_poster.jpg" alt="XOLOme 小全息艙全息 AI 夥伴海報">
+      <img class="holo-slide on" style="object-position:50% 50%" src="MEDIA/P11/holo_small_box.jpg" alt="XOLOme 小全息艙立體主機">
+      <img class="holo-slide" style="object-position:86% 50%" src="MEDIA/P11/holo_small_collide.jpg" alt="XOLOme 小全息艙主題套殼碰撞">
+      <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_small_shell.jpg" alt="XOLOme 小全息艙 IP 主題套殼">
+      <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_small_poster.jpg" alt="XOLOme 小全息艙全息 AI 夥伴海報">
       <span class="holo-enter">展開案例 ↗</span>
       <div class="holo-cell-meta"><span class="holo-tag">02 / XOLOme</span><b>XOLOme</b><small>小全息艙 · 桌面 AI 潮玩 / 換殼 / NFC / 手辦活化</small></div>
       <div class="holo-bars"><i></i><i></i><i></i><i></i></div>
@@ -624,11 +624,11 @@ body.video-open{overflow:hidden}
       <div class="pills"><span class="pill live">2027 提案已出</span><span class="pill">GAMEPLAY</span><span class="pill">CITY</span><span class="pill">FOOD</span><span class="pill">CHARACTER</span></div>
     </div>
     <div class="media"><div class="gallery">
+      <article class="axi-wide"><img src="MEDIA/P07/axi_onsite_crowd.jpg" alt="門店大屏前圍觀的玩家" loading="lazy"><div class="shade"></div><div class="label"><b>現場圍觀</b><span>ON-SITE / CROWD</span></div></article>
       <article class="axi-deck"><img src="MEDIA/P07/axi_ppt_data.jpg" alt="2027 杭州聯名提案：已達成數據" loading="lazy"><div class="shade"></div><div class="label"><b>已達成數據</b><span>1,000+ USERS / 370 ON-SITE</span></div></article>
       <article class="axi-deck"><img src="MEDIA/P07/axi_ppt_roadmap.jpg" alt="三階段產品路線" loading="lazy"><div class="shade"></div><div class="label"><b>2027 產品路線</b><span>MERCH · KEYCHAIN · FIGURE</span></div></article>
       <article class="axi-deck"><img src="MEDIA/P07/axi_ppt_figure.jpg" alt="3D 阿蜥換裝手辦概念圖" loading="lazy"><div class="shade"></div><div class="label"><b>3D 換裝手辦</b><span>9月主力 / 白娘子·小青·法海</span></div></article>
       <article class="axi-deck"><img src="MEDIA/P07/axi_ppt_teapet.jpg" alt="阿蜥茶寵概念圖" loading="lazy"><div class="shade"></div><div class="label"><b>阿蜥茶寵</b><span>NEW PRODUCT / HANGZHOU</span></div></article>
-      <article class="axi-wide"><img src="MEDIA/P07/axi_onsite_crowd.jpg" alt="門店大屏前圍觀的玩家" loading="lazy"><div class="shade"></div><div class="label"><b>現場圍觀</b><span>ON-SITE / CROWD</span></div></article>
       <article class="axi-phone"><img src="MEDIA/P07/axi_onsite_kids.jpg" alt="家長與孩子在門店大屏前玩超級舌阿蜥" loading="lazy"><div class="shade"></div><div class="label"><b>親子同玩</b><span>ON-SITE / FAMILY</span></div></article>
       <article class="axi-wide"><img src="MEDIA/P07/axi_onsite_players.jpg" alt="門店大屏互動現場實拍" loading="lazy"><div class="shade"></div><div class="label"><b>大屏互動</b><span>ON-SITE / PLAYERS</span></div></article>
       <article class="axi-phone"><img src="MEDIA/P07/superaxi_game_start.jpg" alt="超級舌阿蜥開始界面"><div class="label"><b>首頁</b><span>GAME START</span></div></article>
