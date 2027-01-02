@@ -510,6 +510,12 @@ body.video-open{overflow:hidden}
  .holo-cell-meta b{font-size:26px}
  .holo-cell-meta small{font-size:12px}
 }
+
+/* 白底/淺底產品圖：卡片同為白底，object-fit:contain 完整顯示不露深色邊 */
+.hcard.light{background:#fff;border-color:rgba(255,255,255,.22)}
+.hcard.light img,.hcard.light video{background:#fff}
+.holo-slide.light-slide{object-fit:contain;background:#fff}
+
 </style>
 <script>
 (function(){
@@ -638,7 +644,7 @@ body.video-open{overflow:hidden}
   <div class="holo-stage reveal">
     <a class="holo-cell holo-cell-big" href="hologram.html#big" aria-label="展開 H-BOX 大全息艙案例">
       <img class="holo-slide on" style="object-position:72% 50%" src="MEDIA/P11/holo_big_lineup.jpg" alt="H-BOX 全息艙產品矩陣">
-      <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_big_4panel.jpg" alt="四拼接大全息艙">
+      <img class="holo-slide light-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_big_4panel.jpg" alt="四拼接大全息艙">
       <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P01/archive_olympics.jpg" alt="2022 冬奧會六拼接全息艙">
       <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P01/archive_metro.jpg" alt="深圳地鐵四拼接全息廣告">
       <span class="holo-enter">展開案例 ↗</span>
@@ -646,10 +652,10 @@ body.video-open{overflow:hidden}
       <div class="holo-bars"><i></i><i></i><i></i><i></i></div>
     </a>
     <a class="holo-cell holo-cell-small" href="hologram.html#small" aria-label="展開 XOLOme 小全息艙案例">
-      <img class="holo-slide on" style="object-position:50% 50%" src="MEDIA/P11/holo_small_box.jpg" alt="XOLOme 小全息艙立體主機">
-      <img class="holo-slide" style="object-position:86% 50%" src="MEDIA/P11/holo_small_collide.jpg" alt="XOLOme 小全息艙主題套殼碰撞">
-      <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_small_shell.jpg" alt="XOLOme 小全息艙 IP 主題套殼">
-      <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_small_poster.jpg" alt="XOLOme 小全息艙全息 AI 夥伴海報">
+      <img class="holo-slide light-slide on" style="object-position:50% 50%" src="MEDIA/P11/holo_small_box.jpg" alt="XOLOme 小全息艙立體主機">
+      <img class="holo-slide light-slide" style="object-position:86% 50%" src="MEDIA/P11/holo_small_collide.jpg" alt="XOLOme 小全息艙主題套殼碰撞">
+      <img class="holo-slide light-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_small_shell.jpg" alt="XOLOme 小全息艙 IP 主題套殼">
+      <img class="holo-slide light-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_small_poster.jpg" alt="XOLOme 小全息艙全息 AI 夥伴海報">
       <span class="holo-enter">展開案例 ↗</span>
       <div class="holo-cell-meta"><span class="holo-tag">02 / XOLOme</span><b>XOLOme</b><small>小全息艙 · 桌面 AI 潮玩 / 換殼 / NFC / 手辦活化</small></div>
       <div class="holo-bars"><i></i><i></i><i></i><i></i></div>
