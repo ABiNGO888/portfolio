@@ -507,16 +507,43 @@ body.video-open{overflow:hidden}
  .hg-client{padding:12px}.hg-client b{font-size:13px}
 }
 </style>
-<link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/hologram.html">
-<link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/hologram.zh-Hans.html">
-<link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/hologram.en.html">
-<link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/hologram.ja.html">
-<link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/hologram.ko.html">
-<link rel="alternate" hreflang="x-default" href="https://abingo888.github.io/portfolio/hologram.html">
+<link rel="alternate" hreflang="zh-Hant" href="hologram.html">
+<link rel="alternate" hreflang="zh-Hans" href="hologram.zh-Hans.html">
+<link rel="alternate" hreflang="en" href="hologram.en.html">
+<link rel="alternate" hreflang="ja" href="hologram.ja.html">
+<link rel="alternate" hreflang="ko" href="hologram.ko.html">
+<link rel="alternate" hreflang="x-default" href="hologram.html">
 <style>.lang-switch{display:flex;align-items:center;gap:4px;flex-shrink:0}.lang-switch a{font-size:10px;letter-spacing:.04em;color:#9a9a9a;text-decoration:none;padding:5px 7px;border:1px solid rgba(255,255,255,.14);border-radius:99px;transition:.2s;font-family:system-ui,sans-serif;white-space:nowrap}.lang-switch a:hover,.lang-switch a.active{color:#fff;border-color:rgba(124,255,66,.45);background:rgba(124,255,66,.08)}@media(max-width:760px){.lang-switch a{font-size:9px;padding:4px 5px}}.lang-switch{position:fixed;right:14px;top:14px;z-index:950;background:rgba(5,5,5,.72);backdrop-filter:blur(10px);padding:4px;border-radius:99px;border:1px solid rgba(255,255,255,.1)}</style>
+<script>
+(function(){
+  var P='abingo_lang', V='abingo_lang_v2';
+  var MAP={'zh-Hans':'hologram.zh-Hans.html','en':'hologram.en.html','ja':'hologram.ja.html','ko':'hologram.ko.html'};
+  function detect(){
+    var langs=[].concat(navigator.languages||[navigator.language||'']);
+    for(var i=0;i<langs.length;i++){
+      var l=(''+langs[i]).toLowerCase();
+      if(l.indexOf('hant')!==-1||/zh[-_](tw|hk|mo)$/.test(l)) return 'zh-Hant';
+      if(l.indexOf('hans')!==-1||/^zh[-_](cn|sg)$/.test(l)||l==='zh') return 'zh-Hans';
+      if(/^en/.test(l)) return 'en';
+      if(/^ja/.test(l)) return 'ja';
+      if(/^ko/.test(l)) return 'ko';
+    }
+    return 'zh-Hant';
+  }
+  var manual=false;try{manual=localStorage.getItem(V)==='1';}catch(e){}
+  var target=MAP[detect()];
+  if(!manual && target && !/\.(zh-Hans|en|ja|ko)\.html$/.test(location.pathname)){
+    location.replace(target);return;
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest&&e.target.closest('.lang-switch a');
+    if(a){try{localStorage.setItem(P,a.getAttribute('data-lang')||'');localStorage.setItem(V,'1');}catch(e){}}
+  },true);
+})();
+</script>
 </head>
 <body>
-<div class="lang-switch" aria-label="Language"><a href="https://abingo888.github.io/portfolio/hologram.html" data-lang="zh-Hant">繁</a><a href="https://abingo888.github.io/portfolio/hologram.zh-Hans.html" data-lang="zh-Hans">简</a><a href="https://abingo888.github.io/portfolio/hologram.en.html" data-lang="en">EN</a><a href="https://abingo888.github.io/portfolio/hologram.ja.html" data-lang="ja">日本語</a><a href="https://abingo888.github.io/portfolio/hologram.ko.html" data-lang="ko" class="active">한국어</a></div>
+<div class="lang-switch" aria-label="Language"><a href="hologram.html" data-lang="zh-Hant">繁</a><a href="hologram.zh-Hans.html" data-lang="zh-Hans">简</a><a href="hologram.en.html" data-lang="en">EN</a><a href="hologram.ja.html" data-lang="ja">日本語</a><a href="hologram.ko.html" data-lang="ko" class="active">한국어</a></div>
 <div class="grain" aria-hidden="true"></div>
 <nav class="hg-top">
   <div class="hg-brand">ABiNGO <small>王盛業 · 홀로그램 기내 케이스 다음 페이지</small></div>
