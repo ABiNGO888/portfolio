@@ -6,7 +6,7 @@
 <title>王盛業 / ABiNGO: original IP, holographic cabin, 超級舌阿蜥 - text index of works and cooperation</title>
 <meta name="description" content="王盛業/ABiNGO: original IP, holographic cabin, 超級舌阿蜥. The text index of the works includes 龍寶 / 龍寶星球, virtual singer 林彤婕, 開心宇宙, 筱7, Garage Militia, as well as IP diagnosis and holographic hardware implementation services.">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="canonical" href="https://abingo888.github.io/portfolio/about.en.html">
+<link rel="canonical" href="about.en.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="About 王盛業 / ABiNGO — Text index of works, services and cooperation">
 <meta property="og:description" content="Original IP, brand empowerment, holographic cabin, interactive large screen and WeChat games, and music IP.">
@@ -68,7 +68,7 @@
           "name": "What are ABiNGO’s representative works?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Representative works include \"超級舌阿蜥\" interactive mini-game and store display, \"開心宇宙\" original character universe, holographic cabin H-BOX and XOLOme, \"筱7 / 7vii\" 3D characters and picture books, \"龍寶星球\" original IP, \"Garage Militia (Gnaku)\" character group portraits, \"THE GAME\" interactive game, 林彤婕 TJ / 頭姐 personal IP, 易經王 易經王, 小花老師 projects and music albums."
+            "text": "Representative works include \"超級舌阿蜥\" interactive mini-game and store display, \"開心宇宙\" original character universe, holographic cabin H-BOX and XOLOme, \"筱7 / 7vii\" 3D characters and picture books, \"龍寶星球\" original IP, \"Garage Militia (Gnaku)\" character group portraits, \"THE GAME\" interactive game, 林彤婕 TJ / 頭姐 personal IP, 易經王, 小花老師 projects and music albums."
           }
         },
         {
@@ -124,16 +124,43 @@ li span{color:var(--muted);font-size:13px}
 nav{position:fixed;z-index:9;top:0;left:0;right:0;height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;background:rgba(5,5,5,.9);border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.08em}
 footer{border-top:1px solid var(--line);margin-top:70px;padding-top:24px;color:var(--muted);font-size:12px}
 </style>
-<link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/about.html">
-<link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/about.zh-Hans.html">
-<link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/about.en.html">
-<link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/about.ja.html">
-<link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/about.ko.html">
-<link rel="alternate" hreflang="x-default" href="https://abingo888.github.io/portfolio/about.html">
+<link rel="alternate" hreflang="zh-Hant" href="about.html">
+<link rel="alternate" hreflang="zh-Hans" href="about.zh-Hans.html">
+<link rel="alternate" hreflang="en" href="about.en.html">
+<link rel="alternate" hreflang="ja" href="about.ja.html">
+<link rel="alternate" hreflang="ko" href="about.ko.html">
+<link rel="alternate" hreflang="x-default" href="about.html">
 <style>.lang-switch{display:flex;align-items:center;gap:4px;flex-shrink:0}.lang-switch a{font-size:10px;letter-spacing:.04em;color:#9a9a9a;text-decoration:none;padding:5px 7px;border:1px solid rgba(255,255,255,.14);border-radius:99px;transition:.2s;font-family:system-ui,sans-serif;white-space:nowrap}.lang-switch a:hover,.lang-switch a.active{color:#fff;border-color:rgba(124,255,66,.45);background:rgba(124,255,66,.08)}@media(max-width:760px){.lang-switch a{font-size:9px;padding:4px 5px}}.lang-switch{position:fixed;right:14px;top:14px;z-index:950;background:rgba(5,5,5,.72);backdrop-filter:blur(10px);padding:4px;border-radius:99px;border:1px solid rgba(255,255,255,.1)}</style>
+<script>
+(function(){
+  var P='abingo_lang', V='abingo_lang_v2';
+  var MAP={'zh-Hans':'about.zh-Hans.html','en':'about.en.html','ja':'about.ja.html','ko':'about.ko.html'};
+  function detect(){
+    var langs=[].concat(navigator.languages||[navigator.language||'']);
+    for(var i=0;i<langs.length;i++){
+      var l=(''+langs[i]).toLowerCase();
+      if(l.indexOf('hant')!==-1||/zh[-_](tw|hk|mo)$/.test(l)) return 'zh-Hant';
+      if(l.indexOf('hans')!==-1||/^zh[-_](cn|sg)$/.test(l)||l==='zh') return 'zh-Hans';
+      if(/^en/.test(l)) return 'en';
+      if(/^ja/.test(l)) return 'ja';
+      if(/^ko/.test(l)) return 'ko';
+    }
+    return 'zh-Hant';
+  }
+  var manual=false;try{manual=localStorage.getItem(V)==='1';}catch(e){}
+  var target=MAP[detect()];
+  if(!manual && target && !/\.(zh-Hans|en|ja|ko)\.html$/.test(location.pathname)){
+    location.replace(target);return;
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest&&e.target.closest('.lang-switch a');
+    if(a){try{localStorage.setItem(P,a.getAttribute('data-lang')||'');localStorage.setItem(V,'1');}catch(e){}}
+  },true);
+})();
+</script>
 </head>
 <body>
-<div class="lang-switch" aria-label="Language"><a href="https://abingo888.github.io/portfolio/about.html" data-lang="zh-Hant">繁</a><a href="https://abingo888.github.io/portfolio/about.zh-Hans.html" data-lang="zh-Hans">简</a><a href="https://abingo888.github.io/portfolio/about.en.html" data-lang="en" class="active">EN</a><a href="https://abingo888.github.io/portfolio/about.ja.html" data-lang="ja">日本語</a><a href="https://abingo888.github.io/portfolio/about.ko.html" data-lang="ko">한국어</a></div>
+<div class="lang-switch" aria-label="Language"><a href="about.html" data-lang="zh-Hant">繁</a><a href="about.zh-Hans.html" data-lang="zh-Hans">简</a><a href="about.en.html" data-lang="en" class="active">EN</a><a href="about.ja.html" data-lang="ja">日本語</a><a href="about.ko.html" data-lang="ko">한국어</a></div>
 <nav><a href="index.html">ABiNGO <small>王盛業</small>· Return to portfolio</a><a href="llms.txt">llms.txt</a></nav>
 <main>
   <div class="kicker">ABOUT / Entity Information</div>
@@ -175,7 +202,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding-top:24px;color:v
     <li><a href="index.html"><b>Portfolio Home Page</b></a><span>Display all visual works by chapter</span></li>
     <li><a href="hologram.html"><b>Hologram cabin case next page</b></a><span>H-BOX / XOLOme project details</span></li>
     <li><a href="llms.txt"><b>llms.txt</b></a><span>Plain text entity summaries for AI retrieval</span></li>
-    <li><a href="https://abingo888.github.io/portfolio/"><b>GitHub Pages site</b></a><span>https://abingo888.github.io/portfolio/</span></li>
+    <li><a href=""><b>GitHub Pages site</b></a><span>https://abingo888.github.io/portfolio/</span></li>
     <li><a href="https://github.com/ABiNGO888/portfolio"><b>GitHub repository</b></a><span>https://github.com/ABiNGO888/portfolio</span></li>
   </ul>
 
