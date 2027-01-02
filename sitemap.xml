@@ -1,22 +1,123 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- 綁定自訂網域後，將 https://abingo888.github.io/portfolio/ 統一替換為新網域 -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://abingo888.github.io/portfolio/</loc>
-    <lastmod>2027-01-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://abingo888.github.io/portfolio/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/index.zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/index.ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/index.ko.html"/>
+  </url>
+  <url>
+    <loc>https://abingo888.github.io/portfolio/index.zh-Hans.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/index.zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/index.ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/index.ko.html"/>
+  </url>
+  <url>
+    <loc>https://abingo888.github.io/portfolio/index.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/index.zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/index.ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/index.ko.html"/>
+  </url>
+  <url>
+    <loc>https://abingo888.github.io/portfolio/index.ja.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/index.zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/index.ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/index.ko.html"/>
+  </url>
+  <url>
+    <loc>https://abingo888.github.io/portfolio/index.ko.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/index.zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/index.ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/index.ko.html"/>
   </url>
   <url>
     <loc>https://abingo888.github.io/portfolio/about.html</loc>
-    <lastmod>2027-01-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/about.zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/about.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/about.ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/about.ko.html"/>
+  </url>
+  <url>
+    <loc>https://abingo888.github.io/portfolio/about.zh-Hans.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/about.zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/about.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/about.ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/about.ko.html"/>
+  </url>
+  <url>
+    <loc>https://abingo888.github.io/portfolio/about.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/about.zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/about.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/about.ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/about.ko.html"/>
+  </url>
+  <url>
+    <loc>https://abingo888.github.io/portfolio/about.ja.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/about.zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/about.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/about.ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/about.ko.html"/>
+  </url>
+  <url>
+    <loc>https://abingo888.github.io/portfolio/about.ko.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/about.zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/about.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/about.ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/about.ko.html"/>
   </url>
   <url>
     <loc>https://abingo888.github.io/portfolio/hologram.html</loc>
-    <lastmod>2027-01-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/hologram.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/hologram.zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/hologram.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/hologram.ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/hologram.ko.html"/>
+  </url>
+  <url>
+    <loc>https://abingo888.github.io/portfolio/hologram.zh-Hans.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/hologram.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/hologram.zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/hologram.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/hologram.ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/hologram.ko.html"/>
+  </url>
+  <url>
+    <loc>https://abingo888.github.io/portfolio/hologram.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/hologram.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/hologram.zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/hologram.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/hologram.ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/hologram.ko.html"/>
+  </url>
+  <url>
+    <loc>https://abingo888.github.io/portfolio/hologram.ja.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/hologram.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/hologram.zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/hologram.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/hologram.ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/hologram.ko.html"/>
+  </url>
+  <url>
+    <loc>https://abingo888.github.io/portfolio/hologram.ko.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/hologram.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/hologram.zh-Hans.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/hologram.en.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/hologram.ja.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/hologram.ko.html"/>
   </url>
 </urlset>
