@@ -451,6 +451,12 @@ body.video-open{overflow:hidden}
  .holo-cell-meta b{font-size:26px}
  .holo-cell-meta small{font-size:12px}
 }
+
+/* 白底/淺底產品圖：卡片同為白底，object-fit:contain 完整顯示不露深色邊 */
+.hcard.light{background:#fff;border-color:rgba(255,255,255,.22)}
+.hcard.light img,.hcard.light video{background:#fff}
+.holo-slide.light-slide{object-fit:contain;background:#fff}
+
 </style>
 <style>
 /* ===== 全息倉次頁 ===== */
@@ -564,10 +570,10 @@ body.video-open{overflow:hidden}
   <div class="hg-block"><div class="hg-block-title"><b>產品形態</b><span>CABIN LINEUP / P11</span></div>
     <div class="hgallery">
       <article class="hcard wide"><img src="MEDIA/P11/holo_big_lineup.jpg" alt="H-BOX 全息艙產品矩陣"><div class="shade"></div><div class="label"><b>單艙 / 雙拼 / 四拼</b><span>H-BOX LINEUP</span></div></article>
-      <article class="hcard wide"><img src="MEDIA/P11/holo_big_4panel.jpg" alt="四拼接大全息艙"><div class="shade"></div><div class="label"><b>四拼大艙</b><span>4-PANEL CHAMBER</span></div></article>
+      <article class="hcard light wide"><img src="MEDIA/P11/holo_big_4panel.jpg" alt="四拼接大全息艙"><div class="shade"></div><div class="label"><b>四拼大艙</b><span>4-PANEL CHAMBER</span></div></article>
       <article class="hcard"><img src="MEDIA/P11/holo_big_2panel.jpg" alt="雙拼全息艙數字人"><div class="shade"></div><div class="label"><b>雙拼 · AI 數字人</b><span>2-PANEL / DIGITAL HUMAN</span></div></article>
-      <article class="hcard portrait"><img src="MEDIA/P11/holo_big_single.jpg" alt="單艙全息艙"><div class="shade"></div><div class="label"><b>單艙</b><span>SINGLE CHAMBER</span></div></article>
-      <article class="hcard wide"><img src="MEDIA/P11/holo_big_gradient.jpg" alt="全息艙三品類海報"><div class="shade"></div><div class="label"><b>全息生態矩陣</b><span>HOLOGRAM ECOSYSTEM</span></div></article>
+      <article class="hcard light portrait"><img src="MEDIA/P11/holo_big_single.jpg" alt="單艙全息艙"><div class="shade"></div><div class="label"><b>單艙</b><span>SINGLE CHAMBER</span></div></article>
+      <article class="hcard light wide"><img src="MEDIA/P11/holo_big_gradient.jpg" alt="全息艙三品類海報"><div class="shade"></div><div class="label"><b>全息生態矩陣</b><span>HOLOGRAM ECOSYSTEM</span></div></article>
     </div>
   </div>
   <div class="hg-block"><div class="hg-block-title"><b>B 端標杆案例</b><span>SELECTED PROJECTS / P01</span></div>
@@ -602,12 +608,12 @@ body.video-open{overflow:hidden}
   </div>
   <div class="hg-block"><div class="hg-block-title"><b>產品與核心交互</b><span>XOLOme / P11</span></div>
     <div class="hgallery">
-      <article class="hcard wide"><img src="MEDIA/P11/holo_small_flat.jpg" alt="XOLOme 平板初始形態"><div class="shade"></div><div class="label"><b>煥新形態</b><span>FLAT → 3D</span></div></article>
-      <article class="hcard wide"><img src="MEDIA/P11/holo_small_box.jpg" alt="XOLOme 小全息艙立體主機"><div class="shade"></div><div class="label"><b>拉出立體視界</b><span>MAIN BODY</span></div></article>
-      <article class="hcard wide"><img src="MEDIA/P11/holo_small_shell.jpg" alt="主題套殼碰撞換殼"><div class="shade"></div><div class="label"><b>主題套殼 · 一撞煥新</b><span>SNAP SHELL</span></div></article>
-      <article class="hcard wide"><img src="MEDIA/P11/holo_small_collide.jpg" alt="主機與主題套殼碰撞演示"><div class="shade"></div><div class="label"><b>碰撞貼合演示</b><span>SHELL COLLISION</span></div></article>
-      <article class="hcard portrait"><img src="MEDIA/P11/holo_small_views.jpg" alt="XOLOme 小全息艙三視圖"><div class="shade"></div><div class="label"><b>外觀三視圖</b><span>THREE VIEWS</span></div></article>
-      <article class="hcard portrait"><img src="MEDIA/P11/holo_small_poster.jpg" alt="全息 AI 夥伴海報"><div class="shade"></div><div class="label"><b>全息 AI 夥伴</b><span>BRAND POSTER</span></div></article>
+      <article class="hcard light wide"><img src="MEDIA/P11/holo_small_flat.jpg" alt="XOLOme 平板初始形態"><div class="shade"></div><div class="label"><b>煥新形態</b><span>FLAT → 3D</span></div></article>
+      <article class="hcard light wide"><img src="MEDIA/P11/holo_small_box.jpg" alt="XOLOme 小全息艙立體主機"><div class="shade"></div><div class="label"><b>拉出立體視界</b><span>MAIN BODY</span></div></article>
+      <article class="hcard light wide"><img src="MEDIA/P11/holo_small_shell.jpg" alt="主題套殼碰撞換殼"><div class="shade"></div><div class="label"><b>主題套殼 · 一撞煥新</b><span>SNAP SHELL</span></div></article>
+      <article class="hcard light wide"><img src="MEDIA/P11/holo_small_collide.jpg" alt="主機與主題套殼碰撞演示"><div class="shade"></div><div class="label"><b>碰撞貼合演示</b><span>SHELL COLLISION</span></div></article>
+      <article class="hcard light portrait"><img src="MEDIA/P11/holo_small_views.jpg" alt="XOLOme 小全息艙三視圖"><div class="shade"></div><div class="label"><b>外觀三視圖</b><span>THREE VIEWS</span></div></article>
+      <article class="hcard light portrait"><img src="MEDIA/P11/holo_small_poster.jpg" alt="全息 AI 夥伴海報"><div class="shade"></div><div class="label"><b>全息 AI 夥伴</b><span>BRAND POSTER</span></div></article>
     </div>
   </div>
   <div class="hg-block"><div class="hg-block-title"><b>XOLOme 產品影像與場景</b><span>PRODUCT FILM / P04</span></div>
@@ -625,7 +631,7 @@ body.video-open{overflow:hidden}
   function fill(id,items,cls){
     const box=document.getElementById(id);if(!box)return;
     items.slice().sort((a,b)=>isNew(a)-isNew(b)).forEach(item=>{
-      const card=document.createElement('article');card.className='hcard '+(cls||'');
+      const card=document.createElement('article');card.className='hcard '+(['holo_big_4panel','holo_big_gradient','holo_big_single','holo_small_box','holo_small_collide','holo_small_flat','holo_small_shell','holo_small_views','holo_small_poster','holo_chamber_logo','archive_mcdonalds','iching_app'].some(k=>(item.src||'').indexOf(k)!==-1)?'light ':'')+(cls||'');
       let m;
       if(item.type==='video'){
         m=document.createElement('video');m.src=item.src;m.controls=true;m.muted=true;m.loop=true;m.playsInline=true;m.preload='metadata';
@@ -655,6 +661,63 @@ body.video-open{overflow:hidden}
   tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.tab)));
   addEventListener('hashchange',()=>show(location.hash==='#small'?'small':'big'));
   const init=location.hash==='#small'?'small':'big';show(init);
+
+/* 與全站一致的橫向滾輪 / 拖拽邏輯：一次滾輪切一張，首尾放行頁面縱向滾動 */
+document.querySelectorAll('.hgallery').forEach(g=>{
+  let items=[...g.children].filter(el=>el.tagName==='ARTICLE');
+  if(!items.length)return;
+  let current=0, dragging=false, startX=0, startLeft=0, wheelLocked=false, scrollTimer=null;
+  function nearestIndex(){
+    const viewportCenter=g.scrollLeft+g.clientWidth/2;
+    let best=0, bestDistance=Infinity;
+    items.forEach((el,i)=>{
+      const center=el.offsetLeft+el.offsetWidth/2;
+      const d=Math.abs(center-viewportCenter);
+      if(d<bestDistance){bestDistance=d;best=i;}
+    });
+    current=best;
+  }
+  function goTo(index){
+    current=Math.max(0,Math.min(items.length-1,index));
+    items[current].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});
+  }
+  g.addEventListener('devreorder',()=>{items=[...g.children].filter(el=>el.tagName==='ARTICLE');nearestIndex();});
+  g.addEventListener('wheel',e=>{
+    if(Math.abs(e.deltaY)<Math.abs(e.deltaX))return;
+    nearestIndex();
+    const next=e.deltaY>0, prev=e.deltaY<0;
+    const canNext=next && current<items.length-1;
+    const canPrev=prev && current>0;
+    if(canNext||canPrev){
+      e.preventDefault();
+      if(wheelLocked)return;
+      wheelLocked=true;
+      goTo(current+(canNext?1:-1));
+      setTimeout(()=>{wheelLocked=false;},420);
+    }
+  },{passive:false});
+  g.addEventListener('pointerdown',e=>{
+    if(e.pointerType==='mouse' && e.button!==0)return;
+    dragging=true; startX=e.clientX; startLeft=g.scrollLeft;
+    g.setPointerCapture(e.pointerId);
+  });
+  g.addEventListener('pointermove',e=>{
+    if(!dragging)return;
+    g.scrollLeft=startLeft-(e.clientX-startX)*1.15;
+  });
+  ['pointerup','pointercancel','pointerleave'].forEach(type=>{
+    g.addEventListener(type,()=>{
+      if(!dragging)return;
+      dragging=false;
+      setTimeout(nearestIndex,90);
+    });
+  });
+  g.addEventListener('scroll',()=>{
+    clearTimeout(scrollTimer);
+    scrollTimer=setTimeout(nearestIndex,100);
+  },{passive:true});
+});
+
 })();
 </script>
 
