@@ -9,7 +9,7 @@
 <title>王盛业 / ABiNGO：原创 IP、全息舱、超级舌阿蜥 | 作品集</title>
 <meta name="description" content="王盛业 / ABiNGO：原创 IP、全息舱、超级舌阿蜥。个人品牌作品集，涵盖龙宝 / 龙宝星球、虚拟歌手林彤婕、开心宇宙、筱7、Garage Militia 与音乐 IP。">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="canonical" href="https://abingo888.github.io/portfolio/">
+<link rel="canonical" href="">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:site_name" content="王盛业 / ABiNGO">
@@ -511,12 +511,12 @@ body.video-open{overflow:hidden}
  .holo-cell-meta small{font-size:12px}
 }
 </style>
-<link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/index.html">
-<link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/index.zh-Hans.html">
-<link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/index.en.html">
-<link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/index.ja.html">
-<link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/index.ko.html">
-<link rel="alternate" hreflang="x-default" href="https://abingo888.github.io/portfolio/index.html">
+<link rel="alternate" hreflang="zh-Hant" href="index.html">
+<link rel="alternate" hreflang="zh-Hans" href="index.zh-Hans.html">
+<link rel="alternate" hreflang="en" href="index.en.html">
+<link rel="alternate" hreflang="ja" href="index.ja.html">
+<link rel="alternate" hreflang="ko" href="index.ko.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
 <style>.lang-switch{display:flex;align-items:center;gap:4px;flex-shrink:0}.lang-switch a{font-size:10px;letter-spacing:.04em;color:#9a9a9a;text-decoration:none;padding:5px 7px;border:1px solid rgba(255,255,255,.14);border-radius:99px;transition:.2s;font-family:system-ui,sans-serif;white-space:nowrap}.lang-switch a:hover,.lang-switch a.active{color:#fff;border-color:rgba(124,255,66,.45);background:rgba(124,255,66,.08)}@media(max-width:760px){.lang-switch a{font-size:9px;padding:4px 5px}}</style>
 <style>
 .ip-dock{position:fixed;left:16px;bottom:36px;z-index:80;display:grid;grid-template-columns:repeat(3,auto);gap:5px;padding:7px;border:1px solid rgba(255,255,255,.10);border-radius:14px;background:rgba(5,5,5,.74);backdrop-filter:blur(12px);box-shadow:0 12px 40px rgba(0,0,0,.45)}
@@ -533,6 +533,33 @@ body.video-open{overflow:hidden}
 .ip-dock .ip-xiaohua{object-fit:contain;object-position:50% 50%}
 @media(max-width:760px){.ip-dock{left:8px;bottom:8px;grid-template-columns:repeat(2,auto);gap:3px;padding:5px;border-radius:11px}.ip-dock a{gap:6px;padding:3px 8px 3px 3px;font-size:9px}.ip-dock .thumb{width:24px;height:24px;flex-basis:24px;border-radius:6px}.ip-dock .thumb-tall{width:18px;flex-basis:18px}.lang-switch{position:fixed;right:8px;top:14px;z-index:950;background:rgba(5,5,5,.72);backdrop-filter:blur(10px);padding:3px;border-radius:99px}.lang-switch a{font-size:8px;padding:3px 4px}}
 </style>
+<script>
+(function(){
+  var P='abingo_lang', V='abingo_lang_v2';
+  var MAP={'zh-Hans':'index.zh-Hans.html','en':'index.en.html','ja':'index.ja.html','ko':'index.ko.html'};
+  function detect(){
+    var langs=[].concat(navigator.languages||[navigator.language||'']);
+    for(var i=0;i<langs.length;i++){
+      var l=(''+langs[i]).toLowerCase();
+      if(l.indexOf('hant')!==-1||/zh[-_](tw|hk|mo)$/.test(l)) return 'zh-Hant';
+      if(l.indexOf('hans')!==-1||/^zh[-_](cn|sg)$/.test(l)||l==='zh') return 'zh-Hans';
+      if(/^en/.test(l)) return 'en';
+      if(/^ja/.test(l)) return 'ja';
+      if(/^ko/.test(l)) return 'ko';
+    }
+    return 'zh-Hant';
+  }
+  var manual=false;try{manual=localStorage.getItem(V)==='1';}catch(e){}
+  var target=MAP[detect()];
+  if(!manual && target && !/\.(zh-Hans|en|ja|ko)\.html$/.test(location.pathname)){
+    location.replace(target);return;
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest&&e.target.closest('.lang-switch a');
+    if(a){try{localStorage.setItem(P,a.getAttribute('data-lang')||'');localStorage.setItem(V,'1');}catch(e){}}
+  },true);
+})();
+</script>
 </head>
 <body>
 <nav class="ip-dock" aria-label="IP 快捷入口">
@@ -574,7 +601,7 @@ body.video-open{overflow:hidden}
   <div class="links">
     <a href="#holo">全息仓</a><a href="#xolo-ip">筱7</a><a href="#dragon">DRAGON</a><a href="#axi">超級舌阿蜥</a><a href="#tj-profile">TJ</a><a href="#iching">易经王</a><a href="#xiaohua">小花老师</a><a href="#contact">CONTACT</a>
   </div>
-<div class="lang-switch" aria-label="Language"><a href="https://abingo888.github.io/portfolio/index.html" data-lang="zh-Hant">繁</a><a href="https://abingo888.github.io/portfolio/index.zh-Hans.html" data-lang="zh-Hans" class="active">简</a><a href="https://abingo888.github.io/portfolio/index.en.html" data-lang="en">EN</a><a href="https://abingo888.github.io/portfolio/index.ja.html" data-lang="ja">日本語</a><a href="https://abingo888.github.io/portfolio/index.ko.html" data-lang="ko">한국어</a></div>
+<div class="lang-switch" aria-label="Language"><a href="index.html" data-lang="zh-Hant">繁</a><a href="index.zh-Hans.html" data-lang="zh-Hans" class="active">简</a><a href="index.en.html" data-lang="en">EN</a><a href="index.ja.html" data-lang="ja">日本語</a><a href="index.ko.html" data-lang="ko">한국어</a></div>
 </nav>
 
 <div class="yearrail">
@@ -622,7 +649,7 @@ body.video-open{overflow:hidden}
       <img class="holo-slide on" style="object-position:50% 50%" src="MEDIA/P11/holo_small_box.jpg" alt="XOLOme 小全息舱立体主机">
       <img class="holo-slide" style="object-position:86% 50%" src="MEDIA/P11/holo_small_collide.jpg" alt="XOLOme 小全息舱主题套壳碰撞">
       <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_small_shell.jpg" alt="XOLOme 小全息舱 IP 主题套壳">
-      <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_small_poster.jpg" alt="XOLOme 小全息舱全息 AI 伙伴海报">
+      <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_small_poster.jpg" alt="全息舱 · 筱7">
       <span class="holo-enter">展开案例 ↗</span>
       <div class="holo-cell-meta"><span class="holo-tag">02 / XOLOme</span><b>XOLOme</b><small>小全息舱 · 桌面 AI 潮玩 / 换壳 / NFC / 手办活化</small></div>
       <div class="holo-bars"><i></i><i></i><i></i><i></i></div>
@@ -694,7 +721,7 @@ body.video-open{overflow:hidden}
       <p>一个动作就是玩法：伸舌、黏住、松手、飞出去。城市、美食和角色收集都围绕这个内核循环展开。</p>
       <div class="pills"><span class="pill live">杭州门店联名中</span><span class="pill">微信小游戏</span><span class="pill">一指操控</span></div>
     </div>
-    <div class="axi-cover reveal" id="axiCover" role="button" tabindex="0" aria-label="点击打开超级舌阿蜥小进程二维码">
+    <div class="axi-cover reveal" id="axiCover" role="button" tabindex="0" aria-label="点击打开超级舌阿蜥小程序二维码">
       <img src="MEDIA/P07/superaxi_game_start.jpg" alt="超级舌阿蜥游戏主视觉">
     </div>
   </div>
@@ -726,7 +753,7 @@ body.video-open{overflow:hidden}
       <article class="axi-phone"><img src="MEDIA/P07/superaxi_mexico.jpg" alt="墨西哥玩法"><div class="label"><b>墨西哥</b><span>GAMEPLAY</span></div></article>
       <article class="axi-poster"><img src="MEDIA/P07/superaxi_play_2.jpg" alt="超级舌阿蜥玩法海报"><div class="shade"></div><div class="label"><b>一指操控</b><span>KEY VISUAL</span></div></article>
       <article class="axi-poster"><img src="MEDIA/P07/superaxi_merch.jpg" alt="阿蜥角色衍生视觉"><div class="shade"></div><div class="label"><b>角色延展</b><span>IP EXTENSION</span></div></article>
-      <article class="axi-poster"><img src="MEDIA/P07/superaxi_game_start.jpg" alt="阿蜥角色设置图"><div class="shade"></div><div class="label"><b>角色设置</b><span>CHARACTER SHEET</span></div></article>
+      <article class="axi-poster"><img src="MEDIA/P07/superaxi_game_start.jpg" alt="超级舌阿蜥角色设置图"><div class="shade"></div><div class="label"><b>角色设置</b><span>CHARACTER SHEET</span></div></article>
     </div></div>
   </div>
 </section>
@@ -828,14 +855,14 @@ body.video-open{overflow:hidden}
   <div class="tj-album reveal">
     <div class="tj-album-head"><small>DEBUT ALBUM / RELEASE ORDER</small><h3>首张专辑<br>歌单</h3><p>11 TRACKS · 6 已发行 / 5 待发行</p></div>
     <div class="tj-tracklist">
-      <div class="tj-track-group">已發行 · 6 SINGLES RELEASED</div>
-      <div class="tj-track"><span><span>萊特來了</span><em>已發行</em></div><div class="tj-track"><span><span>Friends (I'll be here!)</span><em>已發行</em></div>
-      <div class="tj-track"><span><span>我們愛這個錯(MONSTER)</span><em>已發行</em></div><div class="tj-track"><span><span>Life goes on</span><em>已發行</em></div>
-      <div class="tj-track"><span><span>別怕慢慢走</span><em>已發行</em></div><div class="tj-track"><span><span>鬆開手</span><em>已發行</em></div>
-      <div class="tj-track-group upcoming">待發行 · UPCOMING</div>
-      <div class="tj-track upcoming"><span><span>霓虹偵探</span><em>待發行</em></div><div class="tj-track upcoming"><span><span>跟我跟我走</span><em>待發行</em></div>
-      <div class="tj-track upcoming"><span><span>喜歡就不必藏起</span><em>待發行</em></div><div class="tj-track upcoming"><span><span>WANNA LOVE 我想去愛</span><em>待發行</em></div>
-      <div class="tj-track upcoming"><span><span>月光留在沙灘上</span><em>待發行</em></div>
+      <div class="tj-track-group">已发行 · 6 SINGLES RELEASED</div>
+      <div class="tj-track"><span><span>莱特来了</span><em>已发行</em></div><div class="tj-track"><span><span>Friends (I'll be here!)</span><em>已发行</em></div>
+      <div class="tj-track"><span><span>我们爱这个错(MONSTER)</span><em>已发行</em></div><div class="tj-track"><span><span>Life goes on</span><em>已发行</em></div>
+      <div class="tj-track"><span><span>别怕慢慢走</span><em>已发行</em></div><div class="tj-track"><span><span>松开手</span><em>已发行</em></div>
+      <div class="tj-track-group upcoming">待发行 · UPCOMING</div>
+      <div class="tj-track upcoming"><span><span>霓虹侦探</span><em>待发行</em></div><div class="tj-track upcoming"><span><span>跟我跟我走</span><em>待发行</em></div>
+      <div class="tj-track upcoming"><span><span>喜欢就不必藏起</span><em>待发行</em></div><div class="tj-track upcoming"><span><span>WANNA LOVE 我想去爱</span><em>待发行</em></div>
+      <div class="tj-track upcoming"><span><span>月光留在沙滩上</span><em>待发行</em></div>
     </div>
     <div class="tj-album-foot"><b>ARTIST DIRECTION</b><br>Rock / Vocal / Emotional Range / Stage Presence</div>
   </div>
@@ -1008,7 +1035,7 @@ body.video-open{overflow:hidden}
 <div class="qr-modal" id="qrModal" aria-hidden="true">
   <button class="qr-close" id="qrClose" type="button" aria-label="关闭二维码">×</button>
   <div class="qr-box">
-    <img src="MEDIA/P07/mini-program-qr.jpg" alt="超级舌阿蜥小进程二维码">
+    <img src="MEDIA/P07/mini-program-qr.jpg" alt="超级舌阿蜥小程序二维码">
     <div class="qr-title">超级舌阿蜥</div>
     <div class="qr-tip">请使用微信扫一扫，进入小游戏体验</div>
     <div class="qr-note">在微信内打开本页可配置直接跳转</div>
