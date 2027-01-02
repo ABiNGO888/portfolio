@@ -451,6 +451,12 @@ body.video-open{overflow:hidden}
  .holo-cell-meta b{font-size:26px}
  .holo-cell-meta small{font-size:12px}
 }
+
+/* 白底/淺底產品圖：卡片同為白底，object-fit:contain 完整顯示不露深色邊 */
+.hcard.light{background:#fff;border-color:rgba(255,255,255,.22)}
+.hcard.light img,.hcard.light video{background:#fff}
+.holo-slide.light-slide{object-fit:contain;background:#fff}
+
 </style>
 <style>
 /* ===== 全息倉次頁 ===== */
@@ -564,10 +570,10 @@ body.video-open{overflow:hidden}
   <div class="hg-block"><div class="hg-block-title"><b>製品形態</b><span>CABIN LINEUP / P11</span></div>
     <div class="hgallery">
       <article class="hcard wide"><img src="MEDIA/P11/holo_big_lineup.jpg" alt="H-BOX ホログラムキャビン製品マトリックス"><div class="shade"></div><div class="label"><b>シングルキャビン / ダブルキャビン / 四人キャビン</b><span>H-BOX LINEUP</span></div></article>
-      <article class="hcard wide"><img src="MEDIA/P11/holo_big_4panel.jpg" alt="4つのスプライスされた大型ホログラフィックキャビン"><div class="shade"></div><div class="label"><b>4つの大きなキャビン</b><span>4-PANEL CHAMBER</span></div></article>
+      <article class="hcard light wide"><img src="MEDIA/P11/holo_big_4panel.jpg" alt="4つのスプライスされた大型ホログラフィックキャビン"><div class="shade"></div><div class="label"><b>4つの大きなキャビン</b><span>4-PANEL CHAMBER</span></div></article>
       <article class="hcard"><img src="MEDIA/P11/holo_big_2panel.jpg" alt="ダブルホログラフィックキャビンデジタルヒューマン"><div class="shade"></div><div class="label"><b>双ピン・AIデジタルヒューマン</b><span>2-PANEL / DIGITAL HUMAN</span></div></article>
-      <article class="hcard portrait"><img src="MEDIA/P11/holo_big_single.jpg" alt="シングルキャビン ホログラフィックキャビン"><div class="shade"></div><div class="label"><b>シングルキャビン</b><span>SINGLE CHAMBER</span></div></article>
-      <article class="hcard wide"><img src="MEDIA/P11/holo_big_gradient.jpg" alt="ホログラフィックキャビンの 3 つのカテゴリーのポスター"><div class="shade"></div><div class="label"><b>ホログラフィック生態マトリックス</b><span>HOLOGRAM ECOSYSTEM</span></div></article>
+      <article class="hcard light portrait"><img src="MEDIA/P11/holo_big_single.jpg" alt="シングルキャビン ホログラフィックキャビン"><div class="shade"></div><div class="label"><b>シングルキャビン</b><span>SINGLE CHAMBER</span></div></article>
+      <article class="hcard light wide"><img src="MEDIA/P11/holo_big_gradient.jpg" alt="ホログラフィックキャビンの 3 つのカテゴリーのポスター"><div class="shade"></div><div class="label"><b>ホログラフィック生態マトリックス</b><span>HOLOGRAM ECOSYSTEM</span></div></article>
     </div>
   </div>
   <div class="hg-block"><div class="hg-block-title"><b>B面ベンチマークケース</b><span>SELECTED PROJECTS / P01</span></div>
@@ -602,12 +608,12 @@ body.video-open{overflow:hidden}
   </div>
   <div class="hg-block"><div class="hg-block-title"><b>製品とコアの相互作用</b><span>XOLOme / P11</span></div>
     <div class="hgallery">
-      <article class="hcard wide"><img src="MEDIA/P11/holo_small_flat.jpg" alt="XOLOmeタブレットの初期形状"><div class="shade"></div><div class="label"><b>新しい形</b><span>FLAT → 3D</span></div></article>
-      <article class="hcard wide"><img src="MEDIA/P11/holo_small_box.jpg" alt="XOLOme小型ホログラフィックキャビン三次元ホスト"><div class="shade"></div><div class="label"><b>立体視を引き出す</b><span>MAIN BODY</span></div></article>
-      <article class="hcard wide"><img src="MEDIA/P11/holo_small_shell.jpg" alt="テーマシェル衝突シェルの変更"><div class="shade"></div><div class="label"><b>テーマ事例・ヒットでリフレッシュ</b><span>SNAP SHELL</span></div></article>
-      <article class="hcard wide"><img src="MEDIA/P11/holo_small_collide.jpg" alt="ホストとテーマシェル間の衝突のデモ"><div class="shade"></div><div class="label"><b>クラッシュフィットデモンストレーション</b><span>SHELL COLLISION</span></div></article>
-      <article class="hcard portrait"><img src="MEDIA/P11/holo_small_views.jpg" alt="XOLOme の小さなホログラムキャビンの 3 つのビュー"><div class="shade"></div><div class="label"><b>外観三面図</b><span>THREE VIEWS</span></div></article>
-      <article class="hcard portrait"><img src="MEDIA/P11/holo_small_poster.jpg" alt="ホログラフィック AI パートナー ポスター"><div class="shade"></div><div class="label"><b>ホログラフィック AI パートナー</b><span>BRAND POSTER</span></div></article>
+      <article class="hcard light wide"><img src="MEDIA/P11/holo_small_flat.jpg" alt="XOLOmeタブレットの初期形状"><div class="shade"></div><div class="label"><b>新しい形</b><span>FLAT → 3D</span></div></article>
+      <article class="hcard light wide"><img src="MEDIA/P11/holo_small_box.jpg" alt="XOLOme小型ホログラフィックキャビン三次元ホスト"><div class="shade"></div><div class="label"><b>立体視を引き出す</b><span>MAIN BODY</span></div></article>
+      <article class="hcard light wide"><img src="MEDIA/P11/holo_small_shell.jpg" alt="テーマシェル衝突シェルの変更"><div class="shade"></div><div class="label"><b>テーマ事例・ヒットでリフレッシュ</b><span>SNAP SHELL</span></div></article>
+      <article class="hcard light wide"><img src="MEDIA/P11/holo_small_collide.jpg" alt="ホストとテーマシェル間の衝突のデモ"><div class="shade"></div><div class="label"><b>クラッシュフィットデモンストレーション</b><span>SHELL COLLISION</span></div></article>
+      <article class="hcard light portrait"><img src="MEDIA/P11/holo_small_views.jpg" alt="XOLOme の小さなホログラムキャビンの 3 つのビュー"><div class="shade"></div><div class="label"><b>外観三面図</b><span>THREE VIEWS</span></div></article>
+      <article class="hcard light portrait"><img src="MEDIA/P11/holo_small_poster.jpg" alt="ホログラフィック AI パートナー ポスター"><div class="shade"></div><div class="label"><b>ホログラフィック AI パートナー</b><span>BRAND POSTER</span></div></article>
     </div>
   </div>
   <div class="hg-block"><div class="hg-block-title"><b>XOLOme 製品の画像とシーン</b><span>PRODUCT FILM / P04</span></div>
@@ -625,7 +631,7 @@ body.video-open{overflow:hidden}
   function fill(id,items,cls){
     const box=document.getElementById(id);if(!box)return;
     items.slice().sort((a,b)=>isNew(a)-isNew(b)).forEach(item=>{
-      const card=document.createElement('article');card.className='hcard '+(cls||'');
+      const card=document.createElement('article');card.className='hcard '+(['holo_big_4panel','holo_big_gradient','holo_big_single','holo_small_box','holo_small_collide','holo_small_flat','holo_small_shell','holo_small_views','holo_small_poster','holo_chamber_logo','archive_mcdonalds','iching_app'].some(k=>(item.src||'').indexOf(k)!==-1)?'light ':'')+(cls||'');
       let m;
       if(item.type==='video'){
         m=document.createElement('video');m.src=item.src;m.controls=true;m.muted=true;m.loop=true;m.playsInline=true;m.preload='metadata';
@@ -655,6 +661,63 @@ body.video-open{overflow:hidden}
   tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.tab)));
   addEventListener('hashchange',()=>show(location.hash==='#small'?'small':'big'));
   const init=location.hash==='#small'?'small':'big';show(init);
+
+/* 與全站一致的橫向滾輪 / 拖拽邏輯：一次滾輪切一張，首尾放行頁面縱向滾動 */
+document.querySelectorAll('.hgallery').forEach(g=>{
+  let items=[...g.children].filter(el=>el.tagName==='ARTICLE');
+  if(!items.length)return;
+  let current=0, dragging=false, startX=0, startLeft=0, wheelLocked=false, scrollTimer=null;
+  function nearestIndex(){
+    const viewportCenter=g.scrollLeft+g.clientWidth/2;
+    let best=0, bestDistance=Infinity;
+    items.forEach((el,i)=>{
+      const center=el.offsetLeft+el.offsetWidth/2;
+      const d=Math.abs(center-viewportCenter);
+      if(d<bestDistance){bestDistance=d;best=i;}
+    });
+    current=best;
+  }
+  function goTo(index){
+    current=Math.max(0,Math.min(items.length-1,index));
+    items[current].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});
+  }
+  g.addEventListener('devreorder',()=>{items=[...g.children].filter(el=>el.tagName==='ARTICLE');nearestIndex();});
+  g.addEventListener('wheel',e=>{
+    if(Math.abs(e.deltaY)<Math.abs(e.deltaX))return;
+    nearestIndex();
+    const next=e.deltaY>0, prev=e.deltaY<0;
+    const canNext=next && current<items.length-1;
+    const canPrev=prev && current>0;
+    if(canNext||canPrev){
+      e.preventDefault();
+      if(wheelLocked)return;
+      wheelLocked=true;
+      goTo(current+(canNext?1:-1));
+      setTimeout(()=>{wheelLocked=false;},420);
+    }
+  },{passive:false});
+  g.addEventListener('pointerdown',e=>{
+    if(e.pointerType==='mouse' && e.button!==0)return;
+    dragging=true; startX=e.clientX; startLeft=g.scrollLeft;
+    g.setPointerCapture(e.pointerId);
+  });
+  g.addEventListener('pointermove',e=>{
+    if(!dragging)return;
+    g.scrollLeft=startLeft-(e.clientX-startX)*1.15;
+  });
+  ['pointerup','pointercancel','pointerleave'].forEach(type=>{
+    g.addEventListener(type,()=>{
+      if(!dragging)return;
+      dragging=false;
+      setTimeout(nearestIndex,90);
+    });
+  });
+  g.addEventListener('scroll',()=>{
+    clearTimeout(scrollTimer);
+    scrollTimer=setTimeout(nearestIndex,100);
+  },{passive:true});
+});
+
 })();
 </script>
 
