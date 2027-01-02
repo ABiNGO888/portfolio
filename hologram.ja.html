@@ -485,6 +485,7 @@ body.video-open{overflow:hidden}
 .hcard.wide{flex-basis:min(66vw,940px)}
 .hcard.portrait{flex-basis:min(34vw,420px)}
 .hcard img,.hcard video{width:100%;height:100%;object-fit:contain;background:#0a0e17}
+.hcard.photo img{object-fit:cover;background:#0a0e17}
 .hcard .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(2,6,14,.8),transparent 42%)}
 .hcard .label{position:absolute;left:22px;right:22px;bottom:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
 .hcard .label b{font-size:16px;color:#fff}
@@ -572,9 +573,9 @@ body.video-open{overflow:hidden}
     <div class="hgallery">
       <article class="hcard wide"><img src="MEDIA/P11/holo_big_lineup.jpg" alt="H-BOX ホログラムキャビン製品マトリックス"><div class="shade"></div><div class="label"><b>シングルキャビン / ダブルキャビン / 四人キャビン</b><span>H-BOX LINEUP</span></div></article>
       <article class="hcard light wide"><img src="MEDIA/P11/holo_big_4panel.jpg" alt="4つのスプライスされた大型ホログラフィックキャビン"><div class="shade"></div><div class="label"><b>4つの大きなキャビン</b><span>4-PANEL CHAMBER</span></div></article>
-      <article class="hcard"><img src="MEDIA/P11/holo_big_2panel.jpg" alt="ダブルホログラフィックキャビンデジタルヒューマン"><div class="shade"></div><div class="label"><b>双ピン・AIデジタルヒューマン</b><span>2-PANEL / DIGITAL HUMAN</span></div></article>
-      <article class="hcard light portrait"><img src="MEDIA/P11/holo_big_single.jpg" alt="シングルキャビン ホログラフィックキャビン"><div class="shade"></div><div class="label"><b>シングルキャビン</b><span>SINGLE CHAMBER</span></div></article>
-      <article class="hcard light wide"><img src="MEDIA/P11/holo_big_gradient.jpg" alt="ホログラフィックキャビンの 3 つのカテゴリーのポスター"><div class="shade"></div><div class="label"><b>ホログラフィック生態マトリックス</b><span>HOLOGRAM ECOSYSTEM</span></div></article>
+      <article class="hcard photo wide"><img src="MEDIA/P11/holo_big_case_mecha.jpg" alt="H-BOX キャビン・メカ IP 記念撮影"><div class="shade"></div><div class="label"><b>メカ IP 記念撮影</b><span>MECHA IP PHOTO</span></div></article>
+      <article class="hcard photo wide"><img src="MEDIA/P11/holo_big_case_hkieg.jpg" alt="H-BOX キャビン・香港国際文化創意博覧会"><div class="shade"></div><div class="label"><b>香港国際文化創意博覧会</b><span>ART HONG KONG EXPO</span></div></article>
+      <article class="hcard photo portrait"><img src="MEDIA/P11/holo_big_case_balancing.jpg" alt="H-BOX キャビン・the balancing ファッション展示"><div class="shade"></div><div class="label"><b>the balancing ファッション展示</b><span>THE BALANCING</span></div></article>
     </div>
   </div>
   <div class="hg-block"><div class="hg-block-title"><b>B面ベンチマークケース</b><span>SELECTED PROJECTS / P01</span></div>
@@ -615,6 +616,7 @@ body.video-open{overflow:hidden}
       <article class="hcard light wide"><img src="MEDIA/P11/holo_small_collide.jpg" alt="ホストとテーマシェル間の衝突のデモ"><div class="shade"></div><div class="label"><b>クラッシュフィットデモンストレーション</b><span>SHELL COLLISION</span></div></article>
       <article class="hcard light portrait"><img src="MEDIA/P11/holo_small_views.jpg" alt="XOLOme の小さなホログラムキャビンの 3 つのビュー"><div class="shade"></div><div class="label"><b>外観三面図</b><span>THREE VIEWS</span></div></article>
       <article class="hcard light portrait"><img src="MEDIA/P11/holo_small_poster.jpg" alt="ホログラフィック AI パートナー ポスター"><div class="shade"></div><div class="label"><b>ホログラフィック AI パートナー</b><span>BRAND POSTER</span></div></article>
+      <article class="hcard photo portrait"><img src="MEDIA/P11/holo_small_case_iching.jpg" alt="XOLOme ミニキャビン・易経テーマ"><div class="shade"></div><div class="label"><b>易経テーマ実拍</b><span>ICHING THEME / REAL SHOT</span></div></article>
     </div>
   </div>
   <div class="hg-block"><div class="hg-block-title"><b>XOLOme 製品の画像とシーン</b><span>PRODUCT FILM / P04</span></div>
@@ -632,7 +634,7 @@ body.video-open{overflow:hidden}
   function fill(id,items,cls){
     const box=document.getElementById(id);if(!box)return;
     items.slice().sort((a,b)=>isNew(a)-isNew(b)).forEach(item=>{
-      const card=document.createElement('article');card.className='hcard '+(['holo_big_4panel','holo_big_gradient','holo_big_single','holo_small_box','holo_small_collide','holo_small_flat','holo_small_shell','holo_small_views','holo_small_poster','holo_chamber_logo','archive_mcdonalds','iching_app'].some(k=>(item.src||'').indexOf(k)!==-1)?'light ':'')+(cls||'');
+      const card=document.createElement('article');card.className='hcard '+(['holo_big_4panel','holo_small_box','holo_small_collide','holo_small_flat','holo_small_shell','holo_small_views','holo_small_poster','holo_chamber_logo','archive_mcdonalds','iching_app'].some(k=>(item.src||'').indexOf(k)!==-1)?'light ':'')+(cls||'');
       let m;
       if(item.type==='video'){
         m=document.createElement('video');m.src=item.src;m.controls=true;m.muted=true;m.loop=true;m.playsInline=true;m.preload='metadata';
