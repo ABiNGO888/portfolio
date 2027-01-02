@@ -559,6 +559,12 @@ body.video-open{overflow:hidden}
  .holo-cell-meta b{font-size:26px}
  .holo-cell-meta small{font-size:12px}
 }
+
+/* 白底/淺底產品圖：卡片同為白底，object-fit:contain 完整顯示不露深色邊 */
+.hcard.light{background:#fff;border-color:rgba(255,255,255,.22)}
+.hcard.light img,.hcard.light video{background:#fff}
+.holo-slide.light-slide{object-fit:contain;background:#fff}
+
 </style>
 <link rel="alternate" hreflang="zh-Hant" href="index.html">
 <link rel="alternate" hreflang="zh-Hans" href="index.zh-Hans.html">
@@ -687,7 +693,7 @@ body.video-open{overflow:hidden}
   <div class="holo-stage reveal">
     <a class="holo-cell holo-cell-big" href="hologram.html#big" aria-label="Expand H-BOX large holographic cabin case">
       <img class="holo-slide on" style="object-position:72% 50%" src="MEDIA/P11/holo_big_lineup.jpg" alt="H-BOX holographic cabin product matrix">
-      <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_big_4panel.jpg" alt="Four-spliced ​​large holographic cabin">
+      <img class="holo-slide light-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_big_4panel.jpg" alt="Four-spliced ​​large holographic cabin">
       <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P01/archive_olympics.jpg" alt="2022 Winter Olympics six-splicing holographic cabin">
       <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P01/archive_metro.jpg" alt="Shenzhen Metro four-splicing holographic advertisement">
       <span class="holo-enter">Expand case ↗</span>
@@ -695,10 +701,10 @@ body.video-open{overflow:hidden}
       <div class="holo-bars"><i></i><i></i><i></i><i></i></div>
     </a>
     <a class="holo-cell holo-cell-small" href="hologram.html#small" aria-label="Expand XOLOme small holographic cabin case">
-      <img class="holo-slide on" style="object-position:50% 50%" src="MEDIA/P11/holo_small_box.jpg" alt="XOLOme small holographic cabin three-dimensional host">
-      <img class="holo-slide" style="object-position:86% 50%" src="MEDIA/P11/holo_small_collide.jpg" alt="XOLOme small holographic cabin theme case collision">
-      <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_small_shell.jpg" alt="XOLOme small holographic cabin IP theme case">
-      <img class="holo-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_small_poster.jpg" alt="XOLOme small holographic cabin holographic AI partner poster">
+      <img class="holo-slide light-slide on" style="object-position:50% 50%" src="MEDIA/P11/holo_small_box.jpg" alt="XOLOme small holographic cabin three-dimensional host">
+      <img class="holo-slide light-slide" style="object-position:86% 50%" src="MEDIA/P11/holo_small_collide.jpg" alt="XOLOme small holographic cabin theme case collision">
+      <img class="holo-slide light-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_small_shell.jpg" alt="XOLOme small holographic cabin IP theme case">
+      <img class="holo-slide light-slide" style="object-position:50% 50%" src="MEDIA/P11/holo_small_poster.jpg" alt="XOLOme small holographic cabin holographic AI partner poster">
       <span class="holo-enter">Expand case ↗</span>
       <div class="holo-cell-meta"><span class="holo-tag">02 / XOLOme</span><b>XOLOme</b><small>Small holographic cabin · Desktop AI trendy toy / shell changing / NFC / figure activation</small></div>
       <div class="holo-bars"><i></i><i></i><i></i><i></i></div>
