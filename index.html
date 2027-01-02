@@ -542,8 +542,31 @@ body.video-open{overflow:hidden}
 <link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/index.ko.html">
 <link rel="alternate" hreflang="x-default" href="https://abingo888.github.io/portfolio/index.html">
 <style>.lang-switch{display:flex;align-items:center;gap:4px;flex-shrink:0}.lang-switch a{font-size:10px;letter-spacing:.04em;color:#9a9a9a;text-decoration:none;padding:5px 7px;border:1px solid rgba(255,255,255,.14);border-radius:99px;transition:.2s;font-family:system-ui,sans-serif;white-space:nowrap}.lang-switch a:hover,.lang-switch a.active{color:#fff;border-color:rgba(124,255,66,.45);background:rgba(124,255,66,.08)}@media(max-width:760px){.lang-switch a{font-size:9px;padding:4px 5px}}</style>
+<style>
+.ip-dock{position:fixed;left:16px;bottom:16px;z-index:80;display:flex;flex-direction:column;gap:5px;padding:7px;border:1px solid rgba(255,255,255,.10);border-radius:14px;background:rgba(5,5,5,.74);backdrop-filter:blur(12px);box-shadow:0 12px 40px rgba(0,0,0,.45)}
+.ip-dock a{display:flex;align-items:center;gap:9px;padding:4px 11px 4px 4px;border-radius:10px;text-decoration:none;color:#e6e6e6;font-size:11px;font-weight:700;letter-spacing:.04em;line-height:1.2;transition:.2s;white-space:nowrap}
+.ip-dock a:hover,.ip-dock a:focus-visible{background:rgba(124,255,66,.12);color:#fff;transform:translateX(3px);outline:none}
+.ip-dock .thumb{width:32px;height:32px;flex:0 0 32px;border-radius:8px;overflow:hidden;background:#111;border:1px solid rgba(255,255,255,.14)}
+.ip-dock .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.ip-dock .ip-holo{object-position:72% 53%;transform:scale(2.3);transform-origin:72% 53%}
+.ip-dock .ip-dragon{object-position:58% 45%}
+.ip-dock .ip-axi{object-position:42% 46%;transform:scale(1.25);transform-origin:42% 46%}
+.ip-dock .ip-tj{object-position:50% 18%}
+.ip-dock .ip-iching{object-position:50% 36%}
+.ip-dock .ip-xiaohua{object-position:62% 46%}
+@media(max-width:760px){.ip-dock{left:8px;bottom:8px;gap:3px;padding:5px;border-radius:11px}.ip-dock a{gap:6px;padding:3px 8px 3px 3px;font-size:9px}.ip-dock .thumb{width:24px;height:24px;flex-basis:24px;border-radius:6px}}
+</style>
 </head>
 <body>
+<nav class="ip-dock" aria-label="IP 快捷入口">
+  <a href="#holo"><span class="thumb"><img class="ip-holo" src="MEDIA/P11/holo_small_poster.jpg" alt="全息艙 · 筱7" loading="lazy"></span><span>全息艙</span></a>
+  <a href="#dragon"><span class="thumb"><img class="ip-dragon" src="MEDIA/P06/dragon_squishy_sample.jpg" alt="龍寶" loading="lazy"></span><span>龍寶</span></a>
+  <a href="#axi"><span class="thumb"><img class="ip-axi" src="MEDIA/P07/superaxi_game_start.jpg" alt="超級舌阿蜥" loading="lazy"></span><span>超級舌阿蜥</span></a>
+  <a href="#tj-profile"><span class="thumb"><img class="ip-tj" src="MEDIA/P10/tj_01.jpg" alt="TJ林彤婕" loading="lazy"></span><span>TJ林彤婕</span></a>
+  <a href="#iching"><span class="thumb"><img class="ip-iching" src="MEDIA/P12/iching_v3_01.jpg" alt="易經王" loading="lazy"></span><span>易經王</span></a>
+  <a href="#xiaohua"><span class="thumb"><img class="ip-xiaohua" src="MEDIA/P13/xiaohua_cover.jpg" alt="小花老師" loading="lazy"></span><span>小花老師</span></a>
+</nav>
+
 <div class="grain"></div>
 <button class="edit-entry" id="devEntry" type="button" aria-label="進入文字編輯模式">EDIT</button>
 <div class="dev-toolbar" id="devToolbar" aria-hidden="true">
@@ -572,7 +595,7 @@ body.video-open{overflow:hidden}
 <nav class="topnav" id="topnav">
   <a class="brand" href="#top">ABiNGO <small>王盛業</small></a>
   <div class="links">
-    <a href="#holo">全息倉</a><a href="#xolo-ip">筱7</a><a href="#dragon">DRAGON</a><a href="#axi">NEW IP</a><a href="#tj-profile">TJ</a><a href="#iching">易經王</a><a href="#xiaohua">小花老師</a><a href="#contact">CONTACT</a>
+    <a href="#holo">全息倉</a><a href="#xolo-ip">筱7</a><a href="#dragon">DRAGON</a><a href="#axi">超級舌阿蜥</a><a href="#tj-profile">TJ</a><a href="#iching">易經王</a><a href="#xiaohua">小花老師</a><a href="#contact">CONTACT</a>
   </div>
 <div class="lang-switch" aria-label="Language"><a href="https://abingo888.github.io/portfolio/index.html" data-lang="zh-Hant" class="active">繁</a><a href="https://abingo888.github.io/portfolio/index.zh-Hans.html" data-lang="zh-Hans">简</a><a href="https://abingo888.github.io/portfolio/index.en.html" data-lang="en">EN</a><a href="https://abingo888.github.io/portfolio/index.ja.html" data-lang="ja">日本語</a><a href="https://abingo888.github.io/portfolio/index.ko.html" data-lang="ko">한국어</a></div>
 </nav>
@@ -678,7 +701,7 @@ body.video-open{overflow:hidden}
       <video class="video-preview" src="MEDIA/P06/dragon_motion_nightmare.mp4" muted loop playsinline preload="metadata" aria-label="點擊放大全屏播放"></video>
       <div class="shade"></div><div class="label"><b>Motion 06</b><span>LOONBAO / NIGHTMARE</span></div>
     </article>
-    <article class="card"><img src="MEDIA/P06/dragon_cover_party.jpg" alt="龍寶星球主視覺派對羣像"><div class="shade"></div><div class="label"><b>Cover</b><span>MAIN VISUAL</span></div></article>
+    <article class="card"><img src="MEDIA/P06/dragon_squishy_sample.jpg" alt="龍寶星球主視覺派對羣像"><div class="shade"></div><div class="label"><b>Cover</b><span>MAIN VISUAL</span></div></article>
     <article class="card"><img src="MEDIA/P06/dragon_world_city.jpg" alt="龍寶星球未來城市世界觀"><div class="shade"></div><div class="label"><b>World</b><span>CITY / SETTING</span></div></article>
     <article class="card"><img src="MEDIA/P06/dragon_kindergarten.jpg" alt="龍寶星球幼兒園與角色場景"><div class="shade"></div><div class="label"><b>Campus</b><span>CHARACTER SCENE</span></div></article>
     <article class="card"><img src="MEDIA/P06/dragon_publishing_qr.jpg" alt="龍寶星球插圖與出版信息"><div class="shade"></div><div class="label"><b>Illustration / Publishing</b><span>COMICS / AUDIOBOOK</span></div></article>
@@ -689,7 +712,7 @@ body.video-open{overflow:hidden}
 <section class="axi-onepage" id="axi">
   <div class="axi-head">
     <div class="axi-copy reveal">
-      <div class="kicker">05 / NEW IP — WECHAT MINI GAME</div>
+      <div class="kicker">05 / 超級舌阿蜥 — WECHAT MINI GAME</div>
       <h2>超級舌<br><span>阿蜥</span></h2>
       <p>一個動作就是玩法：伸舌、黏住、鬆手、飛出去。城市、美食和角色收集都圍繞這個核心循環展開。</p>
       <div class="pills"><span class="pill live">杭州門店聯名中</span><span class="pill">微信小遊戲</span><span class="pill">一指操控</span></div>
@@ -726,7 +749,7 @@ body.video-open{overflow:hidden}
       <article class="axi-phone"><img src="MEDIA/P07/superaxi_mexico.jpg" alt="墨西哥玩法"><div class="label"><b>墨西哥</b><span>GAMEPLAY</span></div></article>
       <article class="axi-poster"><img src="MEDIA/P07/superaxi_play_2.jpg" alt="超級舌阿蜥玩法海報"><div class="shade"></div><div class="label"><b>一指操控</b><span>KEY VISUAL</span></div></article>
       <article class="axi-poster"><img src="MEDIA/P07/superaxi_merch.jpg" alt="阿蜥角色衍生視覺"><div class="shade"></div><div class="label"><b>角色延展</b><span>IP EXTENSION</span></div></article>
-      <article class="axi-poster"><img src="MEDIA/P07/superaxi_character_sheet.png" alt="阿蜥角色設定圖"><div class="shade"></div><div class="label"><b>角色設定</b><span>CHARACTER SHEET</span></div></article>
+      <article class="axi-poster"><img src="MEDIA/P07/superaxi_game_start.jpg" alt="阿蜥角色設定圖"><div class="shade"></div><div class="label"><b>角色設定</b><span>CHARACTER SHEET</span></div></article>
     </div></div>
   </div>
 </section>
@@ -803,7 +826,7 @@ body.video-open{overflow:hidden}
 <section class="tj-profile" id="tj-profile">
   <div class="tj-profile-photo reveal">
     <div class="tj-slideshow" aria-label="TJ 林彤婕照片輪播">
-      <img class="tj-slide-image active" src="MEDIA/TJ_PROFILE/tj_slide_01_rain.png" alt="TJ 林彤婕雨夜撐傘肖像">
+      <img class="tj-slide-image active" src="MEDIA/P10/tj_01.jpg" alt="TJ 林彤婕雨夜撐傘肖像">
       <img class="tj-slide-image" src="MEDIA/TJ_PROFILE/tj_slide_02_red_bass.png" alt="TJ 林彤婕紅色耳機與貝斯室內肖像">
       <img class="tj-slide-image" src="MEDIA/TJ_PROFILE/tj_slide_03_live.jpg" alt="TJ 林彤婕現場演唱近景">
     </div>
