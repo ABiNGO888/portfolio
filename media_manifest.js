@@ -456,46 +456,6 @@ window.PAGE_MEDIA_MANIFEST = {
   ],
   "P07": [
     {
-      "name": "axi_ppt_data.jpg",
-      "src": "MEDIA/P07/axi_ppt_data.jpg",
-      "type": "image",
-      "isNew": true,
-      "title": "已達成數據",
-      "subtitle": "1,000+ USERS / 370 ON-SITE",
-      "caption": "2027 杭州聯名提案 / 合作現狀",
-      "className": "axi-deck"
-    },
-    {
-      "name": "axi_ppt_roadmap.jpg",
-      "src": "MEDIA/P07/axi_ppt_roadmap.jpg",
-      "type": "image",
-      "isNew": true,
-      "title": "2027 產品路線",
-      "subtitle": "MERCH · KEYCHAIN · FIGURE",
-      "caption": "三階段產品路線",
-      "className": "axi-deck"
-    },
-    {
-      "name": "axi_ppt_figure.jpg",
-      "src": "MEDIA/P07/axi_ppt_figure.jpg",
-      "type": "image",
-      "isNew": true,
-      "title": "3D 換裝手辦",
-      "subtitle": "9月主力 / 白娘子·小青·法海",
-      "caption": "9 月主力概念圖",
-      "className": "axi-deck"
-    },
-    {
-      "name": "axi_ppt_teapet.jpg",
-      "src": "MEDIA/P07/axi_ppt_teapet.jpg",
-      "type": "image",
-      "isNew": true,
-      "title": "阿蜥茶寵",
-      "subtitle": "NEW PRODUCT / HANGZHOU",
-      "caption": "創意周邊新品",
-      "className": "axi-deck"
-    },
-    {
       "name": "axi_onsite_crowd.jpg",
       "src": "MEDIA/P07/axi_onsite_crowd.jpg",
       "type": "image",
