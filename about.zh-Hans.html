@@ -6,7 +6,7 @@
 <title>王盛业 / ABiNGO：原创 IP、全息舱、超级舌阿蜥 — 作品文本索引与合作</title>
 <meta name="description" content="王盛业 / ABiNGO：原创 IP、全息舱、超级舌阿蜥。作品文本索引含龙宝 / 龙宝星球、虚拟歌手林彤婕、开心宇宙、筱7、Garage Militia，以及 IP 诊断与全息硬件落地服务。">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="canonical" href="https://abingo888.github.io/portfolio/">
+<link rel="canonical" href="">
 <meta property="og:type" content="website">
 <meta property="og:title" content="关于王盛业 / ABiNGO — 作品文本索引、服务与合作">
 <meta property="og:description" content="原创 IP、品牌赋能、全息舱、交互大屏与微信小游戏、音乐 IP。">
@@ -48,7 +48,7 @@
           "name": "ABiNGO 有哪些代表作品？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "代表作品包括《超级舌阿蜥》交互小游戏与门店大屏、《开心宇宙》原创角色宇宙、全息舱 H-BOX 与 XOLOme、《筱7 / 7vii》3D 角色与绘本、《龙宝星球》原创 IP、《Garage Militia（格纳库）》角色群像、《THE GAME》交互游戏、林彤婕 TJ / 头姐个人 IP、易经王 易经王、小花老师项目与音乐专辑。"
+            "text": "代表作品包括《超级舌阿蜥》交互小游戏与门店大屏、《开心宇宙》原创角色宇宙、全息舱 H-BOX 与 XOLOme、《筱7 / 7vii》3D 角色与绘本、《龙宝星球》原创 IP、《Garage Militia（格纳库）》角色群像、《THE GAME》交互游戏、林彤婕 TJ / 头姐个人 IP、易经王、小花老师项目与音乐专辑。"
           }
         },
         {
@@ -104,16 +104,43 @@ li span{color:var(--muted);font-size:13px}
 nav{position:fixed;z-index:9;top:0;left:0;right:0;height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;background:rgba(5,5,5,.9);border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.08em}
 footer{border-top:1px solid var(--line);margin-top:70px;padding-top:24px;color:var(--muted);font-size:12px}
 </style>
-<link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/about.html">
-<link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/about.zh-Hans.html">
-<link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/about.en.html">
-<link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/about.ja.html">
-<link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/about.ko.html">
-<link rel="alternate" hreflang="x-default" href="https://abingo888.github.io/portfolio/about.html">
+<link rel="alternate" hreflang="zh-Hant" href="about.html">
+<link rel="alternate" hreflang="zh-Hans" href="about.zh-Hans.html">
+<link rel="alternate" hreflang="en" href="about.en.html">
+<link rel="alternate" hreflang="ja" href="about.ja.html">
+<link rel="alternate" hreflang="ko" href="about.ko.html">
+<link rel="alternate" hreflang="x-default" href="about.html">
 <style>.lang-switch{display:flex;align-items:center;gap:4px;flex-shrink:0}.lang-switch a{font-size:10px;letter-spacing:.04em;color:#9a9a9a;text-decoration:none;padding:5px 7px;border:1px solid rgba(255,255,255,.14);border-radius:99px;transition:.2s;font-family:system-ui,sans-serif;white-space:nowrap}.lang-switch a:hover,.lang-switch a.active{color:#fff;border-color:rgba(124,255,66,.45);background:rgba(124,255,66,.08)}@media(max-width:760px){.lang-switch a{font-size:9px;padding:4px 5px}}.lang-switch{position:fixed;right:14px;top:14px;z-index:950;background:rgba(5,5,5,.72);backdrop-filter:blur(10px);padding:4px;border-radius:99px;border:1px solid rgba(255,255,255,.1)}</style>
+<script>
+(function(){
+  var P='abingo_lang', V='abingo_lang_v2';
+  var MAP={'zh-Hans':'about.zh-Hans.html','en':'about.en.html','ja':'about.ja.html','ko':'about.ko.html'};
+  function detect(){
+    var langs=[].concat(navigator.languages||[navigator.language||'']);
+    for(var i=0;i<langs.length;i++){
+      var l=(''+langs[i]).toLowerCase();
+      if(l.indexOf('hant')!==-1||/zh[-_](tw|hk|mo)$/.test(l)) return 'zh-Hant';
+      if(l.indexOf('hans')!==-1||/^zh[-_](cn|sg)$/.test(l)||l==='zh') return 'zh-Hans';
+      if(/^en/.test(l)) return 'en';
+      if(/^ja/.test(l)) return 'ja';
+      if(/^ko/.test(l)) return 'ko';
+    }
+    return 'zh-Hant';
+  }
+  var manual=false;try{manual=localStorage.getItem(V)==='1';}catch(e){}
+  var target=MAP[detect()];
+  if(!manual && target && !/\.(zh-Hans|en|ja|ko)\.html$/.test(location.pathname)){
+    location.replace(target);return;
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest&&e.target.closest('.lang-switch a');
+    if(a){try{localStorage.setItem(P,a.getAttribute('data-lang')||'');localStorage.setItem(V,'1');}catch(e){}}
+  },true);
+})();
+</script>
 </head>
 <body>
-<div class="lang-switch" aria-label="Language"><a href="https://abingo888.github.io/portfolio/about.html" data-lang="zh-Hant">繁</a><a href="https://abingo888.github.io/portfolio/about.zh-Hans.html" data-lang="zh-Hans" class="active">简</a><a href="https://abingo888.github.io/portfolio/about.en.html" data-lang="en">EN</a><a href="https://abingo888.github.io/portfolio/about.ja.html" data-lang="ja">日本語</a><a href="https://abingo888.github.io/portfolio/about.ko.html" data-lang="ko">한국어</a></div>
+<div class="lang-switch" aria-label="Language"><a href="about.html" data-lang="zh-Hant">繁</a><a href="about.zh-Hans.html" data-lang="zh-Hans" class="active">简</a><a href="about.en.html" data-lang="en">EN</a><a href="about.ja.html" data-lang="ja">日本語</a><a href="about.ko.html" data-lang="ko">한국어</a></div>
 <nav><a href="index.html">ABiNGO <small>王盛业</small> · 返回作品集</a><a href="llms.txt">llms.txt</a></nav>
 <main>
   <div class="kicker">ABOUT / 实体信息</div>
@@ -130,7 +157,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding-top:24px;color:v
     <li><b>Garage Militia（格纳库）</b><span>原创角色群像与游戏化 IP，含邱吉尔 Mk.VII、A-TOM、JJ、大金、大腕等角色海报。</span></li>
     <li><b>THE GAME</b><span>交互游戏项目。</span></li>
     <li><b>虚拟歌手 林彤婕（TJ / 头姐）</b><span>音乐 IP 虚拟歌手，以摇滚为主要音乐方向，兼顾甜美情歌与抒情作品；首张专辑 11 首曲目，6 首已发行。</span></li>
-    <li><b>易经王 易经王</b><span>易学与数字内容项目，2026 年改版站点 ichingwang.com。</span></li>
+    <li><b>易经王</b><span>易学与数字内容项目，2026 年改版站点 ichingwang.com。</span></li>
     <li><b>小花老师</b><span>小红书端小工具与内容项目；首张专辑共 11 首曲目，6 首已发行、5 首待发行。</span></li>
   </ul>
 
@@ -155,7 +182,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding-top:24px;color:v
     <li><a href="index.html"><b>作品集首页</b></a><span>按章节展示全部视觉作品</span></li>
     <li><a href="hologram.html"><b>全息舱案例次页</b></a><span>H-BOX / XOLOme 项目详情</span></li>
     <li><a href="llms.txt"><b>llms.txt</b></a><span>面向 AI 检索的纯文本实体摘要</span></li>
-    <li><a href="https://abingo888.github.io/portfolio/"><b>GitHub Pages 站点</b></a><span>https://abingo888.github.io/portfolio/</span></li>
+    <li><a href=""><b>GitHub Pages 站点</b></a><span>https://abingo888.github.io/portfolio/</span></li>
     <li><a href="https://github.com/ABiNGO888/portfolio"><b>GitHub 仓库</b></a><span>https://github.com/ABiNGO888/portfolio</span></li>
   </ul>
 
