@@ -510,6 +510,38 @@ body.video-open{overflow:hidden}
  .holo-cell-meta small{font-size:12px}
 }
 </style>
+<script>
+(function(){
+  var P='abingo_lang';
+  var MAP={'zh-Hans':'index.zh-Hans.html','en':'index.en.html','ja':'index.ja.html','ko':'index.ko.html'};
+  function detect(){
+    var langs=[].concat(navigator.languages||[navigator.language||'']);
+    for(var i=0;i<langs.length;i++){
+      var l=(''+langs[i]).toLowerCase();
+      if(l.indexOf('hant')!==-1||/zh[-_](tw|hk|mo)$/.test(l)) return 'zh-Hant';
+      if(l.indexOf('hans')!==-1||/^zh[-_](cn|sg)$/.test(l)||l==='zh') return 'zh-Hans';
+      if(/^en/.test(l)) return 'en';
+      if(/^ja/.test(l)) return 'ja';
+      if(/^ko/.test(l)) return 'ko';
+    }
+    return 'zh-Hant';
+  }
+  var pref='';try{pref=localStorage.getItem(P)||'';}catch(e){}
+  var lang=pref||detect();
+  if(MAP[lang] && !/\.(en|ja|ko|zh-Hans)\.html$/.test(location.pathname)){location.replace(MAP[lang]);return;}
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest&&e.target.closest('.lang-switch a');
+    if(a){try{localStorage.setItem(P,a.getAttribute('data-lang')||'');}catch(e){}}
+  });
+})();
+</script>
+<link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/index.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/index.zh-Hans.html">
+<link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/index.en.html">
+<link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/index.ja.html">
+<link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/index.ko.html">
+<link rel="alternate" hreflang="x-default" href="https://abingo888.github.io/portfolio/index.html">
+<style>.lang-switch{display:flex;align-items:center;gap:4px;flex-shrink:0}.lang-switch a{font-size:10px;letter-spacing:.04em;color:#9a9a9a;text-decoration:none;padding:5px 7px;border:1px solid rgba(255,255,255,.14);border-radius:99px;transition:.2s;font-family:system-ui,sans-serif;white-space:nowrap}.lang-switch a:hover,.lang-switch a.active{color:#fff;border-color:rgba(124,255,66,.45);background:rgba(124,255,66,.08)}@media(max-width:760px){.lang-switch a{font-size:9px;padding:4px 5px}}</style>
 </head>
 <body>
 <div class="grain"></div>
@@ -542,6 +574,7 @@ body.video-open{overflow:hidden}
   <div class="links">
     <a href="#holo">全息倉</a><a href="#xolo-ip">筱7</a><a href="#dragon">DRAGON</a><a href="#axi">NEW IP</a><a href="#tj-profile">TJ</a><a href="#iching">易經王</a><a href="#xiaohua">小花老師</a><a href="#contact">CONTACT</a>
   </div>
+<div class="lang-switch" aria-label="Language"><a href="https://abingo888.github.io/portfolio/index.html" data-lang="zh-Hant" class="active">繁</a><a href="https://abingo888.github.io/portfolio/index.zh-Hans.html" data-lang="zh-Hans">简</a><a href="https://abingo888.github.io/portfolio/index.en.html" data-lang="en">EN</a><a href="https://abingo888.github.io/portfolio/index.ja.html" data-lang="ja">日本語</a><a href="https://abingo888.github.io/portfolio/index.ko.html" data-lang="ko">한국어</a></div>
 </nav>
 
 <div class="yearrail">
@@ -2086,52 +2119,7 @@ document.querySelectorAll('.tj-inline-video').forEach(v=>{
 
 </script>
 
-<!-- 簡繁自適應：默認繁體；簡體系統自動加載 OpenCC 轉為簡體並切換字體，繁體用戶零額外下載 -->
-<script>
-(function(){
-  function isSimplifiedLocale(){
-    var langs = navigator.languages || [navigator.language || navigator.userLanguage || 'zh-Hant'];
-    return [].concat(langs).some(function(l){
-      l = (''+l).toLowerCase();
-      if(l.indexOf('hans') !== -1) return true;
-      return /zh[-_](cn|sg)$/.test(l);
-    });
-  }
-  if(!isSimplifiedLocale()) return; // 繁體系統：保持物理繁體，不加載轉換庫
-  var root = document.documentElement;
-  root.classList.remove('lang-zh-hant');
-  root.setAttribute('lang','zh-Hans');
-  root.classList.add('zh-pending'); // 轉換前文字透明，避免繁體先閃現
-  function fallback(){
-    root.classList.add('lang-zh-hant');
-    root.setAttribute('lang','zh-Hant');
-    root.classList.remove('zh-pending');
-  }
-  function run(OpenCC){
-    try{
-      var convert = OpenCC.Converter({from:'twp', to:'cn'});
-      var SKIP = {SCRIPT:1, STYLE:1, NOSCRIPT:1, TEXTAREA:1};
-      var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
-        acceptNode: function(n){
-          if(!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
-          var p = n.parentNode;
-          if(p && SKIP[p.tagName]) return NodeFilter.FILTER_REJECT;
-          return NodeFilter.FILTER_ACCEPT;
-        }
-      });
-      var nodes = [], cur; while((cur = walker.nextNode())) nodes.push(cur);
-      for(var i=0;i<nodes.length;i++){ nodes[i].nodeValue = convert(nodes[i].nodeValue); }
-      if(document.title) document.title = convert(document.title);
-    }catch(e){ fallback(); return; } // 轉換失敗則降級：恢復繁體顯示
-    root.classList.remove('zh-pending');
-  }
-  var s = document.createElement('script');
-  s.src = 'assets/opencc/opencc.full.js';
-  s.onload = function(){ if(window.OpenCC && window.OpenCC.Converter) run(window.OpenCC); else fallback(); };
-  s.onerror = fallback;
-  document.head.appendChild(s);
-})();
-</script>
+
 
 <script>
 /* 全息倉雙格自動輪播：不點擊時左大右小持續播放，懸停暫停 */
