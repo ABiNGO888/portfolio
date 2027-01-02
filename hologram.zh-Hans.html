@@ -486,6 +486,9 @@ body.video-open{overflow:hidden}
 .hcard.portrait{flex-basis:min(34vw,420px)}
 .hcard img,.hcard video{width:100%;height:100%;object-fit:contain;background:#0a0e17}
 .hcard.photo img{object-fit:cover;background:#0a0e17}
+.hcard.video-case video{object-fit:cover;background:#0a0e17}
+.hcard.video-case .label{bottom:auto;top:18px;pointer-events:none}
+.hcard.video-case .shade{background:linear-gradient(to bottom,rgba(2,6,14,.75),transparent 38%)}
 .hcard .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(2,6,14,.8),transparent 42%)}
 .hcard .label{position:absolute;left:22px;right:22px;bottom:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
 .hcard .label b{font-size:16px;color:#fff}
@@ -576,6 +579,13 @@ body.video-open{overflow:hidden}
       <article class="hcard photo wide"><img src="MEDIA/P11/holo_big_case_mecha.jpg" alt="H-BOX 全息舱 · 机甲 IP 合影"><div class="shade"></div><div class="label"><b>机甲 IP 合影</b><span>MECHA IP PHOTO</span></div></article>
       <article class="hcard photo wide"><img src="MEDIA/P11/holo_big_case_hkieg.jpg" alt="H-BOX 全息舱 · 香港国际文化创意博览会"><div class="shade"></div><div class="label"><b>香港国际文化创意博览会</b><span>ART HONG KONG EXPO</span></div></article>
       <article class="hcard photo portrait"><img src="MEDIA/P11/holo_big_case_balancing.jpg" alt="H-BOX 全息舱 · the balancing 时尚展示"><div class="shade"></div><div class="label"><b>the balancing 时尚全息展示</b><span>THE BALANCING</span></div></article>
+    </div>
+  </div>
+  <div class="hg-block"><div class="hg-block-title"><b>视频案例</b><span>VIDEO CASES / H-BOX</span></div>
+    <div class="hgallery">
+      <article class="hcard photo wide video-case"><video src="MEDIA/P11/holo_big_video_mcdonalds.mp4" controls muted loop playsinline preload="metadata"></video><div class="shade"></div><div class="label"><b>单舱 · 麦当劳</b><span>SINGLE / MCDONALD'S</span></div></article>
+      <article class="hcard photo wide video-case"><video src="MEDIA/P11/holo_big_video_feishu.mp4" controls muted loop playsinline preload="metadata"></video><div class="shade"></div><div class="label"><b>双拼 · 飞书</b><span>2-PANEL / FEISHU</span></div></article>
+      <article class="hcard photo wide video-case"><video src="MEDIA/P11/holo_big_video_metro.mp4" controls muted loop playsinline preload="metadata"></video><div class="shade"></div><div class="label"><b>四拼 · 深圳地铁</b><span>4-PANEL / SHENZHEN METRO</span></div></article>
     </div>
   </div>
   <div class="hg-block"><div class="hg-block-title"><b>B 端标杆案例</b><span>SELECTED PROJECTS / P01</span></div>
@@ -702,6 +712,7 @@ document.querySelectorAll('.hgallery').forEach(g=>{
     }
   },{passive:false});
   g.addEventListener('pointerdown',e=>{
+    if(e.target.closest('video'))return;
     if(e.pointerType==='mouse' && e.button!==0)return;
     dragging=true; startX=e.clientX; startLeft=g.scrollLeft;
     g.setPointerCapture(e.pointerId);
