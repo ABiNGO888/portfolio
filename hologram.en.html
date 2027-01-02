@@ -453,6 +453,7 @@ body.video-open{overflow:hidden}
 }
 
 /* 白底/淺底產品圖：卡片同為白底，object-fit:contain 完整顯示不露深色邊 */
+.hgallery{position:relative}
 .hcard.light{background:#fff;border-color:rgba(255,255,255,.22)}
 .hcard.light img,.hcard.light video{background:#fff}
 .holo-slide.light-slide{object-fit:contain;background:#fff}
@@ -679,7 +680,9 @@ document.querySelectorAll('.hgallery').forEach(g=>{
   }
   function goTo(index){
     current=Math.max(0,Math.min(items.length-1,index));
-    items[current].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});
+    const el=items[current];
+    const left=el.offsetLeft-(g.clientWidth-el.offsetWidth)/2;
+    g.scrollTo({left:Math.max(0,Math.min(g.scrollWidth-g.clientWidth,left)),behavior:'smooth'});
   }
   g.addEventListener('devreorder',()=>{items=[...g.children].filter(el=>el.tagName==='ARTICLE');nearestIndex();});
   g.addEventListener('wheel',e=>{
