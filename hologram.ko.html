@@ -461,14 +461,14 @@ body.video-open{overflow:hidden}
 </style>
 <style>
 /* ===== 全息倉次頁 ===== */
-.hg-top{position:fixed;z-index:95;top:0;left:0;right:0;height:64px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 3.4vw;background:rgba(5,7,12,.86);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.1)}
+.hg-top{position:fixed;z-index:95;top:70px;left:0;right:0;height:64px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 3.4vw;background:rgba(5,7,12,.86);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.1)}
 .hg-top a{font-size:12px;letter-spacing:.08em;color:#b8c6dc}.hg-top a:hover{color:#fff}
 .hg-brand{font-size:14px;font-weight:850;letter-spacing:.1em;color:#fff}
 .hg-tabs{display:flex;gap:8px}
 .hg-tab{padding:9px 20px;border-radius:99px;border:1px solid rgba(255,255,255,.16);font-size:13px;font-weight:700;color:#a8b6cc;cursor:pointer;background:transparent;transition:.2s}
 .hg-tab:hover{color:#fff;border-color:rgba(143,196,255,.5)}
 .hg-tab.active{background:#8fc4ff;color:#06101f;border-color:#8fc4ff}
-.hg-panel{display:none;padding:96px 0 40px;min-height:100svh}
+.hg-panel{display:none;padding:150px 0 40px;min-height:100svh}
 .hg-panel.active{display:block}
 .hg-hero{padding:0 5vw 26px;max-width:1240px}
 .hg-hero .kicker{color:#8fc4ff}
@@ -509,7 +509,8 @@ body.video-open{overflow:hidden}
 @media(max-width:760px){
  .hg-top{height:58px;padding:0 16px}.hg-brand small{display:none}
  .hg-tab{padding:8px 13px;font-size:12px}
- .hg-panel{padding:84px 0 28px}
+ .hg-top{top:60px}.hg-panel{padding-top:135px}.links{gap:12px;margin-right:12px}
+ .hg-panel{padding:135px 0 28px}
  .hg-hero{padding:0 22px 20px}
  .hg-block-title{padding:0 22px 12px}
  .hgallery{padding:14px 22px 20px;gap:12px}
@@ -524,7 +525,7 @@ body.video-open{overflow:hidden}
 <link rel="alternate" hreflang="ja" href="hologram.ja.html">
 <link rel="alternate" hreflang="ko" href="hologram.ko.html">
 <link rel="alternate" hreflang="x-default" href="hologram.html">
-<style>.lang-switch{display:flex;align-items:center;gap:4px;flex-shrink:0}.lang-switch a{font-size:10px;letter-spacing:.04em;color:#9a9a9a;text-decoration:none;padding:5px 7px;border:1px solid rgba(255,255,255,.14);border-radius:99px;transition:.2s;font-family:system-ui,sans-serif;white-space:nowrap}.lang-switch a:hover,.lang-switch a.active{color:#fff;border-color:rgba(124,255,66,.45);background:rgba(124,255,66,.08)}@media(max-width:760px){.lang-switch a{font-size:9px;padding:4px 5px}}.lang-switch{position:fixed;right:14px;top:14px;z-index:950;background:rgba(5,5,5,.72);backdrop-filter:blur(10px);padding:4px;border-radius:99px;border:1px solid rgba(255,255,255,.1)}</style>
+<style>.lang-switch{display:flex;align-items:center;gap:4px;flex-shrink:0}.lang-switch a{font-size:10px;letter-spacing:.04em;color:#9a9a9a;text-decoration:none;padding:5px 7px;border:1px solid rgba(255,255,255,.14);border-radius:99px;transition:.2s;font-family:system-ui,sans-serif;white-space:nowrap}.lang-switch a:hover,.lang-switch a.active{color:#fff;border-color:rgba(124,255,66,.45);background:rgba(124,255,66,.08)}@media(max-width:760px){.lang-switch a{font-size:9px;padding:4px 5px}}</style>
 <script>
 (function(){
   var P='abingo_lang', V='abingo_lang_v2';
@@ -554,8 +555,14 @@ body.video-open{overflow:hidden}
 </script>
 </head>
 <body>
-<div class="lang-switch" aria-label="Language"><a href="hologram.html" data-lang="zh-Hant">繁</a><a href="hologram.zh-Hans.html" data-lang="zh-Hans">简</a><a href="hologram.en.html" data-lang="en">EN</a><a href="hologram.ja.html" data-lang="ja">日本語</a><a href="hologram.ko.html" data-lang="ko" class="active">한국어</a></div>
 <div class="grain" aria-hidden="true"></div>
+<nav class="topnav" id="topnav">
+  <a class="brand" href="index.ko.html">ABiNGO <small>王盛業</small></a>
+  <div class="links">
+    <a href="index.ko.html#holo">홀로그램 아카이브</a><a href="index.ko.html#xolo-ip">筱7</a><a href="index.ko.html#dragon">DRAGON</a><a href="index.ko.html#axi">超級舌阿蜥</a><a href="index.ko.html#tj-profile">TJ</a><a href="index.ko.html#iching">易經王</a><a href="index.ko.html#xiaohua">小花老師</a><a href="index.ko.html#contact">CONTACT</a>
+  </div>
+<div class="lang-switch" aria-label="Language"><a href="hologram.html" data-lang="zh-Hant">繁</a><a href="hologram.zh-Hans.html" data-lang="zh-Hans">简</a><a href="hologram.en.html" data-lang="en">EN</a><a href="hologram.ja.html" data-lang="ja">日本語</a><a href="hologram.ko.html" data-lang="ko" class="active">한국어</a></div>
+</nav>
 <nav class="hg-top">
   <div class="hg-brand">ABiNGO <small>王盛業 · 홀로그램 기내 케이스 다음 페이지</small></div>
   <div class="hg-tabs">
@@ -570,7 +577,7 @@ body.video-open{overflow:hidden}
     <div class="kicker">H-BOX — 대형 홀로그램 캡슐/B면 케이스</div>
     <h2>H-BOX.</h2>
     <div class="value">2009년부터 시작된 홀로그램 경험, 현재 18년차, 100개 이상의 상업적 구현 사례. 싱글 캐빈, 더블 캐빈, 4개 캐빈, 6개 캐빈까지 콘텐츠와 캐릭터가 현장에서 볼 수 있는 공간 체험으로 변신합니다.</div>
-    <div class="desc">대규모 이벤트, 철도 운송, 브랜드 론칭, 가상 엔터테인먼트 및 IP 사진 촬영을 다룹니다. 대표적인 프로젝트로는 동계 올림픽 Six Splicing Team, Shenzhen Subway Four Splicing Advertising, 麥當勞 Magic-Box, 飛書 Digital People, AUDI × 肖戰, Dyson × AYAYI 및 Michael Jackson 홀로그램 콘서트 등이 있습니다. 협력 클라이언트에는 Solo Me(小泉一唱 Yisheng)도 포함됩니다.</div>
+    <div class="desc">대규모 이벤트, 철도 운송, 브랜드 론칭, 가상 엔터테인먼트 및 IP 사진 촬영을 다룹니다. 대표적인 프로젝트로는 동계 올림픽 Six Splicing Team, Shenzhen Subway Four Splicing Advertising, 麥當勞 Magic-Box, 飛書 Digital People, AUDI × 肖戰, Dyson × AYAYI 및 Michael Jackson 홀로그램 콘서트 등이 있습니다.</div>
   </div>
   <div class="hg-block"><div class="hg-block-title"><b>제품형태</b><span>CABIN LINEUP / P11</span></div>
     <div class="hgallery">
@@ -599,7 +606,6 @@ body.video-open{overflow:hidden}
       <div class="hg-client"><div><b>Dyson × AYAYI</b><small>IP PHOTO EXPERIENCE</small></div><span>IP BOOTH</span></div>
       <div class="hg-client"><div><b>The Sandbox</b><small>SHANGHAI PUDONG</small></div><span>HOLOGRAM</span></div>
       <div class="hg-client"><div><b>나루토</b><small>NARUTO × XOLOme</small></div><span>IP DEVICE</span></div>
-      <div class="hg-client feature"><div><b>Solo Me</b><small>고이즈미 이상상 · 홀로그램 아카이브 협력 고객</small></div><span>CLIENT</span></div>
       <div class="hg-client"><div><b>코카콜라/장안 경비대/돼지 인간</b><small>BRAND × IP</small></div><span>COLLAB</span></div>
     </div>
   </div>
@@ -659,6 +665,7 @@ body.video-open{overflow:hidden}
   const small=document.getElementById('hgSmallProd');
   if(small){const v=[...small.children].find(c=>c.querySelector('video'));if(v)small.prepend(v);}
 
+  addEventListener('scroll',()=>document.getElementById('topnav')?.classList.toggle('scrolled',scrollY>30),{passive:true});
   const tabs=[...document.querySelectorAll('.hg-tab')];
   function show(tab){
     tabs.forEach(t=>t.classList.toggle('active',t.dataset.tab===tab));
