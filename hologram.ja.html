@@ -461,14 +461,11 @@ body.video-open{overflow:hidden}
 </style>
 <style>
 /* ===== 全息倉次頁 ===== */
-.hg-top{position:fixed;z-index:95;top:70px;left:0;right:0;height:64px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 3.4vw;background:rgba(5,7,12,.86);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.1)}
-.hg-top a{font-size:12px;letter-spacing:.08em;color:#b8c6dc}.hg-top a:hover{color:#fff}
-.hg-brand{font-size:14px;font-weight:850;letter-spacing:.1em;color:#fff}
-.hg-tabs{display:flex;gap:8px}
+.hg-tabs{position:absolute;left:50%;transform:translateX(-50%);display:flex;gap:8px}
 .hg-tab{padding:9px 20px;border-radius:99px;border:1px solid rgba(255,255,255,.16);font-size:13px;font-weight:700;color:#a8b6cc;cursor:pointer;background:transparent;transition:.2s}
 .hg-tab:hover{color:#fff;border-color:rgba(143,196,255,.5)}
 .hg-tab.active{background:#8fc4ff;color:#06101f;border-color:#8fc4ff}
-.hg-panel{display:none;padding:150px 0 40px;min-height:100svh}
+.hg-panel{display:none;padding:84px 0 40px;min-height:100svh}
 .hg-panel.active{display:block}
 .hg-hero{padding:0 5vw 26px;max-width:1240px}
 .hg-hero .kicker{color:#8fc4ff}
@@ -507,10 +504,10 @@ body.video-open{overflow:hidden}
 #small .hg-hero .kicker{color:#ffd28a}
 #small .hg-tab.active{background:#ffd28a;color:#1a1206;border-color:#ffd28a}
 @media(max-width:760px){
- .hg-top{height:58px;padding:0 16px}.hg-brand small{display:none}
- .hg-tab{padding:8px 13px;font-size:12px}
- .hg-top{top:60px}.hg-panel{padding-top:135px}.links{gap:12px;margin-right:12px}
- .hg-panel{padding:135px 0 28px}
+ .topnav{height:96px;padding:8px 16px;flex-wrap:wrap;align-content:center;gap:6px}
+ .hg-tabs{position:static;transform:none;order:3;flex-basis:100%;justify-content:center}
+ .hg-tab{padding:7px 11px;font-size:11px}
+ .hg-panel{padding:112px 0 28px}
  .hg-hero{padding:0 22px 20px}
  .hg-block-title{padding:0 22px 12px}
  .hgallery{padding:14px 22px 20px;gap:12px}
@@ -558,18 +555,11 @@ body.video-open{overflow:hidden}
 <div class="grain" aria-hidden="true"></div>
 <nav class="topnav" id="topnav">
   <a class="brand" href="index.ja.html">ABiNGO <small>王盛業</small></a>
-  <div class="links">
-    <a href="index.ja.html#holo">ホログラフィック倉庫</a><a href="index.ja.html#xolo-ip">筱7</a><a href="index.ja.html#dragon">DRAGON</a><a href="index.ja.html#axi">超級舌阿蜥</a><a href="index.ja.html#tj-profile">TJ</a><a href="index.ja.html#iching">易經王</a><a href="index.ja.html#xiaohua">小花老師</a><a href="index.ja.html#contact">CONTACT</a>
+  <div class="hg-tabs">
+    <button class="hg-tab active" data-tab="big" type="button">H-BOX 大型ホログラム</button>
+    <button class="hg-tab" data-tab="small" type="button">XOLOme 小型ホログラム</button>
   </div>
 <div class="lang-switch" aria-label="Language"><a href="hologram.html" data-lang="zh-Hant">繁</a><a href="hologram.zh-Hans.html" data-lang="zh-Hans">简</a><a href="hologram.en.html" data-lang="en">EN</a><a href="hologram.ja.html" data-lang="ja" class="active">日本語</a><a href="hologram.ko.html" data-lang="ko">한국어</a></div>
-</nav>
-<nav class="hg-top">
-  <div class="hg-brand">ABiNGO <small>王盛業・ホログラムキャビンケース 次のページ</small></div>
-  <div class="hg-tabs">
-    <button class="hg-tab active" data-tab="big" type="button">H-BOX大型ホログラフィックキャビン</button>
-    <button class="hg-tab" data-tab="small" type="button">XOLOme 小型ホログラムキャビン</button>
-  </div>
-  <a href="index.html#holo">← ホームページへ戻る</a>
 </nav>
 
 <section class="hg-panel active" id="big">
