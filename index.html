@@ -9,7 +9,7 @@
 <title>王盛業 / ABiNGO：原創 IP、全息艙、超級舌阿蜥 | 作品集</title>
 <meta name="description" content="王盛業 / ABiNGO：原創 IP、全息艙、超級舌阿蜥。個人品牌作品集，涵蓋龍寶 / 龍寶星球、虛擬歌手林彤婕、開心宇宙、筱7、Garage Militia 與音樂 IP。">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="canonical" href="https://abingo888.github.io/portfolio/">
+<link rel="canonical" href="">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:site_name" content="王盛業 / ABiNGO">
@@ -513,7 +513,7 @@ body.video-open{overflow:hidden}
 </style>
 <script>
 (function(){
-  var P='abingo_lang';
+  var P='abingo_lang', V='abingo_lang_v2';
   var MAP={'zh-Hans':'index.zh-Hans.html','en':'index.en.html','ja':'index.ja.html','ko':'index.ko.html'};
   function detect(){
     var langs=[].concat(navigator.languages||[navigator.language||'']);
@@ -527,21 +527,23 @@ body.video-open{overflow:hidden}
     }
     return 'zh-Hant';
   }
-  var pref='';try{pref=localStorage.getItem(P)||'';}catch(e){}
-  var lang=pref||detect();
-  if(MAP[lang] && !/\.(en|ja|ko|zh-Hans)\.html$/.test(location.pathname)){location.replace(MAP[lang]);return;}
+  var manual=false;try{manual=localStorage.getItem(V)==='1';}catch(e){}
+  var target=MAP[detect()];
+  if(!manual && target && !/\.(zh-Hans|en|ja|ko)\.html$/.test(location.pathname)){
+    location.replace(target);return;
+  }
   document.addEventListener('click',function(e){
     var a=e.target&&e.target.closest&&e.target.closest('.lang-switch a');
-    if(a){try{localStorage.setItem(P,a.getAttribute('data-lang')||'');}catch(e){}}
-  });
+    if(a){try{localStorage.setItem(P,a.getAttribute('data-lang')||'');localStorage.setItem(V,'1');}catch(e){}}
+  },true);
 })();
 </script>
-<link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/index.html">
-<link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/index.zh-Hans.html">
-<link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/index.en.html">
-<link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/index.ja.html">
-<link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/index.ko.html">
-<link rel="alternate" hreflang="x-default" href="https://abingo888.github.io/portfolio/index.html">
+<link rel="alternate" hreflang="zh-Hant" href="index.html">
+<link rel="alternate" hreflang="zh-Hans" href="index.zh-Hans.html">
+<link rel="alternate" hreflang="en" href="index.en.html">
+<link rel="alternate" hreflang="ja" href="index.ja.html">
+<link rel="alternate" hreflang="ko" href="index.ko.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
 <style>.lang-switch{display:flex;align-items:center;gap:4px;flex-shrink:0}.lang-switch a{font-size:10px;letter-spacing:.04em;color:#9a9a9a;text-decoration:none;padding:5px 7px;border:1px solid rgba(255,255,255,.14);border-radius:99px;transition:.2s;font-family:system-ui,sans-serif;white-space:nowrap}.lang-switch a:hover,.lang-switch a.active{color:#fff;border-color:rgba(124,255,66,.45);background:rgba(124,255,66,.08)}@media(max-width:760px){.lang-switch a{font-size:9px;padding:4px 5px}}</style>
 <style>
 .ip-dock{position:fixed;left:16px;bottom:36px;z-index:80;display:grid;grid-template-columns:repeat(3,auto);gap:5px;padding:7px;border:1px solid rgba(255,255,255,.10);border-radius:14px;background:rgba(5,5,5,.74);backdrop-filter:blur(12px);box-shadow:0 12px 40px rgba(0,0,0,.45)}
@@ -599,7 +601,7 @@ body.video-open{overflow:hidden}
   <div class="links">
     <a href="#holo">全息倉</a><a href="#xolo-ip">筱7</a><a href="#dragon">DRAGON</a><a href="#axi">超級舌阿蜥</a><a href="#tj-profile">TJ</a><a href="#iching">易經王</a><a href="#xiaohua">小花老師</a><a href="#contact">CONTACT</a>
   </div>
-<div class="lang-switch" aria-label="Language"><a href="https://abingo888.github.io/portfolio/index.html" data-lang="zh-Hant" class="active">繁</a><a href="https://abingo888.github.io/portfolio/index.zh-Hans.html" data-lang="zh-Hans">简</a><a href="https://abingo888.github.io/portfolio/index.en.html" data-lang="en">EN</a><a href="https://abingo888.github.io/portfolio/index.ja.html" data-lang="ja">日本語</a><a href="https://abingo888.github.io/portfolio/index.ko.html" data-lang="ko">한국어</a></div>
+<div class="lang-switch" aria-label="Language"><a href="index.html" data-lang="zh-Hant" class="active">繁</a><a href="index.zh-Hans.html" data-lang="zh-Hans">简</a><a href="index.en.html" data-lang="en">EN</a><a href="index.ja.html" data-lang="ja">日本語</a><a href="index.ko.html" data-lang="ko">한국어</a></div>
 </nav>
 
 <div class="yearrail">
