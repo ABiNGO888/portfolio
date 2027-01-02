@@ -2086,25 +2086,30 @@ document.querySelectorAll('.tj-inline-video').forEach(v=>{
 
 </script>
 
-<!-- 簡繁自適應：按系統語言（簡體/繁體）自動切換字體並轉換整站文字；簡體用戶不加載轉換庫 -->
+<!-- 簡繁自適應：默認繁體；簡體系統自動加載 OpenCC 轉為簡體並切換字體，繁體用戶零額外下載 -->
 <script>
 (function(){
-  function isTraditionalLocale(){
-    var langs = navigator.languages || [navigator.language || navigator.userLanguage || 'zh-CN'];
+  function isSimplifiedLocale(){
+    var langs = navigator.languages || [navigator.language || navigator.userLanguage || 'zh-Hant'];
     return [].concat(langs).some(function(l){
       l = (''+l).toLowerCase();
-      if(l.indexOf('hant') !== -1) return true;
-      return /zh[-_](tw|hk|mo)$/.test(l);
+      if(l.indexOf('hans') !== -1) return true;
+      return /zh[-_](cn|sg)$/.test(l);
     });
   }
-  return; // 外網版已物理轉為繁體並標記 lang-zh-hant，無需再執行運行時簡轉繁
+  if(!isSimplifiedLocale()) return; // 繁體系統：保持物理繁體，不加載轉換庫
   var root = document.documentElement;
-  root.classList.add('lang-zh-hant');
-  root.setAttribute('lang','zh-Hant');
-  root.classList.add('zh-pending'); // 轉換前文字透明，避免簡體先閃現
+  root.classList.remove('lang-zh-hant');
+  root.setAttribute('lang','zh-Hans');
+  root.classList.add('zh-pending'); // 轉換前文字透明，避免繁體先閃現
+  function fallback(){
+    root.classList.add('lang-zh-hant');
+    root.setAttribute('lang','zh-Hant');
+    root.classList.remove('zh-pending');
+  }
   function run(OpenCC){
     try{
-      var convert = OpenCC.Converter({from:'cn', to:'twp'});
+      var convert = OpenCC.Converter({from:'twp', to:'cn'});
       var SKIP = {SCRIPT:1, STYLE:1, NOSCRIPT:1, TEXTAREA:1};
       var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
         acceptNode: function(n){
@@ -2117,13 +2122,13 @@ document.querySelectorAll('.tj-inline-video').forEach(v=>{
       var nodes = [], cur; while((cur = walker.nextNode())) nodes.push(cur);
       for(var i=0;i<nodes.length;i++){ nodes[i].nodeValue = convert(nodes[i].nodeValue); }
       if(document.title) document.title = convert(document.title);
-    }catch(e){ /* 轉換失敗則降級：保持簡體文字 */ }
+    }catch(e){ fallback(); return; } // 轉換失敗則降級：恢復繁體顯示
     root.classList.remove('zh-pending');
   }
   var s = document.createElement('script');
   s.src = 'assets/opencc/opencc.full.js';
-  s.onload = function(){ if(window.OpenCC && window.OpenCC.Converter) run(window.OpenCC); else root.classList.remove('zh-pending'); };
-  s.onerror = function(){ root.classList.remove('zh-pending'); };
+  s.onload = function(){ if(window.OpenCC && window.OpenCC.Converter) run(window.OpenCC); else fallback(); };
+  s.onerror = fallback;
   document.head.appendChild(s);
 })();
 </script>
