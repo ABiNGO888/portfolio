@@ -9,7 +9,7 @@
 <title>王盛業 / ABiNGO: オリジナルIP, ホログラムキャビン, 超級舌阿蜥 | ポートフォリオ</title>
 <meta name="description" content="王盛業/ABiNGO: オリジナル IP、ホログラムキャビン、超級舌阿蜥。 龍寶 / 龍寶星球、バーチャル シンガー 林彤婕、開心宇宙、筱7、Garage Militia、音楽 IP をカバーする個人ブランド ポートフォリオ。">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="canonical" href="https://abingo888.github.io/portfolio/index.ja.html">
+<link rel="canonical" href="index.ja.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="王盛業 / ABiNGO">
@@ -560,12 +560,12 @@ body.video-open{overflow:hidden}
  .holo-cell-meta small{font-size:12px}
 }
 </style>
-<link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/index.html">
-<link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/index.zh-Hans.html">
-<link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/index.en.html">
-<link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/index.ja.html">
-<link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/index.ko.html">
-<link rel="alternate" hreflang="x-default" href="https://abingo888.github.io/portfolio/index.html">
+<link rel="alternate" hreflang="zh-Hant" href="index.html">
+<link rel="alternate" hreflang="zh-Hans" href="index.zh-Hans.html">
+<link rel="alternate" hreflang="en" href="index.en.html">
+<link rel="alternate" hreflang="ja" href="index.ja.html">
+<link rel="alternate" hreflang="ko" href="index.ko.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
 <style>.lang-switch{display:flex;align-items:center;gap:4px;flex-shrink:0}.lang-switch a{font-size:10px;letter-spacing:.04em;color:#9a9a9a;text-decoration:none;padding:5px 7px;border:1px solid rgba(255,255,255,.14);border-radius:99px;transition:.2s;font-family:system-ui,sans-serif;white-space:nowrap}.lang-switch a:hover,.lang-switch a.active{color:#fff;border-color:rgba(124,255,66,.45);background:rgba(124,255,66,.08)}@media(max-width:760px){.lang-switch a{font-size:9px;padding:4px 5px}}</style>
 <style>
 .ip-dock{position:fixed;left:16px;bottom:36px;z-index:80;display:grid;grid-template-columns:repeat(3,auto);gap:5px;padding:7px;border:1px solid rgba(255,255,255,.10);border-radius:14px;background:rgba(5,5,5,.74);backdrop-filter:blur(12px);box-shadow:0 12px 40px rgba(0,0,0,.45)}
@@ -582,15 +582,42 @@ body.video-open{overflow:hidden}
 .ip-dock .ip-xiaohua{object-fit:contain;object-position:50% 50%}
 @media(max-width:760px){.ip-dock{left:8px;bottom:8px;grid-template-columns:repeat(2,auto);gap:3px;padding:5px;border-radius:11px}.ip-dock a{gap:6px;padding:3px 8px 3px 3px;font-size:9px}.ip-dock .thumb{width:24px;height:24px;flex-basis:24px;border-radius:6px}.ip-dock .thumb-tall{width:18px;flex-basis:18px}.lang-switch{position:fixed;right:8px;top:14px;z-index:950;background:rgba(5,5,5,.72);backdrop-filter:blur(10px);padding:3px;border-radius:99px}.lang-switch a{font-size:8px;padding:3px 4px}}
 </style>
+<script>
+(function(){
+  var P='abingo_lang', V='abingo_lang_v2';
+  var MAP={'zh-Hans':'index.zh-Hans.html','en':'index.en.html','ja':'index.ja.html','ko':'index.ko.html'};
+  function detect(){
+    var langs=[].concat(navigator.languages||[navigator.language||'']);
+    for(var i=0;i<langs.length;i++){
+      var l=(''+langs[i]).toLowerCase();
+      if(l.indexOf('hant')!==-1||/zh[-_](tw|hk|mo)$/.test(l)) return 'zh-Hant';
+      if(l.indexOf('hans')!==-1||/^zh[-_](cn|sg)$/.test(l)||l==='zh') return 'zh-Hans';
+      if(/^en/.test(l)) return 'en';
+      if(/^ja/.test(l)) return 'ja';
+      if(/^ko/.test(l)) return 'ko';
+    }
+    return 'zh-Hant';
+  }
+  var manual=false;try{manual=localStorage.getItem(V)==='1';}catch(e){}
+  var target=MAP[detect()];
+  if(!manual && target && !/\.(zh-Hans|en|ja|ko)\.html$/.test(location.pathname)){
+    location.replace(target);return;
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest&&e.target.closest('.lang-switch a');
+    if(a){try{localStorage.setItem(P,a.getAttribute('data-lang')||'');localStorage.setItem(V,'1');}catch(e){}}
+  },true);
+})();
+</script>
 </head>
 <body>
 <nav class="ip-dock" aria-label="IP 快捷入口">
   <a href="#holo"><span class="thumb"><img class="ip-holo" src="MEDIA/P11/holo_small_poster.jpg" alt="全息艙 · 筱7" loading="lazy"></span><span>全息艙</span></a>
-  <a href="#dragon"><span class="thumb"><img class="ip-dragon" src="MEDIA/P06/dragon_squishy_sample.jpg" alt="龍寶" loading="lazy"></span><span>龍寶</span></a>
+  <a href="#dragon"><span class="thumb"><img class="ip-dragon" src="MEDIA/P06/dragon_squishy_sample.jpg" alt="龍寶星球主視覺派對羣像" loading="lazy"></span><span>龍寶</span></a>
   <a href="#axi"><span class="thumb"><img class="ip-axi" src="MEDIA/P07/superaxi_game_start.jpg" alt="超級舌阿蜥" loading="lazy"></span><span>超級舌阿蜥</span></a>
-  <a href="#tj-profile"><span class="thumb"><img class="ip-tj" src="MEDIA/P10/tj_01.jpg" alt="TJ林彤婕" loading="lazy"></span><span>TJ林彤婕</span></a>
-  <a href="#iching"><span class="thumb"><img class="ip-iching" src="MEDIA/P12/iching_v3_01.jpg" alt="易經王" loading="lazy"></span><span>易經王</span></a>
-  <a href="#xiaohua"><span class="thumb thumb-tall"><img class="ip-xiaohua" src="MEDIA/P13/xiaohua_cover.jpg" alt="小花老師" loading="lazy"></span><span>小花老師</span></a>
+  <a href="#tj-profile"><span class="thumb"><img class="ip-tj" src="MEDIA/P10/tj_01.jpg" alt="TJ 林彤婕 貝斯造型" loading="lazy"></span><span>TJ林彤婕</span></a>
+  <a href="#iching"><span class="thumb"><img class="ip-iching" src="MEDIA/P12/iching_v3_01.jpg" alt="易經王首頁：六十四卦與每日運勢" loading="lazy"></span><span>易經王</span></a>
+  <a href="#xiaohua"><span class="thumb thumb-tall"><img class="ip-xiaohua" src="MEDIA/P13/xiaohua_cover.jpg" alt="小花老師今日小籤封面：戴眼鏡的三花貓與銅錢" loading="lazy"></span><span>小花老師</span></a>
 </nav>
 
 <div class="grain"></div>
@@ -623,7 +650,7 @@ body.video-open{overflow:hidden}
   <div class="links">
     <a href="#holo">ホログラフィック倉庫</a><a href="#xolo-ip">シャオ7</a><a href="#dragon">DRAGON</a><a href="#axi">超級舌阿蜥</a><a href="#tj-profile">TJ</a><a href="#iching">易經王</a><a href="#xiaohua">小花老師</a><a href="#contact">CONTACT</a>
   </div>
-<div class="lang-switch" aria-label="Language"><a href="https://abingo888.github.io/portfolio/index.html" data-lang="zh-Hant">繁</a><a href="https://abingo888.github.io/portfolio/index.zh-Hans.html" data-lang="zh-Hans">简</a><a href="https://abingo888.github.io/portfolio/index.en.html" data-lang="en">EN</a><a href="https://abingo888.github.io/portfolio/index.ja.html" data-lang="ja" class="active">日本語</a><a href="https://abingo888.github.io/portfolio/index.ko.html" data-lang="ko">한국어</a></div>
+<div class="lang-switch" aria-label="Language"><a href="index.html" data-lang="zh-Hant">繁</a><a href="index.zh-Hans.html" data-lang="zh-Hans">简</a><a href="index.en.html" data-lang="en">EN</a><a href="index.ja.html" data-lang="ja" class="active">日本語</a><a href="index.ko.html" data-lang="ko">한국어</a></div>
 </nav>
 
 <div class="yearrail">
@@ -692,19 +719,19 @@ body.video-open{overflow:hidden}
     <div class="pills"><span class="pill live">CHARACTER IP</span><span class="pill">SKETCH</span><span class="pill">3D DESIGN</span><span class="pill">PICTURE BOOK</span></div>
   </div>
   <div class="media"><div class="gallery">
-    <article><img src="MEDIA/P05/xolo_7vii_3d.jpg" alt="筱7 3Dキャラクターが完成しました"><div class="shade"></div><div class="label"><b>筱7/7vii</b><span>3D CHARACTER FINAL</span></div></article>
-    <article><img src="MEDIA/P05/xolo_7vii_character_sheet.jpeg" alt="筱7 XOLO Starbud キャラクターデザイン原案"><div class="shade"></div><div class="label"><b>Character Sheet</b><span>XOLO · STARBUD / DESIGN</span></div></article>
-    <article><img src="MEDIA/P05/xolo_7vii_sketch.jpg" alt="筱7キャラクターデザイン原稿"><div class="shade"></div><div class="label"><b>Design Sketch</b><span>CHARACTER DEVELOPMENT</span></div></article>
-    <article><img src="MEDIA/P05/xolo_7vii_book_01.jpg" alt="シャオ7絵本 こんにちは、シャオ7です。"><div class="shade"></div><div class="label"><b>こんにちは、筱7です</b><span>PROPOSAL B / PAGE 01</span></div></article>
-    <article><img src="MEDIA/P05/xolo_7vii_book_02.jpg" alt="筱7 絵本 ようこそ私たちの物語へ"><div class="shade"></div><div class="label"><b>Welcome to Our Story</b><span>PROPOSAL B / PAGE 02</span></div></article>
-    <article><img src="MEDIA/P05/xolo_7vii_book_03.jpg" alt="筱7 絵本 聞いてあげる"><div class="shade"></div><div class="label"><b>I Will Listen</b><span>PROPOSAL B / PAGE 03</span></div></article>
-    <article><img src="MEDIA/P05/xolo_7vii_book_04.jpg" alt="筱7 絵本 I Remember You"><div class="shade"></div><div class="label"><b>I Remember You</b><span>PROPOSAL B / PAGE 04</span></div></article>
-    <article><img src="MEDIA/P05/xolo_7vii_book_05.jpg" alt="筱7 絵本 いろんなところに行けるよ"><div class="shade"></div><div class="label"><b>We Can Go Many Places</b><span>PROPOSAL B / PAGE 05</span></div></article>
-    <article><img src="MEDIA/P05/xolo_7vii_book_06.jpg" alt="筱7 絵本 私たちは一緒に成長します"><div class="shade"></div><div class="label"><b>We Grow Together</b><span>PROPOSAL B / PAGE 06</span></div></article>
-    <article><img src="MEDIA/P05/xolo_7vii_book_08.jpg" alt="筱7 絵本 Silence Can Stay"><div class="shade"></div><div class="label"><b>Silence Can Stay</b><span>PROPOSAL B / PAGE 08</span></div></article>
-    <article><img src="MEDIA/P05/xolo_7vii_book_09.jpg" alt="筱7 絵本 あなたと一緒に世界を見よう"><div class="shade"></div><div class="label"><b>See the World With You</b><span>PROPOSAL B / PAGE 09</span></div></article>
-    <article><img src="MEDIA/P05/xolo_7vii_book_10.jpg" alt="筱7 日常の絵本"><div class="shade"></div><div class="label"><b>In Everyday Moments</b><span>PROPOSAL B / PAGE 10</span></div></article>
-    <article><img src="MEDIA/P05/xolo_7vii_book_11.jpg" alt="筱7 絵本 出会ってくれてありがとう"><div class="shade"></div><div class="label"><b>Thank You for Meeting Me</b><span>PROPOSAL B / PAGE 11</span></div></article>
+    <article><img src="MEDIA/P05/xolo_7vii_3d.jpg" alt="筱7 3D角色定稿"><div class="shade"></div><div class="label"><b>筱7/7vii</b><span>3D CHARACTER FINAL</span></div></article>
+    <article><img src="MEDIA/P05/xolo_7vii_character_sheet.jpeg" alt="筱7 XOLO Starbud 人物設定稿"><div class="shade"></div><div class="label"><b>Character Sheet</b><span>XOLO · STARBUD / DESIGN</span></div></article>
+    <article><img src="MEDIA/P05/xolo_7vii_sketch.jpg" alt="筱7人物設計手稿"><div class="shade"></div><div class="label"><b>Design Sketch</b><span>CHARACTER DEVELOPMENT</span></div></article>
+    <article><img src="MEDIA/P05/xolo_7vii_book_01.jpg" alt="筱7繪本 Hello, I’m 筱7"><div class="shade"></div><div class="label"><b>こんにちは、筱7です</b><span>PROPOSAL B / PAGE 01</span></div></article>
+    <article><img src="MEDIA/P05/xolo_7vii_book_02.jpg" alt="筱7繪本 Welcome to Our Story"><div class="shade"></div><div class="label"><b>Welcome to Our Story</b><span>PROPOSAL B / PAGE 02</span></div></article>
+    <article><img src="MEDIA/P05/xolo_7vii_book_03.jpg" alt="筱7繪本 I Will Listen"><div class="shade"></div><div class="label"><b>I Will Listen</b><span>PROPOSAL B / PAGE 03</span></div></article>
+    <article><img src="MEDIA/P05/xolo_7vii_book_04.jpg" alt="筱7繪本 I Remember You"><div class="shade"></div><div class="label"><b>I Remember You</b><span>PROPOSAL B / PAGE 04</span></div></article>
+    <article><img src="MEDIA/P05/xolo_7vii_book_05.jpg" alt="筱7繪本 We Can Go Many Places"><div class="shade"></div><div class="label"><b>We Can Go Many Places</b><span>PROPOSAL B / PAGE 05</span></div></article>
+    <article><img src="MEDIA/P05/xolo_7vii_book_06.jpg" alt="筱7繪本 We Grow Together"><div class="shade"></div><div class="label"><b>We Grow Together</b><span>PROPOSAL B / PAGE 06</span></div></article>
+    <article><img src="MEDIA/P05/xolo_7vii_book_08.jpg" alt="筱7繪本 Silence Can Stay"><div class="shade"></div><div class="label"><b>Silence Can Stay</b><span>PROPOSAL B / PAGE 08</span></div></article>
+    <article><img src="MEDIA/P05/xolo_7vii_book_09.jpg" alt="筱7繪本 See the World With You"><div class="shade"></div><div class="label"><b>See the World With You</b><span>PROPOSAL B / PAGE 09</span></div></article>
+    <article><img src="MEDIA/P05/xolo_7vii_book_10.jpg" alt="筱7繪本 In Everyday Moments"><div class="shade"></div><div class="label"><b>In Everyday Moments</b><span>PROPOSAL B / PAGE 10</span></div></article>
+    <article><img src="MEDIA/P05/xolo_7vii_book_11.jpg" alt="筱7繪本 Thank You for Meeting Me"><div class="shade"></div><div class="label"><b>Thank You for Meeting Me</b><span>PROPOSAL B / PAGE 11</span></div></article>
   </div></div>
 </section>
 
@@ -728,9 +755,9 @@ body.video-open{overflow:hidden}
       <div class="shade"></div><div class="label"><b>Motion 06</b><span>LOONBAO / NIGHTMARE</span></div>
     </article>
     <article class="card"><img src="MEDIA/P06/dragon_squishy_sample.jpg" alt="龍寶星球 メインビジュアル パーティーグループポートレート"><div class="shade"></div><div class="label"><b>Cover</b><span>MAIN VISUAL</span></div></article>
-    <article class="card"><img src="MEDIA/P06/dragon_world_city.jpg" alt="龍宝惑星未来都市の世界観"><div class="shade"></div><div class="label"><b>World</b><span>CITY / SETTING</span></div></article>
-    <article class="card"><img src="MEDIA/P06/dragon_kindergarten.jpg" alt="龍宝惑星幼稚園と登場人物のシーン"><div class="shade"></div><div class="label"><b>Campus</b><span>CHARACTER SCENE</span></div></article>
-    <article class="card"><img src="MEDIA/P06/dragon_publishing_qr.jpg" alt="龍寶星球のイラストと出版情報"><div class="shade"></div><div class="label"><b>Illustration / Publishing</b><span>COMICS / AUDIOBOOK</span></div></article>
+    <article class="card"><img src="MEDIA/P06/dragon_world_city.jpg" alt="龍寶星球未來城市世界觀"><div class="shade"></div><div class="label"><b>World</b><span>CITY / SETTING</span></div></article>
+    <article class="card"><img src="MEDIA/P06/dragon_kindergarten.jpg" alt="龍寶星球幼兒園與角色場景"><div class="shade"></div><div class="label"><b>Campus</b><span>CHARACTER SCENE</span></div></article>
+    <article class="card"><img src="MEDIA/P06/dragon_publishing_qr.jpg" alt="龍寶星球插圖與出版信息"><div class="shade"></div><div class="label"><b>Illustration / Publishing</b><span>COMICS / AUDIOBOOK</span></div></article>
   </div></div>
 </section>
 
@@ -761,7 +788,7 @@ body.video-open{overflow:hidden}
     </div>
     <div class="media"><div class="gallery">
       <article class="axi-wide"><img src="MEDIA/P07/axi_onsite_crowd.jpg" alt="店内の大型スクリーンの前で観戦する選手たち" loading="lazy"><div class="shade"></div><div class="label"><b>現場の見物人たち</b><span>ON-SITE / CROWD</span></div></article>
-      <article class="axi-phone"><img src="MEDIA/P07/axi_onsite_kids.jpg" alt="店内の大型スクリーンの前で超級舌阿蜥で遊ぶ親子" loading="lazy"><div class="shade"></div><div class="label"><b>家族で楽しむ</b><span>ON-SITE / FAMILY</span></div></article>
+      <article class="axi-phone"><img src="MEDIA/P07/axi_onsite_kids.jpg" alt="家長與孩子在門店大屏前玩超級舌阿蜥" loading="lazy"><div class="shade"></div><div class="label"><b>家族で楽しむ</b><span>ON-SITE / FAMILY</span></div></article>
       <article class="axi-wide"><img src="MEDIA/P07/axi_onsite_players.jpg" alt="店内の大型スクリーンでのインタラクションをライブ撮影" loading="lazy"><div class="shade"></div><div class="label"><b>大画面でのインタラクション</b><span>ON-SITE / PLAYERS</span></div></article>
       <article class="axi-phone"><img src="MEDIA/P07/superaxi_game_start.jpg" alt="超級舌阿蜥起動インターフェース"><div class="label"><b>フロントページ</b><span>GAME START</span></div></article>
       <article class="axi-phone"><img src="MEDIA/P07/superaxi_onsite_1475.jpg" alt="現場設置 A Lizhi 登場"><div class="label"><b>現場で</b><span>ON-SITE</span></div></article>
@@ -773,7 +800,7 @@ body.video-open{overflow:hidden}
       <article class="axi-phone video-card"><video class="video-preview" src="MEDIA/P07/superaxi_portal_transition.mp4" muted loop playsinline preload="metadata" aria-label="クリックで全画面再生"></video><div class="shade"></div><div class="label"><b>ドアを通過</b><span>TRANSITION FILM</span></div></article>
       <article class="axi-phone"><img src="MEDIA/P07/superaxi_shanghai.jpg" alt="上海での遊び方"><div class="label"><b>上海</b><span>GAMEPLAY</span></div></article>
       <article class="axi-phone"><img src="MEDIA/P07/superaxi_mexico.jpg" alt="メキシコでの遊び方"><div class="label"><b>メキシコ</b><span>GAMEPLAY</span></div></article>
-      <article class="axi-poster"><img src="MEDIA/P07/superaxi_play_2.jpg" alt="超級舌阿蜥のゲームプレイポスター"><div class="shade"></div><div class="label"><b>指一本でコントロール</b><span>KEY VISUAL</span></div></article>
+      <article class="axi-poster"><img src="MEDIA/P07/superaxi_play_2.jpg" alt="超級舌阿蜥玩法海報"><div class="shade"></div><div class="label"><b>指一本でコントロール</b><span>KEY VISUAL</span></div></article>
       <article class="axi-poster"><img src="MEDIA/P07/superaxi_merch.jpg" alt="別名キャラクター由来のビジュアル"><div class="shade"></div><div class="label"><b>役割の拡張</b><span>IP EXTENSION</span></div></article>
       <article class="axi-poster"><img src="MEDIA/P07/superaxi_game_start.jpg" alt="ア・リザ キャラクターデザイン画"><div class="shade"></div><div class="label"><b>キャラクター設定</b><span>CHARACTER SHEET</span></div></article>
     </div></div>
@@ -853,8 +880,8 @@ body.video-open{overflow:hidden}
   <div class="tj-profile-photo reveal">
     <div class="tj-slideshow" aria-label="TJ 林彤婕のフォトメリーゴーランド">
       <img class="tj-slide-image active" src="MEDIA/P10/tj_01.jpg" alt="雨の夜に傘をさすTJ・林彤婕の肖像">
-      <img class="tj-slide-image" src="MEDIA/TJ_PROFILE/tj_slide_02_red_bass.png" alt="TJ 林彤婕 の赤いヘッドフォンと低音の屋内ポートレート">
-      <img class="tj-slide-image" src="MEDIA/TJ_PROFILE/tj_slide_03_live.jpg" alt="TJ 林彤婕のライブ歌唱をクローズアップ">
+      <img class="tj-slide-image" src="MEDIA/TJ_PROFILE/tj_slide_02_red_bass.png" alt="TJ 林彤婕紅色耳機與貝斯室內肖像">
+      <img class="tj-slide-image" src="MEDIA/TJ_PROFILE/tj_slide_03_live.jpg" alt="TJ 林彤婕現場演唱近景">
     </div>
     <div class="mark"><b>TJ</b><span>林彤婕 / 林彤婕 / 頭姐</span></div>
   </div>
@@ -923,16 +950,16 @@ body.video-open{overflow:hidden}
     <div class="tj-count" id="tjCount">01 / 11</div>
 
     <figure class="tj-slide active" data-caption="TJ / 林彤婕 · NIGHT PORTRAIT">
-      <img src="MEDIA/P10/tj_new_01_night_portrait.jpg" alt="TJ 林彤婕の夜景ポートレート">
+      <img src="MEDIA/P10/tj_new_01_night_portrait.jpg" alt="TJ 林彤婕 夜景肖像">
     </figure>
     <figure class="tj-slide" data-caption="TJ / 林彤婕 · BLACK LOOK / INTERIOR">
-      <img src="MEDIA/P10/tj_new_02_interior.jpg" alt="TJ 林彤婕 ブラックスタイルのインテリアビジョン">
+      <img src="MEDIA/P10/tj_new_02_interior.jpg" alt="TJ 林彤婕 黑色造型室內視覺">
     </figure>
     <figure class="tj-slide" data-caption="TJ / 林彤婕 · BLACK LOOK / NIGHT">
-      <img src="MEDIA/P10/tj_new_03_night_arrival.jpg" alt="TJ 林彤婕の夜景全身ビジョン">
+      <img src="MEDIA/P10/tj_new_03_night_arrival.jpg" alt="TJ 林彤婕 夜景全身視覺">
     </figure>
     <figure class="tj-slide" data-caption="TJ / 林彤婕 · LAB / STORY FRAME">
-      <img src="MEDIA/P10/tj_new_04_lab.jpg" alt="TJ 林彤婕科学技術実験室の風景">
+      <img src="MEDIA/P10/tj_new_04_lab.jpg" alt="TJ 林彤婕 科技實驗室場景">
     </figure>
     <figure class="tj-slide" data-caption="TJ / 林彤婕 · LIVE / CLOSE CONTACT">
       <video class="tj-inline-video" src="MEDIA/P10/tj_new_05_live.mp4" muted playsinline preload="metadata" aria-label="TJライブクリップ、クリックで全画面再生"></video>
@@ -943,19 +970,19 @@ body.video-open{overflow:hidden}
       <img src="MEDIA/P10/tj_01.jpg" alt="TJ 林彤婕のベーススタイリング">
     </figure>
     <figure class="tj-slide" data-caption="TJ / 林彤婕 · PORTRAIT / BASS">
-      <img src="MEDIA/P10/tj_02.jpg" alt="TJ 林彤婕のベーススタジオ撮影">
+      <img src="MEDIA/P10/tj_02.jpg" alt="TJ 林彤婕 貝斯棚拍">
     </figure>
     <figure class="tj-slide" data-caption="LIVE / STAGE · PERFORMANCE">
-      <img src="MEDIA/P10/tj_03.jpg" alt="TJ リン・トンジェのステージでの全身パフォーマンス">
+      <img src="MEDIA/P10/tj_03.jpg" alt="TJ 林彤婕 舞臺全身演出">
     </figure>
     <figure class="tj-slide" data-caption="LIVE / STAGE · CLOSE UP">
-      <img src="MEDIA/P10/tj_04.jpg" alt="TJ 林彤婕のステージクローズアップ">
+      <img src="MEDIA/P10/tj_04.jpg" alt="TJ 林彤婕 舞臺近景">
     </figure>
     <figure class="tj-slide" data-caption="霓虹偵探 · NEON DETECTIVE">
-      <img src="MEDIA/P10/tj_neon_detective.jpg" alt="霓虹偵探ビジョン">
+      <img src="MEDIA/P10/tj_neon_detective.jpg" alt="霓虹偵探視覺">
     </figure>
     <figure class="tj-slide" data-caption="TJ / LIN TONGJIE · GUITAR / ROOM">
-      <img src="MEDIA/P10/tj_06.jpg" alt="TJ 林彤婕 ギター インテリア スタイル">
+      <img src="MEDIA/P10/tj_06.jpg" alt="TJ 林彤婕 吉他室內造型">
     </figure>
 
     <div class="tj-caption" id="tjCaption">TJ / 林彤婕・NIGHT PORTRAIT</div>
@@ -981,10 +1008,10 @@ body.video-open{overflow:hidden}
   </div>
   <div class="media"><div class="gallery">
     <article class="card"><img src="MEDIA/P12/iching_v3_01.jpg" alt="易經王のホームページ: 64 の卦と毎日の運勢" loading="lazy"></article>
-    <article class="card"><img src="MEDIA/P12/iching_v3_02.jpg" alt="易經王の六芒星と銅貨 3 枚のインターフェイス" loading="lazy"></article>
-    <article class="card"><img src="MEDIA/P12/iching_v3_03.jpg" alt="今日の卦と易經王の卦の暗示" loading="lazy"></article>
-    <article class="card"><img src="MEDIA/P12/iching_v3_04.jpg" alt="易經王AI Gua Jie先生が電話中です" loading="lazy"></article>
-    <article class="card"><img src="MEDIA/P12/iching_v3_05.jpg" alt="易經王 AI Gua Jie 先生の音声ダイアログ" loading="lazy"></article>
+    <article class="card"><img src="MEDIA/P12/iching_v3_02.jpg" alt="易經王三枚銅錢起卦介面" loading="lazy"></article>
+    <article class="card"><img src="MEDIA/P12/iching_v3_03.jpg" alt="易經王今日卦象與卦象示意" loading="lazy"></article>
+    <article class="card"><img src="MEDIA/P12/iching_v3_04.jpg" alt="易經王 AI 解卦老師通話中" loading="lazy"></article>
+    <article class="card"><img src="MEDIA/P12/iching_v3_05.jpg" alt="易經王 AI 解卦老師語音對話" loading="lazy"></article>
   </div></div>
 </section>
 
@@ -1007,7 +1034,7 @@ body.video-open{overflow:hidden}
     <div class="pills"><span class="pill live">小紅書端ガジェット</span><span class="pill">女性向けの改訂</span><span class="pill">猫のおみくじ</span><span class="pill">オフライン・ログインなし</span><span class="pill">Yijingwand技術サポート</span></div>
   </div>
   <div class="media"><div class="gallery">
-    <article class="card"><img src="MEDIA/P13/xiaohua_home.jpg" alt="小花老師の新しいホームページ: 毎日の運勢 · 小花老師に占ってもらいます" loading="lazy"></article>
+    <article class="card"><img src="MEDIA/P13/xiaohua_home.jpg" alt="小花老師新版首頁：每日運勢 · 問運勢找小花" loading="lazy"></article>
     <article class="card"><img src="MEDIA/P13/xiaohua_ask.jpg" alt="Yili占いテスト：聞きたいことを書き留めて、六芒星を始める方法を選択してください" loading="lazy"></article>
     <article class="card"><img src="MEDIA/P13/xiaohua_coins.jpg" alt="小さな銅貨劉廼の六芒星: 3 つの銅貨と 6 つの堯の六芒星シンボル" loading="lazy"></article>
     <article class="card"><img src="MEDIA/P13/xiaohua_cover.jpg" alt="小花老師の今日の宝くじの表紙：メガネをかけた三毛猫と銅貨" loading="lazy"></article>
@@ -1057,7 +1084,7 @@ body.video-open{overflow:hidden}
 <div class="qr-modal" id="qrModal" aria-hidden="true">
   <button class="qr-close" id="qrClose" type="button" aria-label="QRコードを閉じる">×</button>
   <div class="qr-box">
-    <img src="MEDIA/P07/mini-program-qr.jpg" alt="超級舌阿蜥ミニプログラムQRコード">
+    <img src="MEDIA/P07/mini-program-qr.jpg" alt="超級舌阿蜥小程序二維碼">
     <div class="qr-title">超級舌阿蜥</div>
     <div class="qr-tip">ミニゲーム体験に参加するには、WeChat を使用してスキャンしてください。</div>
     <div class="qr-note">WeChat でこのページを開き、ダイレクト ジャンプを設定します</div>
