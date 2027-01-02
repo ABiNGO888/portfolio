@@ -507,8 +507,41 @@ body.video-open{overflow:hidden}
  .hg-client{padding:12px}.hg-client b{font-size:13px}
 }
 </style>
+<script>
+(function(){
+  var P='abingo_lang';
+  var MAP={'zh-Hans':'hologram.zh-Hans.html','en':'hologram.en.html','ja':'hologram.ja.html','ko':'hologram.ko.html'};
+  function detect(){
+    var langs=[].concat(navigator.languages||[navigator.language||'']);
+    for(var i=0;i<langs.length;i++){
+      var l=(''+langs[i]).toLowerCase();
+      if(l.indexOf('hant')!==-1||/zh[-_](tw|hk|mo)$/.test(l)) return 'zh-Hant';
+      if(l.indexOf('hans')!==-1||/^zh[-_](cn|sg)$/.test(l)||l==='zh') return 'zh-Hans';
+      if(/^en/.test(l)) return 'en';
+      if(/^ja/.test(l)) return 'ja';
+      if(/^ko/.test(l)) return 'ko';
+    }
+    return 'zh-Hant';
+  }
+  var pref='';try{pref=localStorage.getItem(P)||'';}catch(e){}
+  var lang=pref||detect();
+  if(MAP[lang] && !/\.(en|ja|ko|zh-Hans)\.html$/.test(location.pathname)){location.replace(MAP[lang]);return;}
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest&&e.target.closest('.lang-switch a');
+    if(a){try{localStorage.setItem(P,a.getAttribute('data-lang')||'');}catch(e){}}
+  });
+})();
+</script>
+<link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/hologram.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/hologram.zh-Hans.html">
+<link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/hologram.en.html">
+<link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/hologram.ja.html">
+<link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/hologram.ko.html">
+<link rel="alternate" hreflang="x-default" href="https://abingo888.github.io/portfolio/hologram.html">
+<style>.lang-switch{display:flex;align-items:center;gap:4px;flex-shrink:0}.lang-switch a{font-size:10px;letter-spacing:.04em;color:#9a9a9a;text-decoration:none;padding:5px 7px;border:1px solid rgba(255,255,255,.14);border-radius:99px;transition:.2s;font-family:system-ui,sans-serif;white-space:nowrap}.lang-switch a:hover,.lang-switch a.active{color:#fff;border-color:rgba(124,255,66,.45);background:rgba(124,255,66,.08)}@media(max-width:760px){.lang-switch a{font-size:9px;padding:4px 5px}}.lang-switch{position:fixed;right:14px;top:14px;z-index:950;background:rgba(5,5,5,.72);backdrop-filter:blur(10px);padding:4px;border-radius:99px;border:1px solid rgba(255,255,255,.1)}</style>
 </head>
 <body>
+<div class="lang-switch" aria-label="Language"><a href="https://abingo888.github.io/portfolio/hologram.html" data-lang="zh-Hant" class="active">繁</a><a href="https://abingo888.github.io/portfolio/hologram.zh-Hans.html" data-lang="zh-Hans">简</a><a href="https://abingo888.github.io/portfolio/hologram.en.html" data-lang="en">EN</a><a href="https://abingo888.github.io/portfolio/hologram.ja.html" data-lang="ja">日本語</a><a href="https://abingo888.github.io/portfolio/hologram.ko.html" data-lang="ko">한국어</a></div>
 <div class="grain" aria-hidden="true"></div>
 <nav class="hg-top">
   <div class="hg-brand">ABiNGO <small>王盛業 · 全息艙案例次頁</small></div>
@@ -622,51 +655,6 @@ body.video-open{overflow:hidden}
   const init=location.hash==='#small'?'small':'big';show(init);
 })();
 </script>
-<!-- 簡繁自適應：默認繁體；簡體系統自動加載 OpenCC 轉為簡體並切換字體 -->
-<script>
-(function(){
-  function isSimplifiedLocale(){
-    var langs = navigator.languages || [navigator.language || navigator.userLanguage || 'zh-Hant'];
-    return [].concat(langs).some(function(l){
-      l = (''+l).toLowerCase();
-      if(l.indexOf('hans') !== -1) return true;
-      return /zh[-_](cn|sg)$/.test(l);
-    });
-  }
-  if(!isSimplifiedLocale()) return;
-  var root = document.documentElement;
-  root.classList.remove('lang-zh-hant');
-  root.setAttribute('lang','zh-Hans');
-  root.classList.add('zh-pending');
-  function fallback(){
-    root.classList.add('lang-zh-hant');
-    root.setAttribute('lang','zh-Hant');
-    root.classList.remove('zh-pending');
-  }
-  function run(OpenCC){
-    try{
-      var convert = OpenCC.Converter({from:'twp', to:'cn'});
-      var SKIP = {SCRIPT:1, STYLE:1, NOSCRIPT:1, TEXTAREA:1};
-      var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
-        acceptNode: function(n){
-          if(!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
-          var p = n.parentNode;
-          if(p && SKIP[p.tagName]) return NodeFilter.FILTER_REJECT;
-          return NodeFilter.FILTER_ACCEPT;
-        }
-      });
-      var nodes = [], cur; while((cur = walker.nextNode())) nodes.push(cur);
-      for(var i=0;i<nodes.length;i++){ nodes[i].nodeValue = convert(nodes[i].nodeValue); }
-      if(document.title) document.title = convert(document.title);
-    }catch(e){ fallback(); return; }
-    root.classList.remove('zh-pending');
-  }
-  var s = document.createElement('script');
-  s.src = 'assets/opencc/opencc.full.js';
-  s.onload = function(){ if(window.OpenCC && window.OpenCC.Converter) run(window.OpenCC); else fallback(); };
-  s.onerror = fallback;
-  document.head.appendChild(s);
-})();
-</script>
+
 </body>
 </html>
