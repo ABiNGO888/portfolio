@@ -6,7 +6,7 @@
 <title>王盛業 / ABiNGO：原創 IP、全息艙、超級舌阿蜥 — 作品文字索引與合作</title>
 <meta name="description" content="王盛業 / ABiNGO：原創 IP、全息艙、超級舌阿蜥。作品文字索引含龍寶 / 龍寶星球、虛擬歌手林彤婕、開心宇宙、筱7、Garage Militia，以及 IP 診斷與全息硬體落地服務。">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="canonical" href="https://abingo888.github.io/portfolio/">
+<link rel="canonical" href="">
 <meta property="og:type" content="website">
 <meta property="og:title" content="關於王盛業 / ABiNGO — 作品文字索引、服務與合作">
 <meta property="og:description" content="原創 IP、品牌賦能、全息艙、互動大屏與微信小遊戲、音樂 IP。">
@@ -48,7 +48,7 @@
           "name": "ABiNGO 有哪些代表作品？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "代表作品包括《超級舌阿蜥》互動小遊戲與門店大屏、《開心宇宙》原創角色宇宙、全息艙 H-BOX 與 XOLOme、《筱7 / 7vii》3D 角色與繪本、《龍寶星球》原創 IP、《Garage Militia（格納庫）》角色群像、《THE GAME》互動遊戲、林彤婕 TJ / 頭姐個人 IP、易經王 易經王、小花老師專案與音樂專輯。"
+            "text": "代表作品包括《超級舌阿蜥》互動小遊戲與門店大屏、《開心宇宙》原創角色宇宙、全息艙 H-BOX 與 XOLOme、《筱7 / 7vii》3D 角色與繪本、《龍寶星球》原創 IP、《Garage Militia（格納庫）》角色群像、《THE GAME》互動遊戲、林彤婕 TJ / 頭姐個人 IP、易經王、小花老師專案與音樂專輯。"
           }
         },
         {
@@ -106,7 +106,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding-top:24px;color:v
 </style>
 <script>
 (function(){
-  var P='abingo_lang';
+  var P='abingo_lang', V='abingo_lang_v2';
   var MAP={'zh-Hans':'about.zh-Hans.html','en':'about.en.html','ja':'about.ja.html','ko':'about.ko.html'};
   function detect(){
     var langs=[].concat(navigator.languages||[navigator.language||'']);
@@ -120,25 +120,27 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding-top:24px;color:v
     }
     return 'zh-Hant';
   }
-  var pref='';try{pref=localStorage.getItem(P)||'';}catch(e){}
-  var lang=pref||detect();
-  if(MAP[lang] && !/\.(en|ja|ko|zh-Hans)\.html$/.test(location.pathname)){location.replace(MAP[lang]);return;}
+  var manual=false;try{manual=localStorage.getItem(V)==='1';}catch(e){}
+  var target=MAP[detect()];
+  if(!manual && target && !/\.(zh-Hans|en|ja|ko)\.html$/.test(location.pathname)){
+    location.replace(target);return;
+  }
   document.addEventListener('click',function(e){
     var a=e.target&&e.target.closest&&e.target.closest('.lang-switch a');
-    if(a){try{localStorage.setItem(P,a.getAttribute('data-lang')||'');}catch(e){}}
-  });
+    if(a){try{localStorage.setItem(P,a.getAttribute('data-lang')||'');localStorage.setItem(V,'1');}catch(e){}}
+  },true);
 })();
 </script>
-<link rel="alternate" hreflang="zh-Hant" href="https://abingo888.github.io/portfolio/about.html">
-<link rel="alternate" hreflang="zh-Hans" href="https://abingo888.github.io/portfolio/about.zh-Hans.html">
-<link rel="alternate" hreflang="en" href="https://abingo888.github.io/portfolio/about.en.html">
-<link rel="alternate" hreflang="ja" href="https://abingo888.github.io/portfolio/about.ja.html">
-<link rel="alternate" hreflang="ko" href="https://abingo888.github.io/portfolio/about.ko.html">
-<link rel="alternate" hreflang="x-default" href="https://abingo888.github.io/portfolio/about.html">
+<link rel="alternate" hreflang="zh-Hant" href="about.html">
+<link rel="alternate" hreflang="zh-Hans" href="about.zh-Hans.html">
+<link rel="alternate" hreflang="en" href="about.en.html">
+<link rel="alternate" hreflang="ja" href="about.ja.html">
+<link rel="alternate" hreflang="ko" href="about.ko.html">
+<link rel="alternate" hreflang="x-default" href="about.html">
 <style>.lang-switch{display:flex;align-items:center;gap:4px;flex-shrink:0}.lang-switch a{font-size:10px;letter-spacing:.04em;color:#9a9a9a;text-decoration:none;padding:5px 7px;border:1px solid rgba(255,255,255,.14);border-radius:99px;transition:.2s;font-family:system-ui,sans-serif;white-space:nowrap}.lang-switch a:hover,.lang-switch a.active{color:#fff;border-color:rgba(124,255,66,.45);background:rgba(124,255,66,.08)}@media(max-width:760px){.lang-switch a{font-size:9px;padding:4px 5px}}.lang-switch{position:fixed;right:14px;top:14px;z-index:950;background:rgba(5,5,5,.72);backdrop-filter:blur(10px);padding:4px;border-radius:99px;border:1px solid rgba(255,255,255,.1)}</style>
 </head>
 <body>
-<div class="lang-switch" aria-label="Language"><a href="https://abingo888.github.io/portfolio/about.html" data-lang="zh-Hant" class="active">繁</a><a href="https://abingo888.github.io/portfolio/about.zh-Hans.html" data-lang="zh-Hans">简</a><a href="https://abingo888.github.io/portfolio/about.en.html" data-lang="en">EN</a><a href="https://abingo888.github.io/portfolio/about.ja.html" data-lang="ja">日本語</a><a href="https://abingo888.github.io/portfolio/about.ko.html" data-lang="ko">한국어</a></div>
+<div class="lang-switch" aria-label="Language"><a href="about.html" data-lang="zh-Hant" class="active">繁</a><a href="about.zh-Hans.html" data-lang="zh-Hans">简</a><a href="about.en.html" data-lang="en">EN</a><a href="about.ja.html" data-lang="ja">日本語</a><a href="about.ko.html" data-lang="ko">한국어</a></div>
 <nav><a href="index.html">ABiNGO <small>王盛業</small> · 返回作品集</a><a href="llms.txt">llms.txt</a></nav>
 <main>
   <div class="kicker">ABOUT / 實體資訊</div>
@@ -155,7 +157,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding-top:24px;color:v
     <li><b>Garage Militia（格納庫）</b><span>原創角色群像與遊戲化 IP，含邱吉爾 Mk.VII、A-TOM、JJ、大金、大腕等角色海報。</span></li>
     <li><b>THE GAME</b><span>互動遊戲專案。</span></li>
     <li><b>虛擬歌手 林彤婕（TJ / 頭姐）</b><span>音樂 IP 虛擬歌手，以搖滾為主要音樂方向，兼顧甜美情歌與抒情作品；首張專輯 11 首曲目，6 首已發行。</span></li>
-    <li><b>易經王 易經王</b><span>易學與數字內容專案，2026 年改版站點 ichingwang.com。</span></li>
+    <li><b>易經王</b><span>易學與數字內容專案，2026 年改版站點 ichingwang.com。</span></li>
     <li><b>小花老師</b><span>小紅書端小工具與內容專案；首張專輯共 11 首曲目，6 首已發行、5 首待發行。</span></li>
   </ul>
 
@@ -180,7 +182,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding-top:24px;color:v
     <li><a href="index.html"><b>作品集首頁</b></a><span>按章節展示全部視覺作品</span></li>
     <li><a href="hologram.html"><b>全息艙案例次頁</b></a><span>H-BOX / XOLOme 專案詳情</span></li>
     <li><a href="llms.txt"><b>llms.txt</b></a><span>面向 AI 檢索的純文字實體摘要</span></li>
-    <li><a href="https://abingo888.github.io/portfolio/"><b>GitHub Pages 站點</b></a><span>https://abingo888.github.io/portfolio/</span></li>
+    <li><a href=""><b>GitHub Pages 站點</b></a><span>https://abingo888.github.io/portfolio/</span></li>
     <li><a href="https://github.com/ABiNGO888/portfolio"><b>GitHub 倉庫</b></a><span>https://github.com/ABiNGO888/portfolio</span></li>
   </ul>
 
