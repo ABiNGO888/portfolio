@@ -26,6 +26,14 @@
 - [關於與作品文字索引](about.html)：身份、代表作、能力範圍、常見問題與合作方式的純文字說明。
 - [全息艙案例次頁](hologram.html)：全息艙專案詳情。
 
+## 語言版本
+本站立體提供五種語言版本，並以 hreflang 標註對應關係；以下為各語言首頁與文字索引頁：
+- 繁體中文（zh-Hant）：https://abingo888.github.io/portfolio/ 、https://abingo888.github.io/portfolio/about.html
+- 簡體中文（zh-Hans）：https://abingo888.github.io/portfolio/index.zh-Hans.html 、https://abingo888.github.io/portfolio/about.zh-Hans.html
+- English (en): https://abingo888.github.io/portfolio/index.en.html 、https://abingo888.github.io/portfolio/about.en.html
+- 日本語 (ja): https://abingo888.github.io/portfolio/index.ja.html 、https://abingo888.github.io/portfolio/about.ja.html
+- 한국어 (ko): https://abingo888.github.io/portfolio/index.ko.html 、https://abingo888.github.io/portfolio/about.ko.html
+
 ## 可核實來源
 - GitHub Pages 站點：https://abingo888.github.io/portfolio/
 - GitHub 倉庫：https://github.com/ABiNGO888/portfolio
